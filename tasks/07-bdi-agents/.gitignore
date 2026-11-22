@@ -1,0 +1,20 @@
+# Gradle local cache & compiled outputs
+.gradle/
+build/
+
+# Compiled bytecode & JARs (EXCEPT the Gradle wrapper JAR!)
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Logs & OS files
+*.log
+.DS_Store
