@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="marl-scaling" name="MARL scaling: joint actions vs shared policy">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="490" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="jal" value="Joint-action learning&lt;br&gt;|A|ⁿ joint actions&lt;br&gt;n = 5, |A| = 4 → 4⁵ = 1024&lt;br&gt;central tabular model" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="60" y="125" width="460" height="250" as="geometry"/></mxCell>
+        <mxCell id="shared" value="Shared policy / self-play&lt;br&gt;|A| actions per agent&lt;br&gt;4 per agent in the example&lt;br&gt;local observations + shared Q" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="580" y="125" width="460" height="250" as="geometry"/></mxCell>
+        <mxCell id="note" value="Tabular JAL size ∝ global states × |A|ⁿ; example: 1,024 joint actions per global state&lt;br&gt;Shared policy: per-agent branching |A|, but local abstraction loses information&lt;br&gt;Shared reward still causes credit-assignment and non-stationarity problems" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#e2e8f0;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="60" y="390" width="980" height="90" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0"><diagram id="ipd-payoff-matrix" name="Iterated Prisoner’s Dilemma payoff matrix"><mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="470" math="0" shadow="0"><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="cc" value="C,C: (3,3)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#10b981;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="300" y="160" width="180" height="100" as="geometry"/></mxCell>
+<mxCell id="cd" value="C,D: (0,5)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="510" y="160" width="180" height="100" as="geometry"/></mxCell>
+<mxCell id="dc" value="D,C: (5,0)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="300" y="270" width="180" height="100" as="geometry"/></mxCell>
+<mxCell id="dd" value="D,D: (1,1)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="510" y="270" width="180" height="100" as="geometry"/></mxCell>
+<mxCell id="note" value="One-shot: D dominates → (D,D)&lt;br&gt;Unknown/uncertain rounds + retaliation/reciprocity can sustain cooperation&lt;br&gt;Known finite horizon ⇒ backward induction ⇒ defection every round" style="text;html=1;strokeColor=none;fillColor=none;" vertex="1" parent="1"><mxGeometry x="100" y="390" width="700" height="70" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="450" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">A star evaluation function</title><desc id="desc">A star combines g and h into f, orders the fringe by f, and has different optimality conditions for tree and graph search.</desc>
+  <rect width="1100" height="450" fill="#ffffff"/>
+  <text x="40" y="42" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#0f172a">A* evaluation function</text>
+  <text x="40" y="72" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Actual progress plus estimated remaining cost</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="120" width="250" height="100" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="195" y="165" text-anchor="middle" font-size="28" font-weight="bold" fill="#2563eb">g</text><text x="195" y="195" text-anchor="middle" font-size="16" fill="#0f172a">cost so far</text>
+    <text x="370" y="180" text-anchor="middle" font-size="32" font-weight="bold" fill="#475569">+</text>
+    <rect x="425" y="120" width="250" height="100" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="550" y="165" text-anchor="middle" font-size="28" font-weight="bold" fill="#2563eb">h</text><text x="550" y="195" text-anchor="middle" font-size="16" fill="#0f172a">estimated remaining</text>
+    <text x="725" y="180" text-anchor="middle" font-size="32" font-weight="bold" fill="#475569">=</text>
+    <rect x="780" y="120" width="250" height="100" rx="14" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/><text x="905" y="165" text-anchor="middle" font-size="25" font-weight="bold" fill="#ea580c">f = g + h</text><text x="905" y="195" text-anchor="middle" font-size="16" fill="#0f172a">estimated total</text>
+  </g>
+  <rect x="70" y="255" width="960" height="48" rx="10" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text x="550" y="286" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#334155">Fringe = priority queue ordered by f; expand lowest f  |  Greedy: f = h</text>
+  <rect x="70" y="325" width="960" height="100" rx="10" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#334155"><text x="550" y="355" text-anchor="middle">Tree A*: optimal if h is admissible</text><text x="550" y="382" text-anchor="middle">Graph A*: optimal if h is consistent</text><text x="550" y="409" text-anchor="middle">Admissible: h never overestimates remaining cost</text></g>
+</svg>

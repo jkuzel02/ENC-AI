@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="450" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">Temperature and sampling</title><desc id="desc">Qualitative token probability distributions become flatter as temperature increases; Top-p restricts candidates by cumulative probability.</desc>
+  <rect width="1100" height="450" fill="#ffffff"/>
+  <text x="40" y="42" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#0f172a">Temperature and sampling</text>
+  <text x="40" y="72" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">P_i = exp(z_i/T) / Σ_j exp(z_j/T); z_i = logit; T rescales logits, not model weights/stored knowledge</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="50" y="110" width="300" height="250" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="200" y="145" text-anchor="middle" font-size="20" font-weight="bold" fill="#2563eb">T → 0</text>
+    <rect x="90" y="170" width="45" height="150" fill="#2563eb"/><rect x="155" y="295" width="45" height="25" fill="#93c5fd"/><rect x="220" y="303" width="45" height="17" fill="#93c5fd"/><rect x="285" y="307" width="45" height="13" fill="#93c5fd"/>
+    <text x="112" y="345" text-anchor="middle" font-size="14" fill="#475569">A</text><text x="177" y="345" text-anchor="middle" font-size="14" fill="#475569">B</text><text x="242" y="345" text-anchor="middle" font-size="14" fill="#475569">C</text><text x="307" y="345" text-anchor="middle" font-size="14" fill="#475569">D</text>
+    <text x="200" y="375" text-anchor="middle" font-size="14" fill="#475569">concentrated / greedy</text>
+    <rect x="400" y="110" width="300" height="250" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="550" y="145" text-anchor="middle" font-size="20" font-weight="bold" fill="#0f172a">T increases</text>
+    <rect x="440" y="220" width="45" height="100" fill="#2563eb"/><rect x="505" y="245" width="45" height="75" fill="#2563eb"/><rect x="570" y="265" width="45" height="55" fill="#2563eb"/><rect x="635" y="280" width="45" height="40" fill="#2563eb"/>
+    <text x="462" y="345" text-anchor="middle" font-size="14" fill="#475569">A</text><text x="527" y="345" text-anchor="middle" font-size="14" fill="#475569">B</text><text x="592" y="345" text-anchor="middle" font-size="14" fill="#475569">C</text><text x="657" y="345" text-anchor="middle" font-size="14" fill="#475569">D</text>
+    <text x="550" y="375" text-anchor="middle" font-size="14" fill="#475569">more variable</text>
+    <rect x="750" y="110" width="300" height="250" rx="14" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="900" y="145" text-anchor="middle" font-size="20" font-weight="bold" fill="#ea580c">T → ∞</text>
+    <rect x="790" y="265" width="45" height="55" fill="#ea580c"/><rect x="855" y="270" width="45" height="50" fill="#ea580c"/><rect x="920" y="275" width="45" height="45" fill="#ea580c"/><rect x="985" y="280" width="45" height="40" fill="#ea580c"/>
+    <text x="812" y="345" text-anchor="middle" font-size="14" fill="#475569">A</text><text x="877" y="345" text-anchor="middle" font-size="14" fill="#475569">B</text><text x="942" y="345" text-anchor="middle" font-size="14" fill="#475569">C</text><text x="1007" y="345" text-anchor="middle" font-size="14" fill="#475569">D</text>
+    <text x="900" y="375" text-anchor="middle" font-size="14" fill="#475569">nearly uniform</text>
+  </g>
+  <rect x="50" y="390" width="1000" height="50" rx="9" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text x="550" y="412" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Top-p: sort by descending probability; include until cumulative probability ≥ p</text>
+  <text x="550" y="435" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Change either temperature or Top-p—not both</text>
+</svg>

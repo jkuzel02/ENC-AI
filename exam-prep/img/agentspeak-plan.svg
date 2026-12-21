@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="370" viewBox="0 0 1100 370" role="img" aria-labelledby="title desc">
+  <title id="title">AgentSpeak plan anatomy</title><desc id="desc">An AgentSpeak plan has a trigger, a context condition, and a body of actions.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+  <rect width="1100" height="370" fill="#ffffff"/>
+  <text x="40" y="42" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#0f172a">AgentSpeak plan anatomy</text>
+  <text x="40" y="72" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">When can it run, under what condition, and what does it do?</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="50" y="120" width="300" height="120" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="200" y="165" text-anchor="middle" font-size="24" font-weight="bold" fill="#2563eb">trigger</text><text x="200" y="198" text-anchor="middle" font-size="15" fill="#475569">event that activates the plan</text>
+    <line x1="350" y1="180" x2="400" y2="180" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="400" y="120" width="300" height="120" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="550" y="165" text-anchor="middle" font-size="24" font-weight="bold" fill="#0f172a">: context</text><text x="550" y="198" text-anchor="middle" font-size="15" fill="#475569">condition that must hold</text>
+    <line x1="700" y1="180" x2="750" y2="180" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="750" y="120" width="300" height="120" rx="14" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="900" y="165" text-anchor="middle" font-size="24" font-weight="bold" fill="#ea580c">&lt;- body</text><text x="900" y="198" text-anchor="middle" font-size="15" fill="#475569">actions to execute</text>
+  </g>
+  <rect x="50" y="260" width="1000" height="90" rx="10" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text x="550" y="288" text-anchor="middle" font-family="Courier New, monospace" font-size="16" fill="#334155">+!pick_garbage : garbage(r1) &lt;- pick(garb)</text>
+  <text x="550" y="315" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">+! = achievement-goal event; trigger unification binds variables for context/body</text>
+  <text x="550" y="338" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Other triggers: + belief added, - removed, ! goal, ? query</text>
+</svg>

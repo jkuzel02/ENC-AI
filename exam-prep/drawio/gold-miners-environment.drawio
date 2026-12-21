@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0"><diagram id="gold-miners-environment" name="Gold Miners collection cycle"><mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="350" math="0" shadow="0"><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="gold" value="Gold on cell" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="40" y="120" width="240" height="120" as="geometry"/></mxCell>
+<mxCell id="pick" value="Pick up — carry limit: 3 units" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="320" y="120" width="240" height="120" as="geometry"/></mxCell>
+<mxCell id="carry" value="Carry to depot — fatigue rises with load" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="600" y="120" width="240" height="120" as="geometry"/></mxCell>
+<mxCell id="drop" value="Drop at depot — score +1 per unit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="880" y="120" width="240" height="120" as="geometry"/></mxCell>
+<mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#64748b;endArrow=block;endFill=1;" edge="1" parent="1" source="gold" target="pick"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#64748b;endArrow=block;endFill=1;" edge="1" parent="1" source="pick" target="carry"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#64748b;endArrow=block;endFill=1;" edge="1" parent="1" source="carry" target="drop"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="note" value="Fatigue disabled: failure probability = 0&lt;br&gt;Enabled: p(c) = 0.1 + (0.4/3) clamp(c,0,3), where c = carried gold&lt;br&gt;Applies to actions and non-initial percepts; initialization percepts are guaranteed" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#e2e8f0;" vertex="1" parent="1"><mxGeometry x="40" y="260" width="1120" height="80" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>

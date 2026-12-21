@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0"><diagram id="prompt-anatomy" name="Anatomy of a prompt"><mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="460" math="0" shadow="0"><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="role" value="Persona / role" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1"><mxGeometry x="60" y="120" width="320" height="90" as="geometry"/></mxCell>
+<mxCell id="context" value="Context / state" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;" vertex="1" parent="1"><mxGeometry x="440" y="120" width="320" height="90" as="geometry"/></mxCell>
+<mxCell id="instruction" value="Instruction / task" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;" vertex="1" parent="1"><mxGeometry x="820" y="120" width="320" height="90" as="geometry"/></mxCell>
+<mxCell id="constraints" value="Constraints&lt;br&gt;what must NOT happen" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;" vertex="1" parent="1"><mxGeometry x="60" y="240" width="320" height="90" as="geometry"/></mxCell>
+<mxCell id="examples" value="Examples / few-shot" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;" vertex="1" parent="1"><mxGeometry x="440" y="240" width="320" height="90" as="geometry"/></mxCell>
+<mxCell id="format" value="Output format" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;" vertex="1" parent="1"><mxGeometry x="820" y="240" width="320" height="90" as="geometry"/></mxCell>
+<mxCell id="note" value="Combined prompt → LLM → desired structured output" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#e2e8f0;" vertex="1" parent="1"><mxGeometry x="60" y="380" width="1080" height="50" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>
