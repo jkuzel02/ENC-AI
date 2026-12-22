@@ -1,104 +1,171 @@
-# 17 — AI news and industry context in the source slides
+# 17 — AI news and industry context
 
-> **Source caution:** this note records claims printed in the lecture slides. They are time-sensitive, were not independently verified while preparing these notes, and should not be treated as current product documentation or exam facts. Sources are the news/market slides in Lectures 2, 3, 6, 7, and 8.
+> **Caution:** this note collects time-sensitive, unverified news and market claims from Lectures 2, 3, 6, 7, and 8. Do not treat them as current product documentation or verified facts. Explanations marked **(outside `class/`)** are plain-English background added to explain finance and business jargon.
 
-## Lecture 2: consumer AI market and providers
+## Chronological list of news by lecture
 
-The slides report OpenAI/ChatGPT web traffic as 2× Gemini and 6× Claude, mobile MAU as 2.5× Gemini and 14× Claude, and approximately 3× more paying US users than Claude or Gemini. Growth drivers named are GPT-5.6 models Sol, Terra, Luna, and ChatGPT Work.
+### 1. Consumer AI market & providers (Lecture 2)
 
-Anthropic/Claude is described as rising rapidly from September 2023 to a clear third place and surpassing Gemini in US paying users despite automatic Google migrations. Top-tier paying shares are reported as 7.3% at USD 100/month for Anthropic, 1.3% for Google, and 1.1% for OpenAI. Drivers named are Cowork, Claude Design, Fable 5, and media attention. Only 8% overlap between paying ChatGPT and Claude subscribers is reported, along with 127 new features/models in six months. Anthropic emphasizes prosumers, developers, and science; Google emphasizes multimodal/creative products; OpenAI spans B2C and enterprise.
+- **OpenAI / ChatGPT:** largest reach — web traffic 2× Gemini and 6× Claude; mobile MAU 2.5× Gemini and 14× Claude; ~3× more paying US users than Claude or Gemini. Broadest demographic reach (balanced gender/income, dominant in most US states). Growth drivers: GPT-5.6 models (Sol, Terra, Luna), ChatGPT Work, Sites, Dots, Health, Personal Finance, Job Search, Images 2.0. Monetization: multiple tiers + ads (reported **USD 1B ad revenue run rate**).
+- **Anthropic / Claude:** rapid rise since Sept 2023 to #3 overall and ahead of Gemini in paying US users (despite Google's automatic migrations). Top-tier share paying USD 100/mo: **7.3%** (vs Google 1.3%, OpenAI 1.1%). Only **8% overlap** between paying ChatGPT and Claude subscribers. 127 new features/models in six months. Focus: prosumers, developers, science (Code Review, Claude Science, Claude Design, Cowork, Fable 5). Monetization: **subscriptions only, no ads; high ARPU**.
+- **Google / Gemini:** focus on creative and multimodal products (Lyria 3 Pro audio/music, Gemini Omni). Monetization: ads + subscription + automatic migration of existing Google users.
 
-The provider/product table gives:
+> **Plain-English explanation (outside `class/`):**
+> - **MAU (Monthly Active Users):** how many unique people open the app at least once a month.
+> - **ARPU (Average Revenue Per User):** average money a company makes per paying user. Anthropic has fewer users than OpenAI, so it focuses on power users (developers, researchers) who gladly pay $100/month — that's why its ARPU is high.
+> - **B2C vs Enterprise vs Prosumer:** B2C = normal everyday consumers; Enterprise = big companies buying licenses for employees; Prosumer = "professional consumer" (individual power users like developers or freelancers).
+> - **Run rate (e.g., USD 1B ad run rate):** taking a recent month's (or quarter's) revenue and multiplying it to estimate a full year. It is a *projection*, not money already in the bank.
+> - **What the 8% overlap means for you:** people who pay for ChatGPT usually *don't* also pay for Claude — users tend to pick one main AI subscription.
 
-| Provider | Focus/examples | Monetization noted |
-|---|---|---|
-| Anthropic | Prosumer/technical deep work; Code Review, Claude Science, Claude Design, Cowork | Subscription without ads; high ARPU. |
-| Google | Creative/multimodal; Lyria 3 Pro audio/music, Gemini Omni | Ads plus subscription; automatic user migration. |
-| OpenAI | Broad horizontal B2C/enterprise; ChatGPT Work, Sites, Dots, Health, Personal Finance, Job Search, Images 2.0 | Multiple tiers; broad reach plus advertising. |
+---
 
-## Lecture 3: Gemini and Google presentation news
+### 2. Gemini 4 Argon & Google Workspace agentic features (Lecture 3)
 
-The slides announce **Gemini 4 Argon** and a “Textbook biology, brought to life right in your browser” item; no further extracted detail is available for those two title slides.
+- **Gemini 4 Argon** and **“Textbook biology, brought to life right in your browser”:** announced as title items; no further detail was provided in the material.
+- **Google Workspace — 5 agentic capabilities** (cited 2026-10-15): Gemini acts as a task **orchestrator** across Gmail, Drive, Docs, Sheets, Slides, and Chat to cut app-switching:
+  1. Finds current project state and builds a multi-slide presentation for management.
+  2. Turns a Drive folder and selected data into a structured table (costs/specs).
+  3. Drafts an email directly from a Doc so you can review and send without leaving Docs.
+  4. Turns a long Gmail thread into a structured brief inside Google Docs.
+  5. Converts text in Docs into an editable presentation deck, optionally using a company template/brand guidelines.
 
-The Google Workspace slide says five new agentic capabilities were added to reduce switching between applications. Gemini acts as a task **orchestrator** across Gmail, Drive, Docs, Sheets, Slides, and Chat, creating suggestions for documents, tables, or presentations from selected sources. The five workflows are:
+> **Plain-English explanation (outside `class/`):**
+> - **Orchestrator:** instead of just answering questions in a chat box, Gemini sits in the middle and coordinates actions *across* apps (Gmail ↔ Docs ↔ Slides) so you don't copy-paste everything manually.
 
-1. Gemini finds the current project state and prepares a multi-slide presentation for management.
-2. From a Drive folder and selected data sources, it creates a clear table for costs or specifications.
-3. Based on a document, it prepares an email draft that can be reviewed and sent without leaving Docs.
-4. Gmail can turn a complex email thread into a structured brief in Google Docs.
-5. Gemini converts text in Docs into an editable slide package, optionally applying a company template or brand guidelines.
+---
 
-The slide cites Google Workspace, “Boost productivity with 5 new agentic AI capabilities,” cited 2026-10-15. These are introductory news slides, not the technical agent/environment lesson.
+### 3. Mistral Vibe (Lecture 6)
 
-## Lecture 6: Mistral Vibe and Anthropic IPO news
+- **What it is:** a combined AI assistant and coding agent (formerly named **Le Chat**; compared to Cursor / GitHub Copilot Workspace). Covers Work (internal-doc research/reports), Code (whole-repo coding, tests, refactoring, migrations, auto-opening PRs), and Automation (repeated tasks via MCP and 100+ connectors).
+- **Interfaces:** web, mobile, CLI, IDE, Slack, desktop.
+- **Pricing:** Free (`USD 0`), Pro (`USD 14.99/mo`, 15 GB, USD 25.50 API credits), Education (`USD 5.99/mo` verified students, USD 15 API credits), Team (`USD 24.99/user/mo`, 30 GB/user, domain verification, export), Enterprise (custom models/agents, SAML SSO = Security Assertion Markup Language single sign-on, audit logs, white-labeling, on-prem).
+- **Key angle:** European data residency, self-hosting, enterprise automation.
+- **Limitations:** Free tier runs out quickly, you still must verify generated code in your own repo, and you need to manage agent permissions.
 
-**Mistral Vibe** is described as a combined AI assistant and coding agent covering conversation, research, documents, business automation, and agentic programming. The slide lists Work/Code/Automation capabilities, web/mobile/CLI/IDE/Slack/desktop interfaces, MCP and connectors, and Free/Pro/Education/Team/Enterprise pricing. It emphasizes European data residency, self-hosting, and enterprise automation.
+> **Plain-English explanation (outside `class/`):**
+> - **European data residency / self-hosting / on-prem:** EU companies (banks, governments, hospitals) often legally *cannot* send customer data to US servers. Hosting the AI inside Europe — or on the company's own servers ("on-premises") — is Mistral's big selling point.
+> - **MCP (Model Context Protocol):** a standard "USB plug" that lets an AI safely connect to external tools (Slack, Jira, databases, Google Drive) without building custom glue code every time.
+> - **PR (Pull Request):** a proposed code change submitted to a repository for review before merging.
 
-The **Anthropic IPO** slide claims a USD 81.3B Nasdaq debut under `ANT`, a USD 83 share price, approximately USD 1.5T fully diluted valuation, and USD 107.3B total transaction capital including a USD 26B private placement. It names Google, Microsoft, Nvidia, and AMD as backers and cautions that later market prices can differ from the IPO price. These are claims within the slide text.
+---
 
-## Lecture 7: Claude Explore and Google Agentický Workspace
+### 4. Anthropic IPO (Lecture 6)
 
-**Claude Explore** is described as beta from 9.12.2026: a gallery of reusable dashboards, calculators, documents, and mini-apps; private Team/Enterprise galleries and public curated gallery; one-click remixing into private copies; sandboxed shared apps without private account-data access; intended to prevent duplicate team work; public gallery unavailable in the EU/UK at launch.
+- **Headline numbers reported:** Nasdaq debut under ticker **`ANT`** on 19 Nov 2026 (priced 18 Nov, closed 20 Nov); **`USD 81.3B`** IPO size (topping SpaceX's reported `USD 75B` record); **`USD 83`** share price (above the `USD 70–78` target band); **~`USD 1.5T`** fully diluted valuation; **`USD 107.3B`** total transaction capital (including a **`USD 26B` private placement**).
+- **Shares sold:** 980M shares (956.4M new from the company + 23.6M from insiders).
+- **Named backers:** Google, Microsoft, Nvidia, AMD.
+- **Financial snapshot reported:** **`USD 81B` annualized run rate** (as of 31 Oct), H1 2026 revenue **`USD 16.3B`**, operating income **`USD 1.6B`**.
+- **Risks mentioned:** compute capex (huge spending on chips/data centers), adoption pace, and the fact that later market prices can differ from the IPO price.
+- Cited sources in the material: Reuters, Anthropic Investor Relations, CNBC, Yahoo Finance.
 
-**Google Agentický Workspace**, described as 9.12.2026 / Gemini 4 Neon, has Gemini agents performing multistep tasks across Gmail, Docs, Sheets, Slides, Drive, and Chat; personal and team “minis” with different accounts/access; a confirmation gateway for external actions such as email and calendar invitations; a sandbox/gateway for code, browsing, and external tools; an admin console for policies, usage, and costs; MCP-based integrations; and staged rollout.
+> **Plain-English explanation (outside `class/`):**
+> - **What is an IPO (Initial Public Offering)?** Before an IPO, a company is *private* — only founders, employees, and rich investors/big tech firms (like Google or Microsoft) can own pieces of it. An IPO means the company **lists on a stock exchange** (here **Nasdaq**, ticker **`ANT`**) so *anyone* in the public can buy or sell small ownership slices (**shares**).
+> - **Why did Anthropic do it?** Two main reasons:
+>   1. **Raise huge cash** (`USD 81.3B` + `USD 26B` private placement) to buy massive amounts of GPUs, data centers, and electricity (**compute capex**) needed to train and run bigger models.
+>   2. **Let early investors and employees cash out** (the 23.6M insider shares sold) — otherwise their stock is stuck and unspendable.
+> - **What do the numbers mean in simple terms?**
+>   - **`USD 83` share price (above `USD 70–78` target):** demand was so high that buyers paid *more* than Anthropic initially expected to ask.
+>   - **`~USD 1.5T` fully diluted valuation:** what the *entire company* is worth on paper if you count every share that exists *plus* employee stock options not yet exercised.
+>   - **Private placement (`USD 26B`):** big institutional investors bought a giant chunk of shares directly in a separate deal alongside the public listing.
+>   - **H1 2026 revenue `USD 16.3B` vs operating income `USD 1.6B`:** in the first half of 2026, customers paid Anthropic `$16.3B` total; after paying normal operating costs (servers, salaries, etc.), `$1.6B` was left as operating profit. That's unusual for an AI lab — many lose money — and it explains why investors hyped it.
+>   - **Risk ("price can differ after IPO"):** IPO hype often pushes day-one prices sky-high. If AI spending (**compute capex**) grows faster than customer demand (**adoption**), the stock price can drop sharply later.
+> - **What happens to *you* as a regular Claude user?**
+>   - **Short term:** almost nothing changes day-to-day — Claude still works the same, and your subscription doesn't turn into stock.
+>   - **Medium/long term:** as a public company, Anthropic now answers to **Wall Street shareholders** every quarter (public financial reports every 3 months). That creates pressure to **keep growing revenue and profit** — which could mean pricier tiers, usage caps, enterprise focus, or eventually new ways to monetize (though it still positions itself as subscription-only with no ads). On the flip side, having `$100B+` in fresh cash makes it much less likely to run out of money and helps fund faster models/data centers.
 
-Governance limitations printed in the slides are extensive: no CSE, Access Transparency/Management/Approvals support for these agents and agents cannot read/create CSE files; Context-Aware Access is not enforced on background agent actions; Workspace DLP does not scan prompts, memory, outputs, or third-party data; prompts/tasks are stored separately and history disabling, Data Export, Takeout, and Vault do not cover agents; domain transfer permanently deletes agents, settings, connectors, plans, memory, and history; HIPAA/BAA, ISO/SOC, FedRAMP, CJIS, ITAR, FINRA, SEC, PCI-DSS, Assured Controls, and Data Regions are described as unsupported; coworker agents may collide with user accounts and cannot receive a separate domain; personal/coworker agents can only be enabled organization-wide and deleted agents cannot be restored. The practical recommendation is that regulated organizations verify compliance before broad deployment.
+---
 
-## Lecture 8: Gemini Tasks, graphics, OpenAI Dots, Vatican, Uber
+### 5. Claude Explore (Lecture 7)
 
-**Gemini Tasks** supports one-off or daily/weekly/monthly scheduled prompts, summaries, inbox/calendar overviews, and repeated research; manageable tasks and notifications; described for supported Google AI Pro/Ultra and Workspace plans on web/mobile.
+- **What it is:** beta from 9.12.2026 — a gallery of reusable dashboards, calculators, documents, and mini-apps.
+- **Structure:** private Team/Enterprise galleries (admins can highlight items for newcomers) + public curated gallery (usable without login, **unavailable in EU/UK at launch**).
+- **Key features:** one-click remixing into a private copy (example: *“add approval step”*), sandboxed shared apps with no access to your private account data. Categories: Productivity, Learning & study, Personal finance, Data visualization, Creative writing, Games. Goal: stop teams from rebuilding the same tool twice.
 
-**Gemini Nano Banana 3** is described as layered output with `Base`, `SVG & Text`, and `Alpha`; editable SVG text; claimed style consistency with a supplied brand manual.
+> **Plain-English explanation (outside `class/`):**
+> - Think of it like a **mini "App Store" / template gallery** for interactive widgets made by Claude. **"Sandboxed"** means an app someone shared with you runs in a sealed box — it cannot read your private chats, emails, or files.
 
-**OpenAI Dots** provides contextual overviews, prompts, and quick actions embedded in workflows; modular interactions and user controls; described for staged EU/EEA/UK expansion with GDPR, privacy, and regional data-storage provisions.
+---
 
-The **Vatican AI commission** item says Cardinal Michael Czerny S.J. from Brno is described as leader; the commission has seven institutions; goals include technical oversight, information sharing, policy coordination, dialogue, and AI-use rules. The slide emphasizes interdisciplinary technical, ethical, legal, and social governance, references *Antiqua et Nova* from January 2025, and connects the topic to human dignity, justice, and work.
+### 6. Google Agentický Workspace (Lecture 7)
 
-**Uber Vibe**, dated 10.12.2026 in the slide, is described as an MCP-based architecture combining router, tests, and access, with reported `30,000+` AI apps, `25,000+` users, `15,000` migrations in one day, and `100` hours/month saved. The pipeline is `Spec → Build → Check → Browser → Publish → Share`; it uses live `spec.md` and E2E tests, one-off migration code, identity passthrough instead of stored passwords, and human confirmation for deletion/transfer. Agents' “skills” reference 66 tools with context.
+- **What it is:** dated 9.12.2026 / Gemini 4 Neon — Gemini agents doing multi-step tasks across Gmail, Docs, Sheets, Slides, Drive, and Chat.
+- **Two types of "minis" (agents):**
+  - **Personal minis:** act under *your* identity with access only to files you can see.
+  - **Team minis:** have their own Workspace account (`name@agents.yourcompany.com`) and start with *zero* access to Drive, calendar, or cloud PC.
+- **Controls & co-presence:** confirmation gateway for external actions (sending emails, calendar invites); sandbox/gateway for code/browsing/tools; admin console (`gemini.admin.google.com`) for policies, usage, and cost; MCP integrations (Jira, M365, Salesforce, ServiceNow, Slack); Chat/Docs mentions, comments, cursor movement, edit suggestions with version history. Unconsented data is not human-reviewed or used to train base Gemini models.
+- **Rollout:** staged — Business Standard/Plus Starter (web/mobile only), Enterprise/regulated residency early 2027, later Enterprise Starter/Education/personal Google One.
+- **Major governance/compliance limits:** no CSE (agents cannot read/create CSE files), no Access Transparency/Management/Approvals; Context-Aware Access not enforced on background agent actions; **Gemini DLP** does not scan agent prompts/memory/outputs/third-party data (ordinary DLP for Drive/Chat/Gmail still applies); prompts/tasks stored separately and excluded from history-off, Data Export, Takeout, and Vault; deleting an agent is permanent and domain transfer wipes everything; no HIPAA/BAA, ISO/SOC, FedRAMP, CJIS, ITAR, FINRA, SEC, PCI-DSS, Assured Controls, or Data Regions; coworker agents can collide with user accounts; enabled org-wide only; Workspace Intelligence off for these agents.
 
-**UberBench**, dated 16.12.2026, reports AI share of pull requests above 70% and 15× growth over eight months. It uses 1,075 real tasks: go-code 363, Java 416, uber-one 296; 19 models from five vendors; and reduced benchmark time from three days to under two hours. The pipeline is real PR → clean task → own sandbox → hidden tests that must initially fail → leak prevention → scored tests/quality. Lessons printed are that public small-repo benchmarks do not represent large monorepos, no single model wins every task, and token price alone is misleading because total token consumption matters. Reported average engineering sessions are roughly 35 steps, 0.7–9 million tokens, and 2.5–23 minutes. The practical implication is to evaluate naming, scope control, clean code, and error handling, and choose models using measured task-level data.
+> **Plain-English explanation (outside `class/`):**
+> - **All those scary acronyms (CSE, DLP, HIPAA, SOC, FedRAMP, PCI-DSS, etc.):** these are **security and privacy compliance rules** required by banks, hospitals, and governments.
+>   - **DLP (Data Loss Prevention):** automatic scanners that stop people from accidentally leaking secrets (like credit card numbers).
+>   - **CSE (Client-Side Encryption):** files locked with keys only the customer holds, so even Google can't read them.
+> - **Bottom line:** cool feature for normal companies, **not ready yet** for heavily regulated industries (healthcare, banking, defense) — admins must check compliance before turning it on.
 
-## Additional slide details (time-sensitive and unverified)
+---
 
-### Lecture 2
+### 7. Gemini Tasks & Nano Banana 3 (Lecture 8)
 
-- OpenAI/ChatGPT is described as having the broadest demographic reach, with a balanced gender/income ratio and dominance across most US states. The provider table also reports OpenAI advertising revenue at a **USD 1 billion run rate**.
+- **Gemini Tasks:** one-off or scheduled (daily/weekly/monthly) prompts, summaries, inbox/calendar overviews, and repeated research. Created in chat or Scheduled actions menu; can view, pause, edit, delete, and get notifications. For Google AI Pro/Ultra and Workspace plans (web/mobile).
+- **Gemini Nano Banana 3:** image/graphic output split into editable layers (`Base`, `SVG & Text`, `Alpha`), with editable SVG text and style consistency matching a supplied brand manual.
 
-### Lecture 6 — Mistral Vibe
+> **Plain-English explanation (outside `class/`):**
+> - **Gemini Tasks** = setting an AI "alarm clock" that automatically runs a prompt every morning/week and notifies you when it's done.
+> - **Layered output (`Base`, `SVG & Text`, `Alpha`):** instead of one flat PNG where typos can't be fixed, the AI separates background, editable text/vector graphics (SVG), and transparency (Alpha) — much more useful for designers.
 
-- **Free:** `USD 0`; **Pro:** `USD 14.99/month` with 15 GB and `USD 25.50` API credits; **Education:** `USD 5.99/month` for verified students with `USD 15` monthly API credits; **Team:** `USD 24.99/user/month` with 30 GB/user, domain verification, and data/connector export; **Enterprise:** custom models/agents, SAML SSO, audit logs, white-labeling, and on-premises deployment.
-- Work/Code/Automation include internal-document research and reports, whole-repo coding/tests/refactoring/migrations with automatic PR opening, and repeated-task automation with MCP and 100+ connectors.
-- Stated limitations are rapid Free-tier exhaustion, verifying code in one's own repository, and managing agent permissions.
+---
 
-### Lecture 6 — Anthropic IPO
+### 8. OpenAI Dots (Lecture 8)
 
-- The slide reports 980M shares sold (956.4M company + 23.6M insiders), trading debut on 19 Nov 2026 after pricing on 18 Nov, offering close on 20 Nov, and a price above the `USD 70–78` target band.
-- It reports an `USD 81B` annualized run rate as of 31 Oct, H1 2026 revenue of `USD 16.3B`, and operating income of `USD 1.6B`; printed sources are Reuters, Anthropic Investor Relations, CNBC, and Yahoo Finance.
+- **What it is:** contextual overviews, prompts, and quick actions embedded directly in workflows; modular interactions with customizable triggers, pause controls, and transparent workspace permissions.
+- **Rollout:** ChatGPT Plus, Team, and Enterprise plans (web, desktop, mobile); staged EU/EEA (European Economic Area)/UK expansion with GDPR (General Data Protection Regulation), privacy, and regional data-storage provisions.
 
-### Lecture 7 — Claude Explore
+> **Plain-English explanation (outside `class/`):**
+> - **GDPR / regional data storage:** European privacy law requiring companies to handle personal data carefully and often store it in EU servers — which is why OpenAI rolled this out to Europe in stages.
 
-- Categories: Productivity, Learning & study, Personal finance, Data visualization, Creative writing, and Games. The public gallery is usable without login; administrators can highlight useful artifacts for newcomers; the remix example is **“add approval step”**.
+---
 
-### Lecture 7 — Google Agentický Workspace
+### 9. Vatican AI Commission (Lecture 8)
 
-- Personal minis act under the user's identity with access only to permitted files. Team minis use their own verified Workspace account (`name@agents.yourcompany.com`) and start with zero access to Drive, calendar, and cloud PC.
-- Co-presence includes Chat/Docs mentions and comments, cursor movement, and edit suggestions with version history. Unconsented data is not human-reviewed or used to train the basic Gemini models.
-- The admin console is `gemini.admin.google.com`; MCP integrations include Jira, M365, Salesforce, ServiceNow, and Slack.
-- Rollout specifics include Business Standard/Plus Starter web/mobile only, Enterprise/regulated residency in early 2027, later Enterprise Starter/Education/personal Google One waves, and team minis preceding personal and multi-user collaboration.
-- Workspace Intelligence is off for Gmail, Drive, Calendar, and Chat agents; only basic service on/off controls apply.
+- **Who:** led by Cardinal Michael Czerny S.J. (from Brno); involves seven Vatican institutions (Dicasteries for Integral Human Development, Doctrine of the Faith, Culture & Education, Communication; Pontifical Academies for Life, Sciences, Social Sciences).
+- **Goals:** technical oversight, info sharing, policy coordination, dialogue, and AI-use rules — combining technical, ethical, legal, and social governance. References *Antiqua et Nova* (Jan 2025) and Pope Leo XIV's focus on human dignity, justice, and work.
 
-### Lecture 8
+---
 
-- **Gemini Tasks:** tasks can be created directly in chat or from the Scheduled actions menu; users can view, pause, edit, and delete active tasks and receive notifications when results are ready.
-- **OpenAI Dots:** users can customize triggers, pause active Dots, and transparently manage workspace permissions. Rollout covers supported ChatGPT Plus, Team, and Enterprise plans on web and desktop/mobile applications.
-- **Vatican AI commission:** the seven source-named institutions are Dikasteria pro podporu integrálního lidského rozvoje; Dikasteria pro nauku víry; Dikasteria pro kulturu a vzdělání; Dikasteria pro komunikaci; Papežské akademie pro život; Papežské akademie věd; and Papežské akademie společenských věd. The slide also connects the item to Pope Leo XIV's emphasis on human dignity, justice, and work.
-- **Uber Vibe:** 7,500+ apps per week, approximately 50% of users outside Engineering, agents writing 30,000+ lines of one-off migration code, 25M lines (100 GB) migrated in two weeks with up to 6× speedup, and human confirmation for deletion/transfer within 30 minutes.
-- **UberBench:** the 1,075 tasks were derived from approximately 50,000 sessions. On go-code, 11 models shared first place and price per task differed by more than 5×; a model with 2× the token price was cheaper because it read approximately 2× fewer tokens. The slide says models change every few weeks.
+### 10. Uber Vibe (Lecture 8)
 
-### Final lecture 6–8 details
+- **What it is** (dated 10.12.2026): internal MCP-based app-building platform combining router, tests, and access. Agents' "skills" reference 66 tools with context.
+- **Pipeline:** `Spec → Build → Check → Browser → Publish → Share` using live `spec.md`, E2E tests, identity passthrough (no stored passwords), and human confirmation within 30 min for deletion/transfer.
+- **Reported impact:** `30,000+` AI apps (`7,500+/week`), `25,000+` users (~50% outside Engineering), `15,000` migrations in one day (`30,000+` lines of one-off migration code, 25M lines / 100 GB migrated in 2 weeks, up to 6× speedup), `100` hours/month saved, zero collisions/outages, and a 180-day inventory forecast.
 
-- Mistral Vibe was formerly named **Le Chat**; the slide compares it with **Cursor / GitHub Copilot Workspace**.
-- The Anthropic IPO item also mentions the **SpaceX USD 75B record** and compute-capex/adoption risks.
-- Governance qualification: ordinary DLP for **Drive, Chat, and Gmail still applies**; the restrictions are through **Gemini DLP rules**.
-- Uber Vibe includes zero collisions/outages and a **180-day inventory forecast**.
-- UberBench includes `S≈P×Q`, **“goal, not method”**, and the engineer role of designing measurement.
+> **Plain-English explanation (outside `class/`):**
+> - **Identity passthrough:** the AI uses *your* existing permissions instead of storing a master password.
+> - **E2E (End-to-End) tests:** automated checks that click through the app like a real user to make sure it actually works before publishing.
+> - **Why it matters:** half the builders aren't even software engineers — internal AI tools let non-devs build safe, tested mini-apps.
+
+---
+
+### 11. UberBench (Lecture 8)
+
+- **What it is** (dated 16.12.2026): internal coding benchmark built from **1,075 real tasks** (derived from ~50,000 sessions): go-code (363), Java (416), uber-one (296). Tested **19 models from 5 vendors**. AI share of PRs reported **above 70%** (15× growth in 8 months). Benchmark runtime cut from 3 days to under 2 hours.
+- **Pipeline:** real PR → clean task → own sandbox → hidden tests (must initially fail) → leak prevention → scored tests/quality.
+- **Key findings:**
+  - Public small-repo benchmarks do **not** reflect huge real-world monorepos.
+  - No single model wins every task — on go-code, 11 models tied for 1st, yet **cost per task varied >5×** (a model with 2× higher token price ended up *cheaper* because it read ~2× fewer tokens!).
+  - Average engineering session: ~35 steps, 0.7–9M tokens, 2.5–23 min.
+  - Takeaway: `S ≈ P × Q`, **“goal, not method”**, evaluate naming/scope/clean code/error handling, and pick models using real task-level measurements (since models change every few weeks).
+
+> **Plain-English explanation (outside `class/`):**
+> - **Monorepo:** one giant code repository containing millions of lines of code across many services — way harder for AI to navigate than tiny textbook puzzles.
+> - **Hidden tests that must initially fail:** proves the AI actually *fixed* the bug instead of passing by luck or cheating by seeing the test answer beforehand ("leak prevention").
+> - **Token price trap:** paying `$2` per million tokens can be *cheaper* than paying `$1` per million tokens if the smarter model solves the task using half as many tokens.
+
+---
+
+## Sources
+
+- `class/2026_Lekce_02_Pokrocile_techniky.pdf`
+- `class/Lekce_03-Uvod_do_agentu_a_Vlastnosti_prostredi.pdf`
+- `class/2026_Lekce_06_CZ_Neinformovane_metody_-_BDI_.pdf`
+- `class/2026_Lekce_07_CZ_Stochasticke_prostredi.pdf`
+- `class/2026_Lekce_08_CZ_MAS.pdf`

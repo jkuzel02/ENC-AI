@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="agent-types" name="Five agent types">
+    <mxGraphModel dx="1200" dy="764" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="764" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="t1" value="[Photo: Smart wall thermostat]&lt;br&gt;&lt;b&gt;1. Simple reflex&lt;/b&gt;&lt;br&gt;Current percept → Rule → Action&lt;br&gt;Ignores past states and future plans.&lt;br&gt;Ex: Thermostat turns on heating" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="40" y="92" width="350" height="304" as="geometry"/>
+        </mxCell>
+        <mxCell id="t2" value="[Photo: Indoor mobile robot]&lt;br&gt;&lt;b&gt;2. Model-based reflex&lt;/b&gt;&lt;br&gt;Percept + model → Rule → Action&lt;br&gt;Tracks previous states; handles partial observability.&lt;br&gt;Ex: Robot remembers room position" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="425" y="92" width="350" height="304" as="geometry"/>
+        </mxCell>
+        <mxCell id="t3" value="[Photo: Autonomous vehicle]&lt;br&gt;&lt;b&gt;3. Goal-based&lt;/b&gt;&lt;br&gt;State + goal → Plan → Action&lt;br&gt;Evaluates future states against goal.&lt;br&gt;Ex: Autonomous vehicle routes home" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#0d9488;" vertex="1" parent="1">
+          <mxGeometry x="810" y="92" width="350" height="304" as="geometry"/>
+        </mxCell>
+        <mxCell id="t4" value="[Photo: Car GPS route options]&lt;br&gt;&lt;b&gt;4. Utility-based&lt;/b&gt;&lt;br&gt;Competing outcomes → Score → Best action&lt;br&gt;Ranks how preferable goal-satisfying outcomes are.&lt;br&gt;Ex (outside class/): Route balancing time, safety, and fuel" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;" vertex="1" parent="1">
+          <mxGeometry x="130" y="414" width="450" height="296" as="geometry"/>
+        </mxCell>
+        <mxCell id="t5" value="[Photo: Wooden chessboard]&lt;br&gt;&lt;b&gt;5. Learning&lt;/b&gt;&lt;br&gt;Experience + feedback → Update behavior&lt;br&gt;Optimizes its policy over time through learning.&lt;br&gt;Ex: Chess program improves from lost games" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f3ff;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="620" y="414" width="450" height="296" as="geometry"/>
+        </mxCell>
+        <mxCell id="bar" value="Progression: current percept → + internal state → + explicit goal → + utility ranking → + learning from feedback" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="130" y="724" width="940" height="24" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

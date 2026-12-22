@@ -1,7 +1,5 @@
 # 09 — Multi-agent systems and structured handoffs
 
-Sources: `class/2026_Lekce_08_CZ_MAS.pdf` and `class/2026-ENC-AI_Seminar_04_(Lab_worksheet).pdf` with its Markdown/ZIP copy. The PDF and Markdown versions of Seminar 4 contain the same worksheet and are consolidated.
-
 ## MAS foundations
 
 A **multi-agent system (MAS)** is a system composed of multiple autonomous agents operating in the same environment. The lecture assumes agents are intelligent and act strategically; every agent has its own information about the world and other agents and its own utility function depending on the outcome; the outcome depends on the actions of all agents. Agents that do not behave strategically are treated as part of **nature**, a special agent-like component with no preferences and no strategic action.
@@ -17,9 +15,9 @@ A MAS always consists of **agents + environment**. Typical additional components
 | Hierarchical | Structured levels; higher-level agents direct and coordinate lower-level agents; utility may depend on role. |
 | Heterogeneous | Different agent types, capabilities, goals, tasks, or operating-environment parts; utility and coordination must accommodate heterogeneity. |
 
-The slides use `u_S` for utility alone, `u_C` for utility with cooperating agents, and `u_M` for utility with non-cooperating agents. These inequalities are illustrative scenario models, not universal laws.
+Notation: `u_S` is utility alone, `u_C` is utility with cooperating agents, and `u_M` is utility with non-cooperating agents. These inequalities are illustrative scenario models, not universal laws.
 
-| Scenario | Meaning | Slide inequality |
+| Scenario | Meaning | Inequality |
 |---|---|---|
 | Cooperation | Agents share or agree on common goals. | `u_C>u_S` |
 | Coordination | Different goals, but agreement on a nonconflicting course of action. | `u_S≥ u_C>u_M` |
@@ -221,3 +219,9 @@ The submission checklist is the ReAct prompt and simulated log, Security Auditor
 ### Additional blackboard detail
 
 - Blackboard advantages include **analysis and repeated data reuse**.
+
+---
+
+## Sources
+
+- `class/2026_Lekce_08_CZ_MAS.pdf` and `class/2026-ENC-AI_Seminar_04_(Lab_worksheet).pdf` with its Markdown/ZIP copy. The PDF and Markdown versions of Seminar 4 contain the same worksheet and are consolidated.

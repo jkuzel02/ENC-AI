@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+  <title id="title">API message roles</title>
+  <desc id="desc">Stacked structure of System, User (with instructions and untrusted data delimiters), and Assistant messages sent to an LLM to produce the next Assistant response.</desc>
+  <defs>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="460" fill="#ffffff"/>
+  <text x="40" y="42" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#0f172a">API message roles</text>
+  <text x="40" y="68" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Structured roles separate instructions, input data, and conversation history</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- 1. System -->
+    <rect x="60" y="102" width="600" height="72" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <g transform="translate(82 122) scale(1.2)" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3 20 6v6c0 5-3 8-8 10-5-2-8-5-8-10V6l8-3Z"/>
+      <path d="m9 12 2 2 4-4"/>
+    </g>
+    <text x="122" y="133" font-size="16" font-weight="bold" fill="#0f172a">1. System</text>
+    <text x="122" y="156" font-size="13" fill="#334155">invariant role, behavior &amp; constraints</text>
+    <rect x="498" y="122" width="140" height="30" rx="6" fill="#dbeafe" stroke="#93c5fd"/>
+    <text x="568" y="142" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a8a">highest weight</text>
+
+    <!-- 2. User -->
+    <rect x="60" y="190" width="600" height="86" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <g transform="translate(82 199) scale(0.95)" fill="none" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="8" r="4"/>
+      <path d="M5 20c0-3.5 3.1-6 7-6s7 2.5 7 6"/>
+    </g>
+    <text x="114" y="218" font-size="16" font-weight="bold" fill="#0f172a">2. User</text>
+    <rect x="86" y="229" width="262" height="32" rx="6" fill="#f8fafc" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="217" y="250" text-anchor="middle" font-size="12" font-family="Courier New, monospace" fill="#1e3a8a">&lt;instructions&gt; task &lt;/instructions&gt;</text>
+    <rect x="366" y="229" width="272" height="32" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="502" y="250" text-anchor="middle" font-size="12" font-family="Courier New, monospace" fill="#9a3412">&lt;data&gt; untrusted input &lt;/data&gt;</text>
+
+    <!-- 3. Assistant -->
+    <rect x="60" y="292" width="600" height="72" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+    <g transform="translate(82 312) scale(1.2)" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="7" width="16" height="11" rx="3"/>
+      <path d="M12 3v4M9 12h.01M15 12h.01M9 15h6"/>
+    </g>
+    <text x="122" y="323" font-size="16" font-weight="bold" fill="#0f172a">3. Assistant</text>
+    <text x="122" y="346" font-size="13" fill="#475569">previous output (history) or optional prefill</text>
+
+    <!-- Curly/bracket connector to LLM -->
+    <path d="M 660 138 L 692 138 L 692 328 L 660 328" fill="none" stroke="#64748b" stroke-width="2"/>
+    <line x1="692" y1="233" x2="736" y2="233" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+    <!-- LLM box -->
+    <rect x="740" y="190" width="130" height="86" rx="12" fill="#0f172a"/>
+    <g transform="translate(792 200) scale(1.05)" fill="none" stroke="#93c5fd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="6" y="6" width="12" height="12" rx="2"/>
+      <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+    </g>
+    <text x="805" y="254" text-anchor="middle" font-size="20" font-weight="bold" fill="#f8fafc">LLM</text>
+
+    <!-- Arrow LLM -> Output -->
+    <line x1="870" y1="233" x2="936" y2="233" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+    <!-- Output box -->
+    <rect x="940" y="190" width="200" height="86" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="1040" y="227" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">Next Assistant</text>
+    <text x="1040" y="250" text-anchor="middle" font-size="14" fill="#334155">response</text>
+  </g>
+
+  <!-- Caution footer -->
+  <rect x="60" y="392" width="1080" height="46" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <g transform="translate(88 402) scale(1.05)" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3 21 19H3L12 3Z"/>
+    <path d="M12 9v4M12 16h.01"/>
+  </g>
+  <text x="612" y="421" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#9a3412">Delimiters reduce—but do not eliminate—prompt injection. Role labels shape behavior; they do not guarantee truth or safety.</text>
+</svg>

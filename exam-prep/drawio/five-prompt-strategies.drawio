@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="five-prompt-strategies" name="Five advanced prompt strategies">
+    <mxGraphModel dx="1200" dy="540" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="540" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="r1" value="1. Constraint stacking — When: output is shallow/bloated | How: stack rules together → sharper writing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="40" y="96" width="1120" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="r2" value="2. Reversal prompts — When: you want sharper explanation | How: worst answer (✕) → best rewrite (✓) → explain why" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;" vertex="1" parent="1">
+          <mxGeometry x="40" y="182" width="1120" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="r3" value="3. Perspective swap — When: answer feels one-sided | How: 3 experts (Psychologist, Analyst, CMO) → 1 action plan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="40" y="268" width="1120" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="r4" value="4. Scaffolding — When: task is too big for 1 jump | How: steps → key decisions → build final system" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="40" y="354" width="1120" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="r5" value="5. High-res objective — When: model guesses your intent | How: audience + context + deliverables + hard limit → exact output" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="40" y="440" width="1120" height="72" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

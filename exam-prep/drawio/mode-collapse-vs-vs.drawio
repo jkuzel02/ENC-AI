@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="mode-collapse-vs-vs" name="Mode collapse vs Verbalized Sampling">
+    <mxGraphModel dx="1200" dy="420" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="420" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="mc" value="RLHF Mode Collapse&lt;br&gt;Typicality bias narrows distribution&lt;br&gt;→ 1 safe, predictable answer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;" vertex="1" parent="1">
+          <mxGeometry x="60" y="102" width="510" height="236" as="geometry"/>
+        </mxCell>
+        <mxCell id="vs" value="Verbalized Sampling (VS)&lt;br&gt;Ask for multiple answers + probabilities&lt;br&gt;→ accesses intact pretrained diversity (1.6–2.1×)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="630" y="102" width="510" height="236" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer" value="VS requires no retraining: it prompts the model to approximate its broader pretrained distribution." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#e2e8f0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="356" width="1080" height="44" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

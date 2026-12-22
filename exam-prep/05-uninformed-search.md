@@ -1,7 +1,5 @@
 # 05 — Uninformed search and deterministic planning
 
-Sources: `class/2026_Lekce_04_Agent_Decision_Making.pdf`, `class/2026_Lekce_05_CZ_Deterministic_Planovani_BIDI.pdf`, and the uninformed-search portion of `class/2026_Lekce_06_CZ_Neinformovane_metody_-_BDI_.pdf`. Repeated slides are consolidated here.
-
 ## Transition systems and plans
 
 A basic discrete transition system is `(S,T)`, where `S` is a finite, nonempty set of states and `T⊆ S× S` is a binary relation. An agent-oriented transition system is `(S,A,γ(s,a))`: `S` is states, `A` is a finite action set, and `γ(s,a) → s'` is the transition function. Action `a` is applicable in state `s_i` exactly when `γ(s_i,a)≠∅`.
@@ -34,12 +32,12 @@ The search state is commonly divided into **fringe/frontier** (discovered but no
 
 | Algorithm | Expansion rule | Main data structure | Completeness / optimality | Main practical issue |
 |---|---|---|---|---|
-| BFS | Smallest depth | FIFO | Complete and optimal in actions/depth | Exponential memory. |
-| DFS | Greatest depth | LIFO | Not optimal; tree version needs duplicate/finite qualifications | Can follow deep nonoptimal paths. |
-| DLS | DFS with fixed limit `l` | Stack | Complete if `l≥ d`; optimal if `l=d` | Wrong limit can miss or degrade a solution. |
-| IDS | Repeated DLS with `l=0,1,…,d` | Stack repeated | Complete and optimal | Repeated work, but low memory. |
-| BIDI | Forward and backward search | Two search fronts | Source claims complete/optimal tree version | Goal choice, intersection, path reconstruction, memory. |
-| UCS | Lowest total path cost `g` | Priority queue | Complete with positive-cost condition; optimal | Zero-cost cycles; cost-based complexity. |
+| BFS (Breadth-First Search) | Smallest depth | FIFO (first-in, first-out) | Complete and optimal in actions/depth | Exponential memory. |
+| DFS (Depth-First Search) | Greatest depth | LIFO (last-in, first-out) | Not optimal; tree version needs duplicate/finite qualifications | Can follow deep nonoptimal paths. |
+| DLS (Depth-Limited Search) | DFS with fixed limit `l` | Stack | Complete if `l≥ d`; optimal if `l=d` | Wrong limit can miss or degrade a solution. |
+| IDS (Iterative Deepening Search) | Repeated DLS with `l=0,1,…,d` | Stack repeated | Complete and optimal | Repeated work, but low memory. |
+| BIDI (Bidirectional Search) | Forward and backward search | Two search fronts | Source claims complete/optimal tree version | Goal choice, intersection, path reconstruction, memory. |
+| UCS (Uniform-Cost Search) | Lowest total path cost `g` | Priority queue | Complete with positive-cost condition; optimal | Zero-cost cycles; cost-based complexity. |
 
 ![Uninformed search comparison](img/uninformed-search-comparison.svg)
 
@@ -49,7 +47,7 @@ BFS expands the state with smallest depth and uses a FIFO queue. It finds a path
 
 For branching factor `b` and shallowest goal depth `d`, the usual asymptotic time and space are `O(b^d)`. Counting generated successors but not the root gives `N=Σ(i=1..d) b^i=(b^(d+1)-b)/(b-1)`; including the root gives `Σ(i=0..d) b^i`. The source's alternative bound is written `O(b^(1+d))`; the counting convention matters.
 
-The slide's illustrative assumptions are 1,000 B per vertex, one million generated vertices per second, and `b=10`:
+Illustrative assumptions: 1,000 B per vertex, one million generated vertices per second, and `b=10`:
 
 | Depth `d` | Approx. vertices | Time | Memory |
 |---:|---:|---:|---:|
@@ -77,11 +75,11 @@ DLS modifies DFS with a fixed maximum depth `l`; deeper states are ignored. With
 - `l<d` misses the goal;
 - `l>d` does not guarantee optimality.
 
-The reconstructed tree complexities are time `O(b^l)` and space `O(bl)`; the corresponding formula cells are blank in the extracted slides.
+The reconstructed tree complexities are time `O(b^l)` and space `O(bl)`; the corresponding formula cells are blank in the extracted PDF.
 
 ### Iterative Deepening Search (IDS)
 
-IDS repeatedly runs DLS until a goal is found, increasing the limit `l=0,1,2,3,…,d`. It combines DFS's low memory requirements with BFS's completeness and optimality and is particularly suitable when approximate solution depth is known. Time complexity is approximately the same as BFS; the slides describe memory as `O(bd)`.
+IDS repeatedly runs DLS until a goal is found, increasing the limit `l=0,1,2,3,…,d`. It combines DFS's low memory requirements with BFS's completeness and optimality and is particularly suitable when approximate solution depth is known. Time complexity is approximately the same as BFS; memory is `O(bd)`.
 
 For `b=10,d=5`, using the BFS table's successor-counting convention:
 
@@ -129,7 +127,7 @@ where `ε` is the lowest action/path cost and `C^*` is optimal path cost. This c
 
 ## Source limitations
 
-Several worked board diagrams and complexity-table cells are images or blank in text extraction. The formulas above are either visible in the extracted text or explicitly reconstructed from the surrounding definitions; they should be checked against the original slides when an exact diagram or notation is needed.
+Several worked board diagrams and complexity-table cells are images or blank in text extraction. The formulas above are either visible in the extracted text or explicitly reconstructed from the surrounding definitions; check the original PDF when an exact diagram or notation is needed.
 
 ## Worked traces and terminology
 
@@ -145,3 +143,9 @@ DFS branches: v6=v5a1/3, v7=v5a3/3, v8=v7a4/4.
 Duplicate-check sequence: v5=v4a1/3; v6=v5a3/4; v7=v6a2/5.
 DLS/IDS: intermediate v4=v2a4/2 and v5=v4a1/3, with path backtracking and repeated expansions at IDS limits 0–3.
 ```
+
+---
+
+## Sources
+
+- `class/2026_Lekce_04_Agent_Decision_Making.pdf`, `class/2026_Lekce_05_CZ_Deterministic_Planovani_BIDI.pdf`, and the uninformed-search portion of `class/2026_Lekce_06_CZ_Neinformovane_metody_-_BDI_.pdf`. Repeated material is consolidated here.

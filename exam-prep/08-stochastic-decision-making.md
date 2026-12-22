@@ -1,10 +1,8 @@
 # 08 — Stochastic decision-making
 
-Source: `class/2026_Lekce_07_CZ_Stochasticke_prostredi.pdf`, especially “Rozhodování ve stochastickém prostředí”, “Jednostupňové rozhodovací sítě”, “Rozhodovací síť”, and “Markovův rozhodovací proces”.
-
 ## Stochastic environments and one-shot decisions
 
-A stochastic environment is one in which actions do not always lead to the same result. The decision theory in the slides assumes that the agent knows its available actions, can describe each action's effects by a probability distribution over outcomes, and expresses preferences over outcomes through utility functions.
+A stochastic environment is one in which actions do not always lead to the same result. This decision-theory model assumes that the agent knows its available actions, can describe each action's effects by a probability distribution over outcomes, and expresses preferences over outcomes through utility functions.
 
 **Decision variables** model the agent's choices; **chance/random variables** model random events. Both require explicitly defined domains. A **possible world** `ω` is a complete combination of variable values relevant to the system or agent.
 
@@ -20,7 +18,7 @@ Terminal outcomes additionally use `rychlost ∈ {rychlá, pomalá}`, `spotřeba
 
 In a decision tree, squares are decision nodes (decision variables), circles are chance nodes (chance variables), triangles are terminal outcomes (possible worlds `ω`), and arrows are labeled by actions or random events. Edge labels need not literally equal variable values. The assigned order is armor decision → route decision → fall chance node → terminal world.
 
-The terminal outcomes printed in the slide are:
+Terminal outcomes:
 
 | Armor | Route | Fall | Outcome |
 |---|---|---|---|
@@ -33,7 +31,7 @@ The terminal outcomes printed in the slide are:
 | ne | dlouhá | ano | pomalé, malá spotřeba, těžké poškození |
 | ne | dlouhá | ne | pomalé, malá spotřeba, bez poškození |
 
-Using the slide's utility table reproduced below, the best possible world is **no armor + short route + no fall**, `u=100`; the worst is **no armor + long route + fall**, `u=0`.
+Using the utility table reproduced below, the best possible world is **no armor + short route + no fall**, `u=100`; the worst is **no armor + long route + fall**, `u=0`.
 
 For a one-shot decision, choose the action with highest expected utility:
 
@@ -43,7 +41,7 @@ EU(a)=Σ(ω) P(ω∣ a)u(ω), a^*=arg max_a EU(a).
 ```
 
 
-This standard formula is reconstructed from the surrounding definition because the slide formula image was not fully extracted.
+This standard formula is reconstructed from the surrounding definition because the original formula image was not fully extracted.
 
 ## Single-stage decision networks
 
@@ -103,7 +101,7 @@ It returns optimal policy `d^*` and expected utility `v^*`. No nodes can be prun
 | ne | krátká | `0.2(3)+0.8(100)` | 80.60 |
 | ne | dlouhá | `0.01(0)+0.99(80)` | 79.20 |
 
-From the printed numbers, the optimal policy is **wear armor + choose short route**, with expected utility **83**. The slide labels the last column `P(pád|která_cesta)`, but the calculations are expected utilities, not probabilities—a source labeling error.
+From the given numbers, the optimal policy is **wear armor + choose short route**, with expected utility **83**. The last column is labeled `P(pád|která_cesta)`, but the calculations are expected utilities, not probabilities—a source labeling error.
 
 ## Sequential decisions and general decision networks
 
@@ -188,7 +186,7 @@ F(sunny,no)=0.7(0.7)(100)+0.3(0.15)(0)=49.00.
 ```
 
 
-The resulting optimal policy is no umbrella for sunny, no umbrella for cloudy, and umbrella for rainy. A derived numerical check, not printed as a final slide result, is `P(sunny)=0.535`, `P(cloudy)=0.215`, `P(rainy)=0.25`, and policy expected utility `0.535(49)+0.215(14)+0.25(14)=32.725`.
+The resulting optimal policy is no umbrella for sunny, no umbrella for cloudy, and umbrella for rainy. A derived numerical check is `P(sunny)=0.535`, `P(cloudy)=0.215`, `P(rainy)=0.25`, and policy expected utility `0.535(49)+0.215(14)+0.25(14)=32.725`.
 
 ### Doctor decision-network example
 
@@ -196,7 +194,7 @@ At the start of an examination, the doctor has only the patient's symptoms and c
 
 - **Decision variables:** `testy` (tests), `léčba` (treatment).
 - **Chance variables:** `nemoc` (disease), `symptomy` (symptoms), `výsledky_testů` (test results), `výsledek_léčby` (treatment outcome).
-- **Information/dependency structure shown in the slide:** disease influences symptoms and can influence test results and treatment outcome; symptoms inform the test decision; tests produce test results and precede treatment; test results inform treatment; treatment and the patient's condition influence treatment outcome; utility depends on tests and treatment outcome.
+- **Information/dependency structure:** disease influences symptoms and can influence test results and treatment outcome; symptoms inform the test decision; tests produce test results and precede treatment; test results inform treatment; treatment and the patient's condition influence treatment outcome; utility depends on tests and treatment outcome.
 
 This example complements the umbrella example: arrows into a decision represent information available at that decision, while arrows into chance nodes represent probabilistic dependencies.
 
@@ -206,7 +204,7 @@ A **transition system** models the possible states of a deterministic system and
 
 The source defines an MDP as an ordered quadruple, but the tuple graphic was not extracted. The pseudocode identifies its components as `(S,A,P,R)`: states, actions, transition function `P(s'∣ s,a)`, and reward function `R(s,a)`. The discount factor `γ` is supplied separately in the algorithms. MDPs allow consequences over an infinite horizon, not merely the next decision.
 
-A policy specifies the action to take in every state/situation; an optimal policy maximizes long-term reward. Because slide formula images were omitted, the standard forms consistent with the pseudocode are:
+A policy specifies the action to take in every state/situation; an optimal policy maximizes long-term reward. Because formula images were omitted in text extraction, the standard forms consistent with the pseudocode are:
 
 
 ```text
@@ -268,12 +266,18 @@ If `Q(s,a)>V(s)`, set `π(s)=a`; repeat until no policy change occurs. The extra
 
 ## Source limitations
 
-Several formulas and diagrams in Lecture 7 are slide images and are absent from text extraction. Standard formulas above are explicitly marked as reconstructed from surrounding pseudocode/definitions. The source's likely typographical errors are flagged rather than silently reproduced. AI news and repeated project slides are covered in [17-ai-news-and-industry-context.md](17-ai-news-and-industry-context.md) and [01-course-and-project-administration.md](01-course-and-project-administration.md).
+Several formulas and diagrams in Lecture 7 are images absent from text extraction. Standard formulas above are explicitly marked as reconstructed from surrounding pseudocode/definitions. Likely typographical errors are flagged rather than silently reproduced. AI news and repeated project administration are covered in [17-ai-news-and-industry-context.md](17-ai-news-and-industry-context.md) and [01-course-and-project-administration.md](01-course-and-project-administration.md).
 
 ## Additional decision and MDP details
 
-- Value iteration and policy iteration are the slides' dynamic-programming approaches to finding an optimal MDP policy. Policy iteration initializes `π(s)` arbitrarily for every state and returns the resulting optimal policy `π*`.
+- Value iteration and policy iteration are dynamic-programming approaches to finding an optimal MDP policy. Policy iteration initializes `π(s)` arbitrarily for every state and returns the resulting optimal policy `π*`.
 
 ### Additional MDP detail
 
 - Value iteration may stop after a **prescribed number of iterations** as an alternative to the epsilon convergence criterion.
+
+---
+
+## Sources
+
+- `class/2026_Lekce_07_CZ_Stochasticke_prostredi.pdf`, especially “Rozhodování ve stochastickém prostředí”, “Jednostupňové rozhodovací sítě”, “Rozhodovací síť”, and “Markovův rozhodovací proces”.

@@ -1,13 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
   <diagram id="agent-environment-loop" name="Agent–environment loop">
-    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="420" math="0" shadow="0">
+    <mxGraphModel dx="1200" dy="510" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="510" math="0" shadow="0">
       <root>
-        <mxCell id="0"/><mxCell id="1" parent="0"/>
-        <mxCell id="env" value="Environment&lt;br&gt;state and rules" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="100" y="140" width="300" height="130" as="geometry"/></mxCell>
-        <mxCell id="agent" value="Agent&lt;br&gt;policy / program" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="600" y="140" width="300" height="130" as="geometry"/></mxCell>
-        <mxCell id="percepts" value="percepts" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#64748b;endArrow=block;endFill=1;" edge="1" parent="1" source="env" target="agent"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="actions" value="actions" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#64748b;endArrow=block;endFill=1;" edge="1" parent="1" source="agent" target="env"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="env" value="&lt;b&gt;Environment&lt;/b&gt;&lt;br&gt;Current state &amp;amp; rules&lt;br&gt;3. Update-Fn(Action, agents, state) → next state" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="44" y="128" width="320" height="206" as="geometry"/>
+        </mxCell>
+        <mxCell id="agent" value="&lt;b&gt;Agent(s) — Program[agent]&lt;/b&gt;&lt;br&gt;Sensors → Decision (rules / model / plan / utility) → Actuators&lt;br&gt;2. Action[agent] ← Program[agent](Percept[agent])" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="740" y="128" width="416" height="206" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="1. Percept[agent] ← Get-Percept(agent, state) (same snapshot)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;strokeColor=#2563eb;" edge="1" parent="1" source="env" target="agent">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="552" y="168"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="2. Chosen Action[agent]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;strokeColor=#0d9488;" edge="1" parent="1" source="agent" target="env">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="552" y="286"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="term" value="&lt;b&gt;termination(state)?&lt;/b&gt;&lt;br&gt;No → repeat | Yes → stop" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="64" y="382" width="280" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="eval" value="&lt;b&gt;Optional Step 4 — Run-Eval-Environment&lt;/b&gt;&lt;br&gt;scores ← Performance-Fn(scores, agents, state)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="478" y="376" width="388" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="out" value="&lt;b&gt;Return scores&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ea580c;strokeColor=#ea580c;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="932" y="388" width="224" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" style="endArrow=block;strokeColor=#475569;" edge="1" parent="1" source="env" target="term">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" style="endArrow=block;dashed=1;strokeColor=#ea580c;" edge="1" parent="1" source="env" target="eval">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" style="endArrow=block;dashed=1;strokeColor=#ea580c;" edge="1" parent="1" source="eval" target="out">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>

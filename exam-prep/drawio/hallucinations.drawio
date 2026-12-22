@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="hallucinations" name="Hallucinations vs grounded answer">
+    <mxGraphModel dx="1200" dy="440" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="440" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="ctx" value="Context given: &quot;Invoice #42: Due May 12. Total: €120.&quot;&lt;br&gt;Question: &quot;What is the late fee?&quot;  (not mentioned!)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="96" width="1080" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="bad" value="No grounding / high temperature&lt;br&gt;Robot: &quot;The late fee is 5% per week.&quot;&lt;br&gt;Confident &amp;amp; fluent — completely fabricated" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;" vertex="1" parent="1">
+          <mxGeometry x="60" y="198" width="510" height="162" as="geometry"/>
+        </mxCell>
+        <mxCell id="good" value="Grounding + temp 0.0–0.2 + self-check&lt;br&gt;Robot: &quot;UNSUPPORTED — not in context.&quot;&lt;br&gt;Refuses to guess; stays verifiable" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="630" y="198" width="510" height="162" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer" value="Models optimize token probability and fluency, not truth — mitigations reduce risk, they do not guarantee perfection." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#e2e8f0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="380" width="1080" height="44" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

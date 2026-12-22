@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="role-based-patterns" name="Role-based prompting patterns">
+    <mxGraphModel dx="1200" dy="500" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="p1" value="Software Dev — Refactorer&lt;br&gt;Legacy code → Clean + type hints&lt;br&gt;Preserves public API + changelog" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="40" y="102" width="350" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="p2" value="Test-first / TDD&lt;br&gt;Prompt 1: Spec → Pytest tests&lt;br&gt;Prompt 2: Write code to pass them" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="425" y="102" width="350" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="p3" value="QA — Fuzzer&lt;br&gt;Web form (Name, Age) → 20 breaking inputs&lt;br&gt;SQLi, XSS, overflow, emoji, empty" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;" vertex="1" parent="1">
+          <mxGeometry x="810" y="102" width="350" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="p4" value="QA — Edge Case Detector&lt;br&gt;Analyze business logic for failure modes&lt;br&gt;Concurrency, network outages, invalid dates" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;" vertex="1" parent="1">
+          <mxGeometry x="130" y="298" width="450" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="p5" value="Researcher — Reviewer #2&lt;br&gt;Critical academic review of paper draft&lt;br&gt;Logical leaps, unsupported claims, rejection risks" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="620" y="298" width="450" height="150" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

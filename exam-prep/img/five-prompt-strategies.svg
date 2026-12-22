@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-labelledby="title desc">
+  <title id="title">Five independent prompt strategies</title>
+  <desc id="desc">Cheat sheet showing five independent prompting tools you can pick individually depending on the problem: Constraint stacking, Reversal prompts, Perspective swap, Scaffolding, and High-resolution objective.</desc>
+  <defs>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="580" fill="#ffffff"/>
+  <text x="40" y="40" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#0f172a">Five independent prompt strategies (pick what fits)</text>
+  <text x="40" y="64" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">You don't need all five at once — match your problem (left) to the right trick (right)</text>
+
+  <!-- Column headers -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#64748b">
+    <text x="94" y="88">STRATEGY</text>
+    <text x="330" y="88">IF YOUR PROBLEM IS…</text>
+    <text x="580" y="88">HOW IT WORKS</text>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- Row 1: Constraint stacking -->
+    <rect x="40" y="98" width="1120" height="72" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+    <g transform="translate(60 122) scale(1.0)" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="M3 13l9 5 9-5"/><path d="M3 18l9 5 9-5"/>
+    </g>
+    <text x="94" y="139" font-size="15" font-weight="bold" fill="#0f172a">1. Constraint stacking</text>
+    <text x="330" y="131" font-size="12" font-weight="bold" fill="#9a3412">“Output is shallow</text>
+    <text x="330" y="148" font-size="12" font-weight="bold" fill="#9a3412">or bloated.”</text>
+    <rect x="580" y="116" width="118" height="36" rx="7" fill="#ffffff" stroke="#93c5fd"/>
+    <text x="639" y="139" text-anchor="middle" font-size="11.5" fill="#1e3a8a">5th-grade level</text>
+    <text x="710" y="139" text-anchor="middle" font-size="14" font-weight="bold" fill="#2563eb">+</text>
+    <rect x="722" y="116" width="124" height="36" rx="7" fill="#ffffff" stroke="#93c5fd"/>
+    <text x="784" y="139" text-anchor="middle" font-size="11.5" fill="#1e3a8a">2 senior insights</text>
+    <text x="858" y="139" text-anchor="middle" font-size="14" font-weight="bold" fill="#2563eb">+</text>
+    <rect x="870" y="116" width="114" height="36" rx="7" fill="#ffffff" stroke="#93c5fd"/>
+    <text x="927" y="139" text-anchor="middle" font-size="11.5" fill="#1e3a8a">1 key last line</text>
+    <line x1="984" y1="134" x2="1014" y2="134" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+    <rect x="1018" y="116" width="122" height="36" rx="7" fill="#2563eb"/>
+    <text x="1079" y="139" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">Sharp output</text>
+
+    <!-- Row 2: Reversal prompts -->
+    <rect x="40" y="186" width="1120" height="72" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
+    <g transform="translate(60 210) scale(1.0)" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 12a9 9 0 1 1-2.6-6.4L21 8"/><path d="M21 3v5h-5"/>
+    </g>
+    <text x="94" y="227" font-size="15" font-weight="bold" fill="#9a3412">2. Reversal prompts</text>
+    <text x="330" y="219" font-size="12" font-weight="bold" fill="#9a3412">“I want less fluff,</text>
+    <text x="330" y="236" font-size="12" font-weight="bold" fill="#9a3412">more clarity.”</text>
+    <rect x="580" y="204" width="154" height="36" rx="7" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="657" y="227" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#9a3412">✕  Worst draft first</text>
+    <line x1="734" y1="222" x2="764" y2="222" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+    <rect x="768" y="204" width="154" height="36" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="845" y="227" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1e3a8a">✓  Best rewrite</text>
+    <line x1="922" y1="222" x2="952" y2="222" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+    <rect x="956" y="204" width="184" height="36" rx="7" fill="#2563eb"/>
+    <text x="1048" y="227" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">What changed &amp; why</text>
+
+    <!-- Row 3: Perspective swap -->
+    <rect x="40" y="274" width="1120" height="72" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+    <g transform="translate(60 298) scale(1.0)" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="8" r="3.5"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5"/>
+      <circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.4 0 4.5 1.4 4.5 4"/>
+    </g>
+    <text x="94" y="315" font-size="15" font-weight="bold" fill="#0f172a">3. Perspective swap</text>
+    <text x="330" y="307" font-size="12" font-weight="bold" fill="#9a3412">“Answer feels</text>
+    <text x="330" y="324" font-size="12" font-weight="bold" fill="#9a3412">one-sided.”</text>
+    <rect x="580" y="292" width="122" height="36" rx="7" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="641" y="315" text-anchor="middle" font-size="11.5" fill="#334155">Psychologist</text>
+    <rect x="712" y="292" width="116" height="36" rx="7" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="770" y="315" text-anchor="middle" font-size="11.5" fill="#334155">Data analyst</text>
+    <rect x="838" y="292" width="90" height="36" rx="7" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="883" y="315" text-anchor="middle" font-size="11.5" fill="#334155">CMO</text>
+    <line x1="928" y1="310" x2="962" y2="310" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+    <rect x="966" y="292" width="174" height="36" rx="7" fill="#2563eb"/>
+    <text x="1053" y="315" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">1 merged plan</text>
+
+    <!-- Row 4: Scaffolding -->
+    <rect x="40" y="362" width="1120" height="72" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="1.8"/>
+    <g transform="translate(60 386) scale(1.0)" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h5M8 17h3"/>
+    </g>
+    <text x="94" y="403" font-size="15" font-weight="bold" fill="#0f172a">4. Scaffolding</text>
+    <text x="330" y="395" font-size="12" font-weight="bold" fill="#9a3412">“Task is too big</text>
+    <text x="330" y="412" font-size="12" font-weight="bold" fill="#9a3412">for one jump.”</text>
+    <rect x="580" y="380" width="154" height="36" rx="7" fill="#ffffff" stroke="#64748b"/>
+    <text x="657" y="403" text-anchor="middle" font-size="11.5" fill="#334155">1. Plan the steps</text>
+    <line x1="734" y1="398" x2="764" y2="398" stroke="#64748b" stroke-width="2" marker-end="url(#arrowSlate)"/>
+    <rect x="768" y="380" width="154" height="36" rx="7" fill="#ffffff" stroke="#64748b"/>
+    <text x="845" y="403" text-anchor="middle" font-size="11.5" fill="#334155">2. Key decisions</text>
+    <line x1="922" y1="398" x2="952" y2="398" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+    <rect x="956" y="380" width="184" height="36" rx="7" fill="#2563eb"/>
+    <text x="1048" y="403" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">3. Build final system</text>
+
+    <!-- Row 5: High-resolution objective -->
+    <rect x="40" y="450" width="1120" height="72" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+    <g transform="translate(60 474) scale(1.0)" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1" fill="#2563eb" stroke="none"/>
+    </g>
+    <text x="94" y="491" font-size="15" font-weight="bold" fill="#0f172a">5. High-res objective</text>
+    <text x="330" y="483" font-size="12" font-weight="bold" fill="#9a3412">“Model keeps</text>
+    <text x="330" y="500" font-size="12" font-weight="bold" fill="#9a3412">guessing my goal.”</text>
+    <rect x="580" y="468" width="404" height="36" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="782" y="491" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1e3a8a">Audience · Context · Deliverables · CTA · ≤38 words</text>
+    <line x1="984" y1="486" x2="1014" y2="486" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+    <rect x="1018" y="468" width="122" height="36" rx="7" fill="#2563eb"/>
+    <text x="1079" y="491" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">Exact result</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="40" y="534" width="1120" height="34" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text x="600" y="556" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#334155">Each strategy works standalone — use one when it solves your problem, or mix them when a task needs more structure.</text>
+</svg>

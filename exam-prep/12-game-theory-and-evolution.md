@@ -1,7 +1,5 @@
 # 12 — Game theory and evolutionary strategies
 
-Source: `class/2026_ENC_AI_Seminar_06_Veznovo_Dilema_Lab_Worksheet.ipynb.zip` (cells 1–17).
-
 ## Iterated Prisoner's Dilemma and cloud computing
 
 The cloud-computing scenario illustrates individual optimization (an agent takes all GPU resources to minimize its own latency), unilateral defection (one agent gains maximum score while the other loses resources), and mutual defection (both overload infrastructure, causing cascading failure and zero scores). It connects to individual versus collective AI alignment and **reward hacking**, iterated interaction, memory, reputation, and trust, and **cheap talk**: natural-language messages from LLM agents may be deceptive rather than verifiable commitments. Architectural limits, coordination rules, and rewards that make long-term cooperation advantageous are needed.
@@ -117,3 +115,9 @@ The practical implication is that relative fitness can favor cooperative cluster
 ### Strategy interface detail
 
 - Cell 7 marks `author_name()` and `strategy_name()` as **static methods**.
+
+---
+
+## Sources
+
+- `class/2026_ENC_AI_Seminar_06_Veznovo_Dilema_Lab_Worksheet.ipynb.zip` (cells 1–17).

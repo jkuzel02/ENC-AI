@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="model-routing-pipeline" name="Model routing and multi-model pipeline">
+    <mxGraphModel dx="1200" dy="460" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="460" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="r" value="1. Intent Router (GPT-4o-mini / Llama 3 8B)&lt;br&gt;Simple greeting → cheap fast model&lt;br&gt;Complex request (“build React app”) → Claude 3.5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="60" y="102" width="1080" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="p1" value="1. Perplexity / Search&lt;br&gt;find 5 quantum-ML papers" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="280" width="245" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="p2" value="2. Claude&lt;br&gt;read PDFs, extract LaTeX math" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="338" y="280" width="245" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="p3" value="3. GPT-4o&lt;br&gt;write readable article + analogies" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="616" y="280" width="245" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="p4" value="4. Gemini Vision&lt;br&gt;interpret charts &amp;amp; trends" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="895" y="280" width="245" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2563eb;endArrow=classic;" edge="1" parent="1" source="p1" target="p2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2563eb;endArrow=classic;" edge="1" parent="1" source="p2" target="p3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2563eb;endArrow=classic;" edge="1" parent="1" source="p3" target="p4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="footer" value="No single universal model wins everything — combine strengths by routing or chaining specialized models." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#e2e8f0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="398" width="1080" height="44" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,7 +1,5 @@
 # 07 — BDI, Procedural Reasoning Systems, and Jason
 
-Sources: the BDI/PRS sections of `class/2026_Lekce_05_CZ_Deterministic_Planovani_BIDI.pdf` and `class/2026_Lekce_06_CZ_Neinformovane_metody_-_BDI_.pdf` (nearly identical and consolidated), `class/2026-ENC-AI-CZ_Seminar_07_BDI_Agenti.md`, and the BDI implementation portion of the Seminar 08 notebooks.
-
 ## Theoretical and practical reasoning
 
 Theoretical reasoning affects what the agent believes about the world. Practical reasoning directly leads to actions and is inspired by human decision-making. It has two phases:
@@ -45,7 +43,7 @@ which updates beliefs using new percepts `Per`.
 
 Means-ends reasoning determines how to achieve an intention using available actions. Its inputs are the goal/intention, current environment state represented by beliefs, and available actions; its output is a plan whose execution should achieve the goal.
 
-**STRIPS (Nilsson and Fikes, 1971)** represents the world model as a set of first-order-logic formulas. Action schemas contain preconditions and effects: **Add** facts that become true and **Delete** facts that cease to be true. Planning finds differences between current and goal world states and reduces them by applying suitable actions. The slides note that it is sound in principle but often impractical because the algorithm gets lost in low-level details.
+**STRIPS (Nilsson and Fikes, 1971)** represents the world model as a set of first-order-logic formulas. Action schemas contain preconditions and effects: **Add** facts that become true and **Delete** facts that cease to be true. Planning finds differences between current and goal world states and reduces them by applying suitable actions. It is sound in principle but often impractical because the algorithm gets lost in low-level details.
 
 The agent planning function is:
 
@@ -253,3 +251,9 @@ The Gold Miners II environment, local map extensions, and coordinated-team assig
 ### Seminar 08 task protocol
 
 - Tasks 4.1–4.3 require recording step counts for r3-only, nearest-burner, and cleaner variants A/B, computing their speedups, and completing all section 3–6 tables/questions.
+
+---
+
+## Sources
+
+- the BDI/PRS sections of `class/2026_Lekce_05_CZ_Deterministic_Planovani_BIDI.pdf` and `class/2026_Lekce_06_CZ_Neinformovane_metody_-_BDI_.pdf` (nearly identical and consolidated), `class/2026-ENC-AI-CZ_Seminar_07_BDI_Agenti.md`, and the BDI implementation portion of the Seminar 08 notebooks.

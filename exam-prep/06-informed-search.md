@@ -1,7 +1,5 @@
 # 06 — Informed search and heuristics
 
-Source: `class/2026_Lekce_06_CZ_Neinformovane_metody_-_BDI_.pdf`, especially “Informované metody”, “Heuristická funkce”, “Greedy best-first search”, “Algoritmus A*”, and “Vliv přesnosti heuristické funkce”.
-
 ## Using knowledge in the problem representation
 
 Knowledge can be incorporated into actions, the transition function, and the representation of states. The way actions and states are expressed can therefore change the complexity of the problem itself.
@@ -17,7 +15,7 @@ a5: VA > 0 and VB < 3              -> pour A into B until B full or A empty
 a6: VA < 4 and VB > 0              -> pour B into A until A full or B empty
 ```
 
-Additional heuristic knowledge says never empty both containers simultaneously, never fill both simultaneously, do not fill a container if the other is empty and is not being filled, do not empty a container if the other is full, and do not pour if the result would leave one container empty and the other full. The slides refine the preconditions accordingly, for example:
+Additional heuristic knowledge says never empty both containers simultaneously, never fill both simultaneously, do not fill a container if the other is empty and is not being filled, do not empty a container if the other is full, and do not pour if the result would leave one container empty and the other full. Refined preconditions include, for example:
 
 ```text
 a1: VA > 0 and VB > 0 and VB ≠ 3
@@ -101,7 +99,7 @@ For `N=52,d=5`, `0=-52+b^*+(b^*)^2+…+(b^*)^5`, giving `b^*≈1.92`. The source
 
 If `h_1≥ h_2` pointwise, then `b^*(h_1)≤ b^*(h_2)`. Ideally `b^*` is close to 1. Initial and goal states affect `b^*`, so heuristic comparison requires statistical evaluation.
 
-The slides report 1,200 random eight-puzzle tasks with solution lengths 2–24 and compare IDS, A*(`h_1`), and A*(`h_2`). The main trend is that both A* heuristics greatly reduce generated nodes at greater depths, with `h_2` generally having the lower effective branching factor. Representative values:
+A comparison of 1,200 random eight-puzzle tasks with solution lengths 2–24 evaluates IDS (Iterative Deepening Search), A*(`h_1`), and A*(`h_2`). The main trend is that both A* heuristics greatly reduce generated nodes at greater depths, with `h_2` generally having the lower effective branching factor. Representative values:
 
 | Depth `d` | IDS nodes | A*(`h_1`) nodes | A*(`h_2`) nodes | `b^*` IDS | `b^*` `h_1` | `b^*` `h_2` |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -126,9 +124,9 @@ The justification is:
 
 1. The simplified problem's state graph is a supergraph of the original graph.
 2. An optimal original solution is also a solution of the relaxed problem, although the relaxed problem may have a cheaper solution.
-3. Therefore optimal relaxed cost `≤` optimal original cost, so the relaxed cost is admissible. The slides state that this construction also yields consistency and supports optimal search.
+3. Therefore optimal relaxed cost `≤` optimal original cost, so the relaxed cost is admissible (and noted as supporting consistency and optimal search).
 
-If the problem is formally specified, relaxed problems can be generated automatically; the slides mention ABSOLVER, which found the first usable heuristic for Rubik's Cube. For the eight puzzle, three relaxations are considered: require a shared edge but ignore whether the destination is empty; require an empty destination but ignore adjacency; allow movement from any square to any square. The slides map misplaced-tile count to the third relaxation and distance sum to the first.
+If the problem is formally specified, relaxed problems can be generated automatically — for example ABSOLVER, which found the first usable heuristic for Rubik's Cube. For the eight puzzle, three relaxations are considered: require a shared edge but ignore whether the destination is empty; require an empty destination but ignore adjacency; allow movement from any square to any square. Misplaced-tile count maps to the third relaxation and distance sum to the first.
 
 When no individual heuristic is clearly better, combine them:
 
@@ -138,7 +136,7 @@ h(v_i)=max(h_1(v_i),…,h_m(v_i)).
 ```
 
 
-The slides claim that if all component heuristics are admissible, the composite is admissible and consistent. Mathematically, admissibility of the components guarantees admissibility of their maximum; consistency does **not** follow from admissibility alone and requires consistent components or a separate proof. Treat the slide's consistency claim as an overgeneralization. Use heuristics computable without running solution-finding algorithms, because calculating the estimate itself can be too expensive.
+The source claims that if all component heuristics are admissible, the composite is admissible and consistent. Mathematically, admissibility of the components guarantees admissibility of their maximum; consistency does **not** follow from admissibility alone and requires consistent components or a separate proof. Treat that consistency claim as an overgeneralization. Use heuristics computable without running solution-finding algorithms, because calculating the estimate itself can be too expensive.
 
 ## Knowledge in the control strategy
 
@@ -155,3 +153,9 @@ The five-cell puzzle also uses meta-rules: **M1** prefers a jump over moving to 
 - Greedy nodes: `v4=v1a6/h3`; `v5/v6/v7` at `h=2`; `v8/v9` at `h=2`; `v10=v6a3/h2`, `v11=v6a5/h3`, `v12=v7a1/h2`.
 - A* node: `v5=v2a4/(g2,f5)`.
 - Meta-rule nodes: `v9=v7a6/(g5,f5,M1,M2)` and `v8=v7a1/(g4,f6,no rules)`.
+
+---
+
+## Sources
+
+- `class/2026_Lekce_06_CZ_Neinformovane_metody_-_BDI_.pdf`, especially “Informované metody”, “Heuristická funkce”, “Greedy best-first search”, “Algoritmus A*”, and “Vliv přesnosti heuristické funkce”.

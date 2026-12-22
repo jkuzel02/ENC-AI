@@ -1,67 +1,42 @@
 # 01 — Course, assessment, and project administration
 
-## Purpose and source scope
+Most administrative milestones in the semester are already past (as of December 2026). This note keeps only the essential grading overview and high-level course context.
 
-This note consolidates the administrative and professional-context slides repeated across the lectures. It does not treat slide claims about current grading or deadlines as independently verified official rules. Sources: `class/Lekce_01_-_Prompt_Engineering.pdf`, `class/2026_Lekce_02_Pokrocile_techniky.pdf`, `class/Lekce_03-Uvod_do_agentu_a_Vlastnosti_prostredi.pdf`, and the repeated opening slides in Lectures 4–8.
+## Assessment overview
 
-## Assessment information printed in the slides
-
-| Component | Information in the source |
+| Component | Weight / requirement |
 |---|---|
-| Credit (`zápočet`) | 40% of the overall grade; eight weekly written/programming homework assignments completed and submitted on time. |
-| Exam (`zkouška`) | 50%; the Lecture 1 slide describes 55 available points, a written exam plus oral defense, and a minimum of 50%. |
-| Semester project | 10%; teams of 2–4 students. |
-| Extra credit | Up to ±2%, based on evaluated activity. |
-| Progress test | 10 points; minimum 60%; the repeated slides describe a paper-based test around week 8 and a retake later in the teaching cycle. |
-| Entry quiz | Must be completed and submitted in week 1. |
-| Additional activity | GitHub exercise activity: 10 points; MS Teams activity can add 1%, based on added value, peer evaluation, and weekly frequency. |
+| Credit (`zápočet`) | 40% — 8 weekly written/programming homework assignments, entry quiz (week 1), paper progress test (10 pts, min. 60%, retake at end of cycle). |
+| Exam (`zkouška`) | 50% — written exam + oral defense, 55 points total, min. 50%. |
+| Semester project | 10% — teams of 2–4; all parts presented/defended. |
+| Activity & extra credit | GitHub exercise activity (10 pts); MS Teams activity (extra 1%); extra credit up to ±2%. |
 
-The slides are not perfectly consistent about every administrative detail. Use them as course-source information, not as a substitute for the teacher's current instructions.
+*Note:* details across lectures are not fully consistent; rely on the teacher's current instructions where they differ.
 
-## Semester project
+## Semester project (completed milestones)
 
-### Process and deliverables
+- **Milestones:** selection/consultation (15 Oct 2026), proposal via UIS (1 Nov 2026), interim summary (19 Nov 2026), final report + demo video (13 Dec 2026).
+- **Deliverables:** initial idea posted in MS Teams; proposal + completed final student worksheet (`2026-AI-Student-worksheet.md`, detailed in [15-ai-evaluation-and-benchmarking.md](15-ai-evaluation-and-benchmarking.md)); final report in PDF/Markdown with video link (repo preferred).
+- **Key framing:** distinguish a **project pitch** (why the initiative deserves support) from a **product pitch** (why a user needs and would use it), starting from the user's problem, smallest testable solution, and evidence.
 
-- Teams choose their own tools and build something meaningful in an area covered by the course; every part must be presented or defended.
-- Milestones printed in the slides: consultation/assignment selection by 15 October 2026 (week 4), proposal by 1 November 2026, interim summary on 19 November 2026, and final report/demo by 13 December 2026.
-- The initial assignment is posted in the MS Teams project channel. The proposal uses the supplied Markdown template; progress is posted to Teams; the final output is PDF or Markdown with a video link, and a repository is preferable.
-- One team member submits each milestone. The initial assignment contains the project name, team, and a short idea.
-- The student worksheet in `class/2026-AI-Student-worksheet.md` must be submitted initially with the proposal and completed with the final report; its detailed fields are covered in [15-ai-evaluation-and-benchmarking.md](15-ai-evaluation-and-benchmarking.md).
+## Why foundations matter (course context)
 
-### Start from the user
+- **Fast-moving AI landscape:** model releases accelerated (~10 weeks → ~11 days) amid hype, IPO (Initial Public Offering) battles, and incomparable benchmarks. AI is software, infrastructure (chips, energy, data centers, robotics), and an industrial phenomenon; lasting value depends on reliable, measurable, economical, and responsible systems.
+- **Expected junior engineering skills** (previously senior/staff baseline):
+  1. Break work into small units for AI execution.
+  2. Work across backend, frontend, and mobile.
+  3. Be product-minded (customers, bugs, ideas).
+  4. Design early, pragmatic architecture.
+  5. Critically verify, test, and audit AI output.
+  6. Maintain automated testing, monitoring, and tracing.
+  7. Manage tech debt through continuous refactoring.
+- **Career context:** multidisciplinary "builder" profiles, own tools/prompt libraries, open contributions, community activity, and business understanding.
 
-A proposal should answer: who has the problem, what are they struggling with, why does it matter, what is the smallest testable solution, and what evidence will show whether it works.
+Time-sensitive AI news is separated into [17-ai-news-and-industry-context.md](17-ai-news-and-industry-context.md).
 
-A **project pitch** explains why the initiative deserves support. A **product pitch** explains why a particular user needs and would use the solution. These are related but not identical.
+## Sources
 
-## Why the course emphasizes foundations
-
-The lectures present AI as simultaneously software, infrastructure, and an industrial phenomenon. Investment is moving into chips, energy, data centers, and robotics as well as digital products. Adoption can be broad but shallow and poorly measured. The important economic question is the value of the whole system, not merely model capability. Software does not disappear; its economics, product design, trust requirements, security, ethics, and integration with physical infrastructure change.
-
-The expected junior software-engineer skill set is described as including:
-
-1. Decomposing work into smaller units suitable for AI execution.
-2. Working across backend, frontend UI, and mobile.
-3. Being product-minded: talking to customers, fixing bugs, and contributing product ideas.
-4. Considering architecture early and making pragmatic design choices.
-5. Critically verifying AI output through auditing, testing, and validation.
-6. Writing automated tests, monitoring, and tracing.
-7. Controlling technical debt through maintenance and continuous refactoring.
-
-Career slides also emphasize multidisciplinary ability, personal tools and contributions, community activity, openness, understanding business and industry, and maintaining a personal prompt library. These are professional-context claims from the slides, not technical exam rules.
-
-## Source cautions
-
-- Repeated project and grading slides in Lectures 4–8 are consolidated here rather than copied into later notes.
-- Time-sensitive AI news is kept separately in [17-ai-news-and-industry-context.md](17-ai-news-and-industry-context.md).
-- Technical prompt, agent, search, BDI, stochastic, MAS, and laboratory material is covered in the following notes.
-
-## Additional source details
-
-- **Foundations rationale (Lecture 1):** the slides describe an extremely fast AI race involving IPO battles, comparison of incomparable models, panic at the expense of rationality, and marketing promises versus reality. They report a new model approximately every 10 weeks, and later approximately every 11 days.
-- **Hiring context (Lecture 1):** the slides say LinkedIn is ceasing to be the main hiring platform and that the primary hiring focus is on “builder” profiles.
-- **Project administration (Lectures 3–4):** the initial assignment asks for an idea of 1–2 paragraphs. The proposal is submitted through the UIS submission area, which opened on Monday 26 October, by one team member. The paper progress test covers material from the start of the semester through 6 November, is written in week 8/from 9 November, and has a retake at the end of the teaching cycle. In the week of 26 October, the lecture was replaced by 10-minute consultation slots on MS Teams or offline, with offline preferred.
-
-### Further lecture details
-
-- The junior-skills expectations moved from a **senior/staff baseline to entry-level engineers**.
+- `class/Lekce_01_-_Prompt_Engineering.pdf`
+- `class/2026_Lekce_02_Pokrocile_techniky.pdf`
+- `class/Lekce_03-Uvod_do_agentu_a_Vlastnosti_prostredi.pdf`
+- Opening/admin sections of Lectures 4–8

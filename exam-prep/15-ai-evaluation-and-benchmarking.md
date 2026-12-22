@@ -1,7 +1,5 @@
 # 15 — AI evaluation and benchmark design
 
-Sources: `class/CZAI_Assignment_1.pdf`, `class/2026-AI-Student-worksheet.md`, and the evaluation-related parts of `class/2026_AI_Seminar_AI_Powered_CZ.pdf`. The assignment and worksheet are complementary: the assignment defines the method; the worksheet is the planning/reporting template.
-
 ## Objective, teams, and minimum scope
 
 The objective is to systematically compare AI assistants for one clearly defined capability and answer a concrete research question—not to determine which AI system is generally “best.” The comparison must be fair, transparent, and reproducible, documenting what was equal, what differed, and what can and cannot be proven.
@@ -172,3 +170,9 @@ The worksheet must be submitted initially with the proposal and completed with t
 
 - Complete the initial worksheet **before full data collection**.
 - The error-analysis learning outcome includes performing structured error analysis **and identifying recurring failure types**.
+
+---
+
+## Sources
+
+- `class/CZAI_Assignment_1.pdf`, `class/2026-AI-Student-worksheet.md`, and the evaluation-related parts of `class/2026_AI_Seminar_AI_Powered_CZ.pdf`. The assignment and worksheet are complementary: the assignment defines the method; the worksheet is the planning/reporting template.

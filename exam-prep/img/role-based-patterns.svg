@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Role-based prompting patterns</title>
+  <desc id="desc">Five role-based prompting patterns with distinct icons: Software developer Refactorer, Test-first generator TDD, QA Fuzzer, QA Edge Case Detector, and Researcher Reviewer #2.</desc>
+  <defs>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#ea580c"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="500" fill="#ffffff"/>
+  <text x="40" y="40" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#0f172a">Role-based prompting patterns</text>
+  <text x="40" y="64" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Five reusable personas for development, testing, and critical review</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- Card 1: Refactorer -->
+    <rect x="40" y="96" width="350" height="172" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <rect x="62" y="114" width="42" height="42" rx="10" fill="#dbeafe"/>
+    <g transform="translate(71 123) scale(1.0)" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/>
+    </g>
+    <text x="118" y="132" font-size="15.5" font-weight="bold" fill="#0f172a">Refactorer</text>
+    <text x="118" y="150" font-size="11.5" font-weight="bold" fill="#2563eb">SOFTWARE DEVELOPER</text>
+
+    <rect x="62" y="172" width="122" height="36" rx="7" fill="#ffffff" stroke="#93c5fd"/>
+    <text x="123" y="195" text-anchor="middle" font-size="11.5" fill="#334155">Legacy code</text>
+    <line x1="184" y1="190" x2="210" y2="190" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+    <rect x="214" y="172" width="154" height="36" rx="7" fill="#2563eb"/>
+    <text x="291" y="195" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Clean + type hints</text>
+
+    <text x="62" y="232" font-size="12" fill="#334155">• Keep public API intact &amp; boost speed</text>
+    <text x="62" y="251" font-size="12" fill="#475569">• Output includes change log (what &amp; why)</text>
+
+    <!-- Card 2: Test-first / TDD -->
+    <rect x="425" y="96" width="350" height="172" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+    <rect x="447" y="114" width="42" height="42" rx="10" fill="#eff6ff"/>
+    <g transform="translate(456 123) scale(1.0)" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 3h6M10 3v5.2L5.3 17a2.5 2.5 0 0 0 2.2 3.7h9a2.5 2.5 0 0 0 2.2-3.7L14 8.2V3"/>
+      <path d="M8.5 14h7"/>
+    </g>
+    <text x="503" y="132" font-size="15.5" font-weight="bold" fill="#0f172a">Test-first / TDD</text>
+    <text x="503" y="150" font-size="11.5" font-weight="bold" fill="#2563eb">2 SEPARATE PROMPTS</text>
+
+    <rect x="447" y="172" width="142" height="36" rx="7" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="518" y="195" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1e3a8a">1. Spec → Pytest</text>
+    <line x1="589" y1="190" x2="611" y2="190" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+    <rect x="615" y="172" width="138" height="36" rx="7" fill="#2563eb"/>
+    <text x="684" y="195" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">2. Pass tests</text>
+
+    <text x="447" y="232" font-size="12" fill="#334155">• Generate unit tests &amp; edge cases first</text>
+    <text x="447" y="251" font-size="12" fill="#475569">• Prevents bending tests to fit buggy code</text>
+
+    <!-- Card 3: QA — Fuzzer -->
+    <rect x="810" y="96" width="350" height="172" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <rect x="832" y="114" width="42" height="42" rx="10" fill="#ffedd5"/>
+    <g transform="translate(841 123) scale(1.0)" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="8" y="7" width="8" height="11" rx="4"/>
+      <path d="M9 5l1.5 2M15 5l-1.5 2M4 11h4M16 11h4M4.5 16l3.5-1.5M19.5 16L16 14.5M12 7v11"/>
+    </g>
+    <text x="888" y="132" font-size="15.5" font-weight="bold" fill="#9a3412">Fuzzer</text>
+    <text x="888" y="150" font-size="11.5" font-weight="bold" fill="#ea580c">QA — BREAK INPUTS</text>
+
+    <rect x="832" y="172" width="114" height="36" rx="7" fill="#ffffff" stroke="#fdba74"/>
+    <text x="889" y="195" text-anchor="middle" font-size="11.5" fill="#7c2d12">Name &amp; Age form</text>
+    <line x1="946" y1="190" x2="968" y2="190" stroke="#ea580c" stroke-width="2" marker-end="url(#arrowOrange)"/>
+    <rect x="972" y="172" width="166" height="36" rx="7" fill="#ea580c"/>
+    <text x="1055" y="195" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">20 nasty inputs</text>
+
+    <text x="832" y="232" font-size="12" fill="#7c2d12">• SQL injection · XSS · integer overflow</text>
+    <text x="832" y="251" font-size="12" fill="#9a3412">• Emoji · empty values · weird encodings</text>
+
+    <!-- Card 4: QA — Edge Case Detector -->
+    <rect x="130" y="294" width="450" height="156" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <rect x="154" y="314" width="44" height="44" rx="10" fill="#ffedd5"/>
+    <g transform="translate(164 324) scale(1.0)" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3 21 19H3L12 3Z"/>
+      <path d="M12 9v4M12 16h.01"/>
+    </g>
+    <text x="212" y="333" font-size="16" font-weight="bold" fill="#9a3412">Edge Case Detector</text>
+    <text x="212" y="352" font-size="11.5" font-weight="bold" fill="#ea580c">QA — FAILURE MODES</text>
+
+    <text x="154" y="388" font-size="12.5" fill="#7c2d12">Stress-test business logic before production bugs hit:</text>
+    <rect x="154" y="400" width="126" height="30" rx="6" fill="#ffffff" stroke="#fdba74"/>
+    <text x="217" y="419" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#9a3412">Concurrency</text>
+    <rect x="292" y="400" width="136" height="30" rx="6" fill="#ffffff" stroke="#fdba74"/>
+    <text x="360" y="419" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#9a3412">Network outages</text>
+    <rect x="440" y="400" width="116" height="30" rx="6" fill="#ffffff" stroke="#fdba74"/>
+    <text x="498" y="419" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#9a3412">Invalid dates</text>
+
+    <!-- Card 5: Researcher — Reviewer #2 -->
+    <rect x="620" y="294" width="450" height="156" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+    <rect x="644" y="314" width="44" height="44" rx="10" fill="#e2e8f0"/>
+    <g transform="translate(654 324) scale(1.0)" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="11" cy="11" r="7"/>
+      <path d="m20 20-4-4M11 8v6M8 11h6"/>
+    </g>
+    <text x="702" y="333" font-size="16" font-weight="bold" fill="#0f172a">Reviewer #2</text>
+    <text x="702" y="352" font-size="11.5" font-weight="bold" fill="#475569">RESEARCHER — CRITICAL AUDIT</text>
+
+    <text x="644" y="388" font-size="12.5" fill="#334155">Harsh academic peer review before submitting a paper:</text>
+    <rect x="644" y="400" width="126" height="30" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="707" y="419" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#334155">Logical leaps</text>
+    <rect x="782" y="400" width="142" height="30" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="853" y="419" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#334155">Weak claims</text>
+    <rect x="936" y="400" width="110" height="30" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="991" y="419" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#334155">Reject risks</text>
+  </g>
+
+  <!-- Subtle bottom bar -->
+  <rect x="130" y="464" width="940" height="24" rx="6" fill="#f1f5f9"/>
+  <text x="600" y="481" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#475569">Pick the persona that forces the model into the exact failure-finding or craft mindset you need.</text>
+</svg>

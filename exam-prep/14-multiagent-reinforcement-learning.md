@@ -1,10 +1,8 @@
 # 14 — Multiagent reinforcement learning
 
-Source: `class/2026-ENC-AI_Seminar_09_-_MARL.ipynb.zip` and `class/2026-ENC-AI_Seminar_09_-_MARL.ipynb(1).zip`. The two archives contain the same notebook and all 17 cells; only the extracted source filename differs. Cell 17 repeats the same MIT-licensed multiagent-systems course link seven times; that repetition is not reproduced here.
-
 ## MDP, Q-learning, and exploration
 
-An MDP is `(S,A,P,R)`, where `S` is a finite state set, `A` is an action set possibly state-dependent, `P_a(s,s')` is transition probability satisfying the Markov condition, and `R_a(s,s')` is immediate reward. A policy `π(s,a)` gives action probabilities. The objective is expected discounted return with `γ∈[0,1)`:
+An **MDP (Markov Decision Process)** is `(S,A,P,R)`, where `S` is a finite state set, `A` is an action set possibly state-dependent, `P_a(s,s')` is transition probability satisfying the Markov condition, and `R_a(s,s')` is immediate reward. A policy `π(s,a)` gives action probabilities. The objective is expected discounted return with `γ∈[0,1)`:
 
 ```text
 V^π(s) = 𝔼[Σ(t=0..∞) γ^t r_t ∣ s_0=s],
@@ -25,7 +23,7 @@ Q_new(s_t,a_t) ← (1-α) Q(s_t,a_t) + α [r_t + γ max_a Q(s_(t+1),a)].
 
 where `α∈(0,1]` is the learning rate. **`ε`-greedy** chooses a random action with probability `ε` (exploration) and a maximum-Q action with probability `1-ε` (exploitation).
 
-## MARL scaling and solution approaches
+## MARL (Multi-Agent Reinforcement Learning) scaling and solution approaches
 
 | Approach | Central idea | Trade-off |
 |---|---|---|
@@ -43,7 +41,7 @@ Optimality criteria are:
 - **Social welfare:** `Σ_i U_i`.
 - **Social fairness:** `Π_i U_i`; with a fixed total and nonnegative utilities, equal allocation is favored, whereas the sum can conceal unequal distribution.
 
-**DQN** approximates `Q_θ` with a neural network and uses the objective:
+**DQN (Deep Q-Network)** approximates `Q_θ` with a neural network and uses the objective:
 
 ```text
 𝔼_(s'∼P_a(s,s')) [(R_a(s,s') + γ max_(a') Q_θ⁻(s',a') - Q_θ(s,a))²].
@@ -179,3 +177,9 @@ Restart and run the entire notebook without errors; preserve visible baseline, p
 - `ExampleAgent.reward()` and `CooperativePlannerAgent.reward()` are no-ops. `copy.deepcopy()` creates independent copies so agent modifications cannot damage the environment's internal state or history.
 - `show()` draws the current static grid; `clear_history()` empties the history; `render_history()` returns `HTML(ani.to_jshtml())` for the last-episode animation.
 - Record both mean return and mean steps for the 5×5 random baseline and the Level 1 planner. For the discount experiment, record the mean test return for both `gamma=0.95` and `gamma=0.0`.
+
+---
+
+## Sources
+
+- `class/2026-ENC-AI_Seminar_09_-_MARL.ipynb.zip` and `class/2026-ENC-AI_Seminar_09_-_MARL.ipynb(1).zip`. The two archives contain the same notebook and all 17 cells; only the extracted source filename differs. Cell 17 repeats the same MIT-licensed multiagent-systems course link seven times; that repetition is not reproduced here.

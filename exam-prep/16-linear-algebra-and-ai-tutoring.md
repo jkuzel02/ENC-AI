@@ -1,7 +1,5 @@
 # 16 — Linear algebra, NumPy, and AI tutoring
 
-Source: `class/2026_AI_Seminar_AI_Powered_CZ.pdf`.
-
 ## Course objectives and format
 
 The seminar develops critical understanding of an AI tool through ethical perspectives, economic impact, and sociocultural dynamics. It reveals critical ethical dilemmas, questions company policies and information, and analyzes how business models shape user behavior and accessibility. Responsible AI involves synthesizing rules, media, and practice to identify harms, inequality, and misuse, with evaluation pillars of transparency, fairness, accountability, real-world data practices, and a vision of fair AI tools and relevant actors.
@@ -75,3 +73,9 @@ For `X∈ℝ^{n×d}` and `w∈ℝ^{d}`, the written exercise asks for and briefl
 ### Tutoring background
 
 - CS221 requires basic **math and programming backgrounds**.
+
+---
+
+## Sources
+
+- `class/2026_AI_Seminar_AI_Powered_CZ.pdf`.

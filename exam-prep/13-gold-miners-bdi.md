@@ -1,7 +1,5 @@
 # 13 — Gold Miners II and BDI team extensions
 
-Sources: `class/2026_ENC_AI_Seminar_08_Gold_Miners_II.ipynb.zip` and `class/2026_ENC_AI_Seminar_08_Gold_Miners_II_ST.ipynb.zip`. The notebooks are substantively duplicates: same BDI code, environments, exercises, and questions. Notebook/archive names differ, and extracted cell 5 slightly rewords the B3 instruction (one says to record the cleaning-step count; the other says to focus on that count for the given implementation). Code cell 6 is identical.
-
 Core BDI logic, AgentSpeak plans, cleaning robots, and reasoning cycles are in [07-bdi-prs-and-jason.md](07-bdi-prs-and-jason.md); this note covers the Gold Miners II environment and its extensions.
 
 ## Gold Miners II environment
@@ -116,3 +114,9 @@ A centralized leader can allocate work but is a coordination bottleneck/single p
 
 - The lab takes **80 minutes plus follow-up team work**. Use Google Colab Python 3 and only the Python standard library. Save a copy and execute top-to-bottom. `B1`, `B2`, `B5`, and `B6` are read-only; `B3` is an example where only `verbose` may change; edit `B4` and `B7`. After changes, restart and rerun from `B1`; before submission, use **Restart and run all** and verify that `B1`–`B7` run without errors.
 - For each of the six fatigue/carry-limit runs, record `remaining_gold` and `percept_fails`/`action_fails` alongside both scores. The custom team may be completed alone or by a team of up to four students; apply `TEAM_PREFIX` to all new classes and functions.
+
+---
+
+## Sources
+
+- `class/2026_ENC_AI_Seminar_08_Gold_Miners_II.ipynb.zip` and `class/2026_ENC_AI_Seminar_08_Gold_Miners_II_ST.ipynb.zip`. The notebooks are substantively duplicates: same BDI code, environments, exercises, and questions. Notebook/archive names differ, and extracted cell 5 slightly rewords the B3 instruction (one says to record the cleaning-step count; the other says to focus on that count for the given implementation). Code cell 6 is identical.

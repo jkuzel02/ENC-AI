@@ -1,7 +1,5 @@
 # 10 — Prompt sampling and structured-reasoning laboratory
 
-Source: `class/Seminar_3_(Lab_notebook).md` and `class/Seminar_3_(Lab_notebook).pdf`. The Markdown and PDF contain the same seminar material; this note consolidates them.
-
 ## Softmax, logits, temperature, and nucleus sampling
 
 For vocabulary token `i`, previous tokens `w_(<t)`, and raw logits `z_i`:
@@ -139,3 +137,9 @@ The required Markdown submission contains: (1) refactored prompt and JSON-valida
 ### Additional experiment details
 
 - Tasks 2–3 include the `T=0.1` example, biased few-shot query `n>10000`, and calibrated recursion example `n>1000`.
+
+---
+
+## Sources
+
+- `class/Seminar_3_(Lab_notebook).md` and `class/Seminar_3_(Lab_notebook).pdf`. The Markdown and PDF contain the same seminar material; this note consolidates them.

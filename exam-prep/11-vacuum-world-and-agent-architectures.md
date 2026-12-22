@@ -1,7 +1,5 @@
 # 11 — Vacuum World and agent architectures
 
-Sources: `class/2026_ENC_AI_Seminar_05_Lab_Worksheet.ipynb.zip` and `class/2026_ENC_AI_Seminar_05_Lab_Worksheet_Ex.ipynb.zip`. The Ex archive is an extended variant, not a duplicate: cells 1–12 have the same technical content, while Ex adds dynamic-dirt challenges in cells 13–15 and moves the final protocol to cell 16.
-
 ## Vacuum World and PEAS
 
 An agent perceives its environment through **sensors** and acts through **actuators** (Russell & Norvig). The Vacuum World specification is:
@@ -107,3 +105,9 @@ The Ex variant adds a probability `p_spawn = 0.05` that, each step, new dirt app
 
 - Both Seminar 5 notebooks are **70-minute Google Colab/Python 3** labs.
 - The final protocol requires recording the mean scores and cleaned percentages for `RandomAgent`, `SimpleReflexAgent`, and `ModelBasedAgent` from Cell 12.
+
+---
+
+## Sources
+
+- `class/2026_ENC_AI_Seminar_05_Lab_Worksheet.ipynb.zip` and `class/2026_ENC_AI_Seminar_05_Lab_Worksheet_Ex.ipynb.zip`. The Ex archive is an extended variant, not a duplicate: cells 1–12 have the same technical content, while Ex adds dynamic-dirt challenges in cells 13–15 and moves the final protocol to cell 16.

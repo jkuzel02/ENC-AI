@@ -1,7 +1,5 @@
 # 04 — Agents, environments, simulation, and problem formulation
 
-Source: `class/Lekce_03-Uvod_do_agentu_a_Vlastnosti_prostredi.pdf`; repeated agent/environment material in Lecture 4 is consolidated with the fuller Lecture 3 definitions.
-
 ## Agent types
 
 | Type | Defining behavior | Source example |
@@ -9,24 +7,42 @@ Source: `class/Lekce_03-Uvod_do_agentu_a_Vlastnosti_prostredi.pdf`; repeated age
 | Simple reflex | Reacts directly to current percepts; ignores past and future. Uses condition–action rules. | Thermostat turns on heating when temperature falls. |
 | Model-based reflex | Maintains an internal environment model and uses previous states for partial observability. | Mobile robot remembers room position after temporary signal loss. |
 | Goal-based | Uses percepts/state plus a long-term goal; plans actions toward it. | Autonomous vehicle plans a route to its destination. |
-| Utility-based | Distinguishes how preferable competing goal-satisfying outcomes are. | The extracted Lecture 3 text duplicates the goal-based definition and supplies no clear utility example; this is a source gap. |
+| Utility-based | Distinguishes how preferable competing goal-satisfying outcomes are. | *Added example (outside `class/`):* Navigation/autonomous vehicle chooses among routes reaching the same destination by balancing travel time, safety, and fuel/energy cost. *(Source gap: Lecture 3 duplicates the goal-based definition and supplies no utility example.)* |
 | Learning | Improves from experience and feedback, optimizing behavior over time. | Chess program improves from lost games. |
 
 Additional review categories are random agents, reflex agents without a plan, and goal-/utility-oriented agents with a plan. Agents obtain information through **sensors** and affect the environment through **effectors/actuators**.
+
+![Five agent types](img/agent-types.svg)
 
 ## Essential elements and environment properties
 
 Five key elements needed for agent activity are perception, actions, goals, an environment model, and decision-making. An **environment** is everything surrounding the agent with which it can interact through sensors/perception and effectors/actions.
 
-| Property | Distinction | Consequence and examples |
-|---|---|---|
-| Observability | Fully observable: all relevant information available; partially observable: only limited percepts. | Full observability reduces the need for internal state/uncertainty handling; partial observability requires both. Chess versus poker. |
-| Stochasticity | Deterministic: predictable action result; stochastic: probabilistic result. | Deterministic agents need less uncertainty handling; stochastic agents must handle it. Rubik's cube versus dice game. |
-| Sequentiality | Episodic: actions depend only on the current episode; sequential: current actions affect future situations. | Vacuum cleaner cleaning rooms independently versus autonomous vehicle decisions affecting later driving. |
-| Dynamism | Static: environment does not change during decision-making; dynamic: it can change while the agent reasons. | Static: decision time is not limited and future-state estimation is unnecessary. Dynamic: decision time is limited and future states must be estimated; autonomous driving is the source example. |
-| Granularity | Discrete: separated steps/states; continuous: smooth without clear steps. | Discrete is generally simpler; continuous is more complex. Chess versus drone flight. |
+1. **Observability**
+   - **Fully observable:** all relevant information is available; reduces the need for internal state and uncertainty handling. *Example:* chess.
+   - **Partially observable:** only limited percepts are available; requires both internal state and uncertainty handling. *Example:* poker.
+
+2. **Stochasticity**
+   - **Deterministic:** predictable action result; agents need less uncertainty handling. *Example:* Rubik's cube.
+   - **Stochastic:** probabilistic result; agents must handle uncertainty. *Example:* dice game.
+
+3. **Sequentiality**
+   - **Episodic:** each decision (episode) is independent of previous and future ones; the agent only needs to react to the current situation, with no need to remember past actions or plan ahead across episodes. *Examples:* a vacuum cleaner cleaning rooms independently (Lecture 3), or image analysis / component-sorting robot from the classification table below.
+   - **Sequential (non-episodic):** current actions change future states, constraints, and available options, so a choice made now has lasting consequences and the agent must think ahead (plan). *Examples:* autonomous vehicle decisions affecting later driving, chess, poker, or medical diagnosis.
+
+4. **Dynamism**
+   - **Static:** environment does not change during decision-making; decision time is not limited and future-state estimation is unnecessary. *Example:* Sudoku (noted below).
+   - **Dynamic:** environment can change while the agent reasons; decision time is limited and future states must be estimated. *Example:* autonomous driving.
+
+5. **Granularity**
+   - **Discrete:** states, steps, and moves are divided into clearly separated, countable units; the decision process is generally simpler because the state/action space can be enumerated or searched directly. *Example:* chess (moves restricted to fixed board squares).
+   - **Continuous:** states and/or actions vary smoothly without clearly separated steps (for example, continuous position and control parameters such as yaw, pitch, and roll); the decision process is more complex. *Example:* drone flight in open space.
+
+    > A continuous environment can be approximated as discrete by choosing a **sampling resolution** (for example, dividing 3D airspace into 1 m cubic cells vs. larger street-level cells). Coarser resolution shrinks the state space and speeds up computation, but loses detail; finer resolution is more accurate but more expensive. *(See also the delivery-drone simplification section below.)*
 
 A further **semi-dynamic** category changes with time, but changes depend on agent actions. Decision time need not be limited, but future states must be estimated; inventory and stock examples are given. Granularity can also be changed by sampling size/resolution.
+
+![Environment properties comparison](img/environment-properties.svg)
 
 ### Source classification table
 
@@ -55,19 +71,52 @@ Simplification techniques include discretizing the environment into a grid (for 
 
 ## Simulation and performance evaluation
 
-Simulation provides safe, controlled testing without damage or high real-world cost, skill improvement without real-world interaction, reproducible conditions for comparing agent performance, testing of static/dynamic and deterministic/nondeterministic environments, and fast iteration for development and training.
+Why simulate environments before deploying agents?
+
+- **Safe testing:** controlled environment with no risk of real-world damage or high cost.
+- **Skill improvement:** agents can learn and improve without interacting with the real world.
+- **Reproducibility:** repeatable conditions make comparing different agents fair.
+- **Variety of environments:** test across static/dynamic and deterministic/nondeterministic setups.
+- **Fast iteration:** rapid repeated runs speed up development and training.
+
+### Basic simulation loop (`Run-Environment`)
+
+Inputs: initial `state`, `Update-Fn` (environment transition function), `agents`, and `termination` (stopping predicate).
 
 ```text
-repeat
-    for each agent:
-        Percept[agent] <- Get-Percept(agent, state)
-    for each agent:
-        Action[agent] <- Program[agent](Percept[agent])
-    state <- Update-Fn(actions, agents, state)
-until termination(state)
+procedure Run-Environment(state, Update-Fn, agents, termination)
+  repeat
+    for each agent in agents do
+      Percept[agent] ← Get-Percept(agent, state)
+    end
+    for each agent in agents do
+      Action[agent] ← Program[agent](Percept[agent])
+    end
+    state ← Update-Fn(Action, agents, state)
+  until termination(state)
 ```
 
-All percepts are collected before actions; the environment state is then updated. The evaluation extension initializes one score per agent, initially zero, computes `scores <- Performance-Fn(scores, agents, state)` after each state update, stops on `termination(state)`, and returns scores.
+> **Why two loops?** Every agent perceives the **same** current `state` before any action is chosen. Then all actions are computed, and only afterward does `Update-Fn` advance the environment to the next state.
+
+### Performance evaluation (`Run-Eval-Environment`)
+
+Adds one extra input (`Performance-Fn`) and a `scores` vector (one entry per agent, initialized to `0`):
+
+```text
+function Run-Eval-Environment(state, Update-Fn, agents, termination, Performance-Fn)
+  scores ← [0, ..., 0]   // one score per agent
+  repeat
+    for each agent in agents do
+      Percept[agent] ← Get-Percept(agent, state)
+    end
+    for each agent in agents do
+      Action[agent] ← Program[agent](Percept[agent])
+    end
+    state ← Update-Fn(Action, agents, state)
+    scores ← Performance-Fn(scores, agents, state)
+  until termination(state)
+  return scores
+```
 
 ![Agent–environment loop](img/agent-environment-loop.svg)
 
@@ -81,16 +130,18 @@ A precise formulation defines the inputs and conditions needed to solve the prob
 | Possible actions | Actions available to the agent; Sudoku numbers inserted into empty cells according to rules. |
 | Transition function | Resulting state after an action; chess movement rules. |
 | Goal state | Desired state; traveling-salesperson visits all cities and returns. |
-| Success criterion | Assesses goal achievement and solution quality; TSP minimizes total distance. |
+| Success criterion | Assesses goal achievement and solution quality; TSP (Traveling Salesman Problem) minimizes total distance. |
 | Constraints | Additional conditions; meeting scheduling must respect participants' availability. |
 
 A **well-defined problem** clearly specifies all key elements. Sudoku has a partially filled grid, insertion into empty cells, a correctly filled grid as goal, and satisfaction of all rules as criterion. TSP has city locations/distances, possible routes, visits to all cities, and minimum route length. An **ill-defined problem** leaves elements vague: “Find the best business idea” does not define business type, resources, or whether “best” means immediate profit, rapid wealth, long-term sustainability, financial success, social impact, or growth speed.
 
+![Problem formulation using TSP](img/problem-formulation.svg)
+
 | Problem type | Knowledge/implication | Example and listed algorithms |
 |---|---|---|
 | Single-state | Complete state/environment knowledge and exact action effects; any action sequence's resulting state can be computed. | Welding robot with sensors/protective cage; Dijkstra, A*. |
-| Multi-state | Unknown current state due to partial observability/uncertainty; agent may occupy several possible states. | Diagnosis from fever/cough: influenza, pneumonia, COVID; Minmax, POMDP. |
-| Stochastic | One action has multiple probabilistic outcomes; choose to minimize risk or maximize expected benefit. | Crop selection under uncertain weather/yield; MDP, Q-learning, Monte Carlo tree search. |
+| Multi-state | Unknown current state due to partial observability/uncertainty; agent may occupy several possible states. | Diagnosis from fever/cough: influenza, pneumonia, COVID; Minmax, POMDP (Partially Observable Markov Decision Process). |
+| Stochastic | One action has multiple probabilistic outcomes; choose to minimize risk or maximize expected benefit. | Crop selection under uncertain weather/yield; MDP (Markov Decision Process), Q-learning, Monte Carlo tree search. |
 | Exploratory | Environment and action effects initially unknown; active exploration and learning required. | Exploration robot; Random Walk, Thompson Sampling, Upper Confidence Bound. |
 
 The search-problem data structure is:
@@ -103,10 +154,15 @@ Problem:
     Path-Cost-Function
 ```
 
-A `Problem` instance is input to a search algorithm; the output is a solution. Search algorithms and their evaluation are covered in [05-uninformed-search.md](05-uninformed-search.md) and [06-informed-search.md](06-informed-search.md). The vacuum-world PEAS specification is in [11-vacuum-world-and-agent-architectures.md](11-vacuum-world-and-agent-architectures.md).
+A `Problem` instance is input to a search algorithm; the output is a solution. Search algorithms and their evaluation are covered in [05-uninformed-search.md](05-uninformed-search.md) and [06-informed-search.md](06-informed-search.md). The vacuum-world PEAS (Performance, Environment, Actuators, Sensors) specification is in [11-vacuum-world-and-agent-architectures.md](11-vacuum-world-and-agent-architectures.md).
 
 ## Additional agent and simulation details
 
 - **Environment dynamics:** static example: Sudoku, where the environment does not change by itself, only through the player's actions. In the semi-dynamic inventory example, stock decreases only when the agent/customer places an order; time matters because the agent must decide when to order.
-- **Simulation functions:** `Run-Environment` takes `state` (initial state), `Update-Fn` (function modifying the environment), `agents`, and `termination` (end predicate). `Run-Eval-Environment` additionally takes `Performance-Fn` and returns scores.
 - **Decision-making and planning:** decision-making is the choice of a concrete action at a given moment. Random agents choose completely at random; reflex agents use the current state, possibly the past, without a plan; goal-/utility-oriented agents use a plan. Creating a plan requires a problem model and a planning algorithm. Discrete-environment models include a transition system, MDP, and POMDP.
+
+---
+
+## Sources
+
+- `class/Lekce_03-Uvod_do_agentu_a_Vlastnosti_prostredi.pdf`; repeated agent/environment material in Lecture 4 is consolidated with the fuller Lecture 3 definitions.

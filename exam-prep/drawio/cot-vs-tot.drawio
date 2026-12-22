@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="cot-vs-tot" name="Chain-of-Thought vs Tree-of-Thought">
+    <mxGraphModel dx="1200" dy="500" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="cot" value="Chain-of-Thought (CoT) — linear path&lt;br&gt;&lt;br&gt;Zero-shot CoT (no example): &quot;…Let's think step by step&quot; → model invents steps&lt;br&gt;Manual CoT (with example): [Anna: 4−1=3…] + Question → model follows shown format" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="60" y="102" width="520" height="314" as="geometry"/>
+        </mxCell>
+        <mxCell id="tot" value="Tree-of-Thought (ToT) — branch &amp;amp; evaluate&lt;br&gt;&lt;br&gt;Prompt → multiple branches (A ✕, B ★, C)&lt;br&gt;Evaluate (self-eval / script) → backtrack if needed → Best branch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="620" y="102" width="520" height="314" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer" value="Zero-shot CoT uses only a cue phrase; Manual CoT supplies a worked example. ToT evaluates multiple branches." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#e2e8f0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="436" width="1080" height="44" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

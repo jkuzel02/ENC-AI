@@ -14,7 +14,7 @@ The notes are intended to support an oral exam: they emphasize definitions, comp
 
 | Order | Note | Main contents | Primary sources |
 |---:|---|---|---|
-| 01 | [Course, assessment, and project administration](01-course-and-project-administration.md) | Grading information printed in slides, project milestones, professional context | Lectures 1–8 opening/admin slides |
+| 01 | [Course, assessment, and project administration](01-course-and-project-administration.md) | Brief grading overview, completed project milestones, course context | Lectures 1–8 opening/admin sections |
 | 02 | [Prompt-engineering foundations](02-prompt-engineering-foundations.md) | Prompt components, tokenization/attention, reasoning strategies, hallucinations, token economics | Lecture 1 |
 | 03 | [Advanced prompt engineering and agentic patterns](03-advanced-prompt-engineering-and-agents.md) | Advanced prompting, role patterns, routing, ReAct, agent risks, prompt libraries | Lecture 2 |
 | 04 | [Agents, environments, simulation, and problem formulation](04-agents-environments-and-simulation.md) | Agent types, environment properties, simulation, problem formulation | Lecture 3, with Lecture 4 foundations |
@@ -30,7 +30,7 @@ The notes are intended to support an oral exam: they emphasize definitions, comp
 | 14 | [Multiagent reinforcement learning](14-multiagent-reinforcement-learning.md) | Q-learning, JAL, shared policies, Level-Based Foraging | Seminar 9 |
 | 15 | [AI evaluation and benchmark design](15-ai-evaluation-and-benchmarking.md) | Benchmark methodology, metrics, judging, reproducibility, worksheet A–O | Assignment and student worksheet |
 | 16 | [Linear algebra, NumPy, and AI tutoring](16-linear-algebra-and-ai-tutoring.md) | NumPy, matrix complexity, einsum, interactive tutoring | AI Powered seminar |
-| 17 | [AI news and industry context](17-ai-news-and-industry-context.md) | Time-sensitive claims printed in lecture news/market slides | Lectures 2, 3, 6, 7, 8 |
+| 17 | [AI news and industry context](17-ai-news-and-industry-context.md) | Time-sensitive news and market claims | Lectures 2, 3, 6, 7, 8 |
 
 ## Diagrams
 
@@ -39,8 +39,25 @@ Each diagram is a simple visual summary. SVGs are in `img/`; matching source fil
 | Topic | Diagram |
 |---|---|
 | 02 — Prompt components | [prompt-anatomy.svg](img/prompt-anatomy.svg) |
+| 02 — Self-attention step by step | [tokenization-attention.svg](img/tokenization-attention.svg) |
+| 02 — API message roles | [api-roles.svg](img/api-roles.svg) |
+| 02 — Zero-shot vs Few-shot | [zero-vs-few-shot.svg](img/zero-vs-few-shot.svg) |
+| 02 — Chain-of-Thought vs Tree-of-Thought | [cot-vs-tot.svg](img/cot-vs-tot.svg) |
+| 02 — Prompt decomposition / chaining | [prompt-decomposition.svg](img/prompt-decomposition.svg) |
+| 02 — Hallucination vs grounded answer | [hallucinations.svg](img/hallucinations.svg) |
+| 02 — Token economics, context, latency & caching | [token-economics.svg](img/token-economics.svg) |
+| 03 — Mode collapse vs Verbalized Sampling | [mode-collapse-vs-vs.svg](img/mode-collapse-vs-vs.svg) |
+| 03 — Verbalized Sampling variants | [vs-variants.svg](img/vs-variants.svg) |
+| 03 — Five advanced prompt strategies | [five-prompt-strategies.svg](img/five-prompt-strategies.svg) |
+| 03 — Role-based prompting patterns | [role-based-patterns.svg](img/role-based-patterns.svg) |
+| 03 — Model routing & multi-model pipeline | [model-routing-pipeline.svg](img/model-routing-pipeline.svg) |
+| 03 — Prompt chain vs Agent | [prompt-chain-vs-agent.svg](img/prompt-chain-vs-agent.svg) |
 | 03 — ReAct agent loop | [react-loop.svg](img/react-loop.svg) |
+| 03 — Multi-agent software team & HITL | [multi-agent-team.svg](img/multi-agent-team.svg) |
+| 04 — Agent types | [agent-types.svg](img/agent-types.svg) |
+| 04 — Environment properties comparison | [environment-properties.svg](img/environment-properties.svg) |
 | 04 — Agent–environment loop | [agent-environment-loop.svg](img/agent-environment-loop.svg) |
+| 04 — Problem formulation (TSP) | [problem-formulation.svg](img/problem-formulation.svg) |
 | 05 — Uninformed search comparison | [uninformed-search-comparison.svg](img/uninformed-search-comparison.svg) |
 | 06 — A* evaluation function | [astar-heuristic.svg](img/astar-heuristic.svg) |
 | 07 — BDI reasoning cycle | [bdi-reasoning-cycle.svg](img/bdi-reasoning-cycle.svg) |
@@ -64,7 +81,7 @@ Every file supplied in `class/` is accounted for below. Duplicate files are mapp
 |---|---|
 | `Lekce_01_-_Prompt_Engineering.pdf` | Notes 01 and 02; repeated administrative material is consolidated in 01. |
 | `2026_Lekce_02_Pokrocile_techniky.pdf` | Notes 03 and 17; market/provider news is in 17. |
-| `Lekce_03-Uvod_do_agentu_a_Vlastnosti_prostredi.pdf` | Notes 04 and 17; news slides are in 17. |
+| `Lekce_03-Uvod_do_agentu_a_Vlastnosti_prostredi.pdf` | Notes 04 and 17; news items are in 17. |
 | `2026_Lekce_04_Agent_Decision_Making.pdf` | Notes 01, 04, and 05; repeated agent/transition-system material is consolidated. |
 | `2026_Lekce_05_CZ_Deterministic_Planovani_BIDI.pdf` | Notes 01, 05, and 07; repeated search and BDI sections are consolidated. |
 | `2026_Lekce_06_CZ_Neinformovane_metody_-_BDI_.pdf` | Notes 01, 05, 06, 07, and 17; uninformed/informed search and BDI are separated logically. |
@@ -92,5 +109,5 @@ Every file supplied in `class/` is accounted for below. Duplicate files are mapp
 - **No silent omissions:** where a source contains an exercise or analytical question, the relevant note records what it asks and what distinction it assesses. Full practical exercises are not reproduced by default.
 - **No unnecessary practice set:** no `practice/` directory was created because the source notes already contain the relevant analytical questions and the user did not request practical examples. A simple practice subdirectory can be added later only if it is clearly useful.
 - **Extraction limitations:** PDF text extraction does not preserve every diagram, formula image, or table cell. Where this affects the material, the notes mark formulas as reconstructed or identify the source gap instead of inventing missing content.
-- **Source claims:** news, market, product, and administrative claims are presented as claims printed in the slides. Note 17 is explicitly time-sensitive and unverified; technical notes also flag likely source errors or inconsistent wording.
+- **Source claims:** news, market, product, and administrative claims come from the lecture materials. Note 17 is explicitly time-sensitive and unverified; technical notes also flag likely source errors or inconsistent wording.
 - **Source integrity:** `class/` was treated as read-only. The notes were created only in `exam-prep/`; `proj/` and `tasks/` were not accessed.

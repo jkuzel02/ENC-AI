@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="multi-agent-team" name="Multi-agent software team and HITL gate">
+    <mxGraphModel dx="1200" dy="400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="400" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="pm" value="Product Manager&lt;br&gt;creates specification" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="130" width="185" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="tl" value="Tech Lead&lt;br&gt;file structure &amp;amp; stack" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="265" y="130" width="185" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="dev" value="Developer&lt;br&gt;writes code" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="490" y="130" width="185" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="rev" value="Code Reviewer&lt;br&gt;checks &amp;amp; returns defects" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="715" y="130" width="185" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="hitl" value="HITL approval gate&lt;br&gt;before delete_file() / send_email()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;" vertex="1" parent="1">
+          <mxGeometry x="945" y="130" width="215" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2563eb;endArrow=classic;" edge="1" parent="1" source="pm" target="tl"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2563eb;endArrow=classic;" edge="1" parent="1" source="tl" target="dev"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2563eb;endArrow=classic;" edge="1" parent="1" source="dev" target="rev"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#ea580c;endArrow=classic;" edge="1" parent="1" source="rev" target="hitl"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="loop" value="defects found → revise" style="edgeStyle=orthogonalEdgeStyle;dashed=1;html=1;strokeColor=#ea580c;endArrow=classic;" edge="1" parent="1" source="rev" target="dev"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="807" y="272"/><mxPoint x="582" y="272"/></Array></mxGeometry></mxCell>
+        <mxCell id="footer" value="Risks: infinite loops, hallucinated tools/params, destructive actions → mitigate with Human-in-the-Loop (HITL)." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#e2e8f0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="330" width="1120" height="46" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

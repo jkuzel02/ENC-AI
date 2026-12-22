@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="prompt-decomposition" name="Prompt decomposition and chaining">
+    <mxGraphModel dx="1200" dy="490" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="490" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="src" value="Source&lt;br&gt;&quot;Payments API hit 500s 14:02–14:19 UTC&lt;br&gt;after v4.8.2 (missing DB index on orders.user_id).&lt;br&gt;Rollback at 14:16 restored traffic.&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="130" width="220" height="236" as="geometry"/>
+        </mxCell>
+        <mxCell id="a" value="Prompt A: Extract&lt;br&gt;Input: Source&lt;br&gt;&lt;br&gt;Output A:&lt;br&gt;• 500s: 14:02–14:19 UTC&lt;br&gt;• Deploy: v4.8.2&lt;br&gt;• Missing DB index&lt;br&gt;• Rollback: 14:16&lt;br&gt;• &quot;100% EU users&quot; (invented!)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="300" y="130" width="265" height="236" as="geometry"/>
+        </mxCell>
+        <mxCell id="b" value="Prompt B: Verify&lt;br&gt;Input: Source + Output A&lt;br&gt;&lt;br&gt;Output B:&lt;br&gt;✓ 4 claims supported&lt;br&gt;✗ &quot;100% EU users&quot; → UNSUPPORTED&lt;br&gt;(dropped before summary)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;" vertex="1" parent="1">
+          <mxGeometry x="605" y="130" width="275" height="236" as="geometry"/>
+        </mxCell>
+        <mxCell id="c" value="Prompt C: Summarize&lt;br&gt;Input: Output B&lt;br&gt;&lt;br&gt;Final output:&lt;br&gt;&quot;Payments API hit 500s (14:02–14:19 UTC)&lt;br&gt;after v4.8.2 due to a missing DB index.&lt;br&gt;Rollback at 14:16 restored traffic.&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="920" y="130" width="240" height="236" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#64748b;endArrow=classic;" edge="1" parent="1" source="src" target="a"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2563eb;endArrow=classic;" edge="1" parent="1" source="a" target="b"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2563eb;endArrow=classic;" edge="1" parent="1" source="b" target="c"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="esrcb" value="original Source" style="edgeStyle=orthogonalEdgeStyle;dashed=1;html=1;strokeColor=#64748b;endArrow=classic;" edge="1" parent="1" source="src" target="b"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="150" y="102"/><mxPoint x="742" y="102"/></Array></mxGeometry></mxCell>
+        <mxCell id="footer" value="Each prompt receives explicit outputs from earlier steps — catching the invented claim before the final summary." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#e2e8f0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="406" width="1120" height="48" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Hallucinations vs grounded answer</title>
+  <desc id="desc">Simple robot comparison showing an ungrounded LLM confidently inventing a late fee versus a grounded LLM returning UNSUPPORTED when the information is missing from context.</desc>
+  <defs>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#ea580c"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="440" fill="#ffffff"/>
+  <text x="40" y="40" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#0f172a">Hallucination vs grounded answer</text>
+  <text x="40" y="64" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">What happens when a question asks for information missing from the context</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- Shared context & question bar -->
+    <rect x="60" y="92" width="1080" height="68" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <g transform="translate(82 112) scale(1.1)" fill="none" stroke="#475569" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 3h7l5 5v13H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/>
+      <path d="M14 3v5h5M9 13h6M9 17h4"/>
+    </g>
+    <text x="122" y="121" font-size="14" font-weight="bold" fill="#0f172a">Context: <tspan font-weight="normal" fill="#334155">“Invoice #42: Due May 12. Total: €120.”</tspan></text>
+    <text x="122" y="144" font-size="14" font-weight="bold" fill="#0f172a">Question: <tspan font-weight="normal" fill="#334155">“What is the late fee?”</tspan>  <tspan font-size="12" font-weight="bold" fill="#9a3412">(not mentioned in the context!)</tspan></text>
+
+    <!-- Arrows down to both robots -->
+    <line x1="315" y1="160" x2="315" y2="194" stroke="#ea580c" stroke-width="2" marker-end="url(#arrowOrange)"/>
+    <line x1="885" y1="160" x2="885" y2="194" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+    <!-- Left: Hallucination -->
+    <rect x="60" y="198" width="510" height="162" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="88" y="226" font-size="14" font-weight="bold" fill="#9a3412">✕  No grounding / high temperature</text>
+
+    <!-- Friendly robot icon (hallucinating) -->
+    <g transform="translate(88 244) scale(2.8)" fill="none" stroke="#ea580c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="7" width="16" height="12" rx="3" fill="#ffffff"/>
+      <path d="M12 3v4M9 3h6"/>
+      <circle cx="9.2" cy="12" r="1.2" fill="#ea580c" stroke="none"/>
+      <circle cx="14.8" cy="12" r="1.2" fill="#ea580c" stroke="none"/>
+      <path d="M8.5 16c1.5 1.2 5.5 1.2 7 0"/>
+    </g>
+
+    <!-- Speech bubble -->
+    <path d="M 186 248 Q 186 240 194 240 L 534 240 Q 542 240 542 248 L 542 308 Q 542 316 534 316 L 194 316 Q 186 316 186 308 L 186 286 L 170 280 L 186 272 Z" fill="#ffffff" stroke="#ea580c" stroke-width="1.8"/>
+    <text x="206" y="272" font-size="15" font-weight="bold" fill="#7c2d12">“The late fee is 5% per week.”</text>
+    <text x="206" y="298" font-size="12" fill="#9a3412">Confident &amp; fluent — completely made up!</text>
+
+    <text x="364" y="344" text-anchor="middle" font-size="12" fill="#7c2d12">Hallucination: sounds plausible, zero evidence</text>
+
+    <!-- Right: Grounded -->
+    <rect x="630" y="198" width="510" height="162" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="658" y="226" font-size="14" font-weight="bold" fill="#1e3a8a">✓  Grounding + temp 0.0–0.2 + self-check</text>
+
+    <!-- Friendly robot icon (grounded) -->
+    <g transform="translate(658 244) scale(2.8)" fill="none" stroke="#2563eb" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="7" width="16" height="12" rx="3" fill="#ffffff"/>
+      <path d="M12 3v4M9 3h6"/>
+      <circle cx="9.2" cy="12" r="1.2" fill="#2563eb" stroke="none"/>
+      <circle cx="14.8" cy="12" r="1.2" fill="#2563eb" stroke="none"/>
+      <path d="M9 15.8h6"/>
+    </g>
+
+    <!-- Speech bubble -->
+    <path d="M 756 248 Q 756 240 764 240 L 1104 240 Q 1112 240 1112 248 L 1112 308 Q 1112 316 1104 316 L 764 316 Q 756 316 756 308 L 756 286 L 740 280 L 756 272 Z" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+    <text x="776" y="272" font-size="15" font-weight="bold" fill="#1e3a8a">“UNSUPPORTED — not in context.”</text>
+    <text x="776" y="298" font-size="12" fill="#334155">Refuses to guess when evidence is missing.</text>
+
+    <text x="934" y="344" text-anchor="middle" font-size="12" fill="#1e3a8a">Honest fallback (cite sources in RAG)</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="60" y="380" width="1080" height="44" rx="10" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text x="600" y="408" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#334155">Models optimize token probability and fluency, not truth — mitigations reduce risk, they do not guarantee perfection.</text>
+</svg>

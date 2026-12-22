@@ -1,34 +1,123 @@
 # 03 — Advanced prompt engineering and agentic patterns
 
-Source: `class/2026_Lekce_02_Pokrocile_techniky.pdf`.
-
 ## Alignment and diversity
 
-RLHF can make models safer but may reduce output diversity. The slides describe **mode collapse**: repeated safe, stereotypical answers caused by raters' typicality bias. Raters prefer familiar, readable, predictable answers, so the reward model overweights already likely outputs and the probability distribution narrows.
+### RLHF & mode collapse
 
-**Verbalized sampling (VS)** is a prompting method requiring no additional training. It asks for multiple answers together with probabilities, approximating the full distribution rather than one answer. The slides claim restored diversity of 1.6–2.1× and approximately 66.8% of creativity while preserving or improving quality; these are source claims. VS-based CoT and Multi variants are mentioned as ways to increase diversity further.
+- **What is RLHF?** *Reinforcement Learning from Human Feedback* — humans rate model replies so the AI learns to give safe, helpful answers.
+- **The catch (mode collapse):** humans tend to upvote **familiar, predictable** answers (*typicality bias*).
+  - So the model stops taking creative risks and keeps giving the **same safe, stereotypical answer** over and over.
+  - Its creative knowledge isn't erased — it's just pushed down behind that one safe default.
+- **Simple example:** ask *"Tell me a joke about coffee"* 10 times → you get almost the same safe joke every time.
+
+### Verbalized Sampling (VS)
+
+- **The fix (no retraining):** instead of asking for *one* answer, ask for **several answers with their probabilities** (e.g., *"Give me 5 jokes and estimate each probability"*).
+- **Why it works:** listing options + probabilities pulls out the diverse ideas the model still knows instead of repeating only #1.
+- **Reported gains:** **1.6–2.1×** more diversity and ~**66.8%** recovered creativity (variants: VS-CoT, VS-Multi).
+
+![Mode collapse vs Verbalized Sampling](img/mode-collapse-vs-vs.svg)
+
+![Verbalized Sampling variants](img/vs-variants.svg)
 
 ## Five advanced prompt strategies
 
-| Strategy | Idea | Source example |
-|---|---|---|
-| Constraint stacking | Layer several constraints to force higher-quality reasoning. | Rewrite for fifth-grade readability, include two senior-engineer insights, ensure each sentence adds new information, and put one main message in the last line. |
-| Reversal prompts | Generate a bad answer first, then improve it and explain changes. | Give the worst possible explanation of vector embeddings, rewrite it well, and highlight what changed and why. |
-| Perspective swap | Use multiple expert viewpoints. | Explain improvement of a marketing funnel from a behavioral psychologist, data analyst, and CMO; combine into one action plan. |
-| Scaffolding | Decompose work and make the model plan before answering. | Break down SaaS onboarding steps, list decisions for each step, then create the final system. |
-| High-resolution objective | Remove ambiguity through precise audience, context, deliverables, and limits. | Landing-page hero for mid-level fintech product managers who failed with three tools; include promise, proof, mechanism, CTA; maximum 38 words. |
+Five **independent** tricks for fixing generic answers — pick the one that fits your problem (no need to use all five together):
+
+1. **Constraint stacking:** **Layer several strict rules at once** when an answer feels *too shallow or generic*, so the model cannot take lazy shortcuts:
+
+    For example, ask it to:
+
+    - rewrite a paragraph at 5th-grade readability,
+    - include 2 senior-engineer insights,
+    - add new info in every sentence,
+    - and end with 1 clear takeaway.
+
+2. **Reversal prompts:** Use this when you want *sharper, less fluffy explanations* by triggering **self-critique through contrast**:
+
+    1. Ask for the *worst possible* explanation of vector embeddings first.
+    2. Then have it *rewrite it well* and **explain exactly what changed and why**.
+
+3. **Perspective swap:** Use this when an answer feels *one-sided or stuck in tunnel vision*:
+
+    Have the model critique a marketing funnel as:
+
+    - a behavioral psychologist,
+    - a data analyst,
+    - and a CMO (Chief Marketing Officer).
+
+    Eventually merge all three views into one action plan.
+
+4. **Scaffolding:** Use this when a task is *too big to solve well in one jump*, so the model **plans before building**:
+
+    Tell it to:
+
+    1. **list the steps** for a SaaS onboarding system,
+    2. **identify key decisions** for each step,
+    3. and **only then build** the final system **from that plan**.
+
+5. **High-resolution objective:** Use this when the model keeps *guessing* what you want because your goal is **too vague**.
+
+    Spell out exact:
+
+    - audience,
+    - context,
+    - deliverables,
+    - and limits.
+
+    E.g., a landing-page hero for mid-level fintech PMs who failed with 3 tools, including promise, proof, mechanism, and CTA (call to action), in max 38 words.
+
+![Five advanced prompt strategies](img/five-prompt-strategies.svg)
 
 ## Role-based patterns
 
-- **Software developer — Refactorer:** input is old, poorly readable legacy code; instructions improve cleanliness and performance, preserve the public API, and add Python type hints; output includes code and a change log explaining what and why changed.
-- **Test-first generator / TDD:** generate Pytest unit tests, including edge cases, from a specification; in a new prompt generate code that passes them. Separating test and code generation reduces the chance that the model bends tests to fit its own faulty implementation.
-- **QA — Fuzzer:** generate 20 inputs that could break a web form with `Name` and `Age`, including SQL injection, XSS, integer overflow, emoji, and empty values.
-- **QA — Edge Case Detector:** analyze business logic for failures involving concurrency, network outages, and invalid dates.
-- **Researcher — Reviewer #2:** act as a critical academic reviewer; find logical leaps, unsupported claims, and stylistic defects, and identify reasons for rejection.
+- **Software developer — Refactorer:**
+
+  - Input is old, poorly readable legacy code.
+  - Instructions improve:
+
+    1. cleanliness and performance,
+    2. preserve the public API,
+    3. and add Python type hints.
+
+  - Output includes code and a change log explaining what and why changed.
+
+- **Test-first generator / TDD (Test-Driven Development):**
+
+  - Generate Pytest unit tests first, including edge cases from a specification, and in a new prompt generate code that passes them.
+  - Separating test and code generation reduces the chance that the model bends tests to fit its own faulty implementation.
+
+- **QA — Fuzzer:**
+
+  - Generate 20 inputs that could break a web form with `Name` and `Age`, including:
+  
+    - SQL injection,
+    - XSS (cross-site scripting),
+    - integer overflow,
+    - emoji,
+    - and empty values.
+
+- **QA — Edge Case Detector:** analyze business logic for failures involving:
+
+  - concurrency,
+  - network outages,
+  - and invalid dates.
+
+- **Researcher — Reviewer #2:** act as a critical academic reviewer.
+
+    Find:
+
+    - logical leaps,
+    - unsupported claims,
+    - and stylistic defects
+
+    Eventually identify the reasons for rejection.
+
+![Role-based prompting patterns](img/role-based-patterns.svg)
 
 ## Models, routing, and pipelines
 
-The slides reject one universal “ruler” model: each provider has strengths. A **router** can use a small, cheap model such as GPT-4o-mini or Llama 3 8B to classify intent. A simple greeting can be answered by the cheap model; a complex request such as “write a React application” can be routed to Claude 3.5.
+There is no single universal “ruler” model: each provider has strengths. A **router** can use a small, cheap model such as GPT-4o-mini or Llama 3 8B to classify intent. A simple greeting can be answered by the cheap model; a complex request such as “write a React application” can be routed to Claude 3.5.
 
 A four-stage research pipeline is given:
 
@@ -37,7 +126,9 @@ A four-stage research pipeline is given:
 3. GPT-4o turns the analysis into a readable article with analogies.
 4. Gemini Vision interprets attached charts and describes trends.
 
-Provider and market slides are time-sensitive and are collected in [17-ai-news-and-industry-context.md](17-ai-news-and-industry-context.md).
+![Model routing and multi-model pipeline](img/model-routing-pipeline.svg)
+
+Time-sensitive provider and market notes are collected in [17-ai-news-and-industry-context.md](17-ai-news-and-industry-context.md).
 
 ## Prompt chain versus agent
 
@@ -46,6 +137,8 @@ Provider and market slides are time-sensitive and are collected in [17-ai-news-a
 | Linear process A → B → C | Cyclic process. |
 | Deterministic if temperature is 0 | Has a goal but finds its own path. |
 | Fixed sequence | Uses observations to decide whether another action is needed. |
+
+![Prompt chain vs Agent](img/prompt-chain-vs-agent.svg)
 
 The **ReAct loop** is:
 
@@ -60,13 +153,13 @@ Thought determines what must be done; Action calls a tool such as Google Search 
 Agent components are:
 
 - **Profile/persona:** for example, senior analyst.
-- **Memory:** short-term chat history and long-term vector database/RAG.
+- **Memory:** short-term chat history and long-term vector database / RAG (Retrieval-Augmented Generation).
 - **Tools:** `search_internet()`, `read_file()`, `execute_python()`.
 - **Planning:** decompose tasks into steps, potentially using CoT.
 
 ## Multi-agent patterns and risks
 
-Specialization can be better than one general agent. Frameworks named in the slides:
+Specialization can be better than one general agent. Named frameworks:
 
 - **CrewAI:** role-playing agents; a manager delegates tasks.
 - **LangGraph:** a state machine with defined states and transitions.
@@ -75,9 +168,11 @@ Specialization can be better than one general agent. Frameworks named in the sli
 
 Agent risks include infinite loops, hallucinated tools or parameters, and destructive actions such as `delete_file()` or `send_email()`. **Human-in-the-loop (HITL)** approval is the stated mitigation for critical actions.
 
+![Multi-agent software team and HITL gate](img/multi-agent-team.svg)
+
 ## Advanced recommendations and prompt-library engineering
 
-The slides give ten recommendations:
+Ten recommendations:
 
 1. Version prompts in Git; a prompt is code.
 2. Separate data from instructions using XML tags such as `<data>...</data>` to mitigate prompt injection.
@@ -123,3 +218,9 @@ Review code inside: <code>{{INPUT}}</code>
 
 - Stanford: mode collapse leaves rich, diverse **pretrained knowledge intact**, which verbalized sampling accesses.
 - The high-resolution-objective example includes a **“guaranteed result”**; Reviewer #2 helps improve argumentation before publication.
+
+---
+
+## Sources
+
+- `class/2026_Lekce_02_Pokrocile_techniky.pdf`
