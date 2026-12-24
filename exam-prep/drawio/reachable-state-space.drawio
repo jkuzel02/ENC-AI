@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="reachable-state-space" name="Reachable state space">
+    <mxGraphModel dx="760" dy="270" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="270" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="s0" value="s₀ (START)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2563eb;strokeColor=#1e3a8a;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="78" y="112" width="48" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="s1" value="s₁" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="264" y="64" width="44" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="s2" value="s₂" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="264" y="164" width="44" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="s3" value="s₃" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="454" y="64" width="44" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="s4" value="s₄ (GOAL)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#0d9488;strokeColor=#115e59;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="626" y="112" width="48" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="a₁" style="endArrow=block;strokeColor=#2563eb;" edge="1" parent="1" source="s0" target="s1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" value="a₂" style="endArrow=block;strokeColor=#2563eb;" edge="1" parent="1" source="s0" target="s2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" value="a₃" style="endArrow=block;strokeColor=#2563eb;" edge="1" parent="1" source="s1" target="s3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" value="a₁" style="endArrow=block;strokeColor=#2563eb;" edge="1" parent="1" source="s2" target="s3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" value="a₂" style="endArrow=block;strokeColor=#0d9488;" edge="1" parent="1" source="s3" target="s4"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

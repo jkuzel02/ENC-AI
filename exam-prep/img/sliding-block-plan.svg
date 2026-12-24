@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="224" viewBox="0 0 1060 224" role="img" aria-labelledby="title desc">
+  <title id="title">2x2+1 sliding-block plan example</title>
+  <desc id="desc">Exact Lecture 4 2x2+1 sliding-block puzzle showing the 6-step plan P = (a1, a4, a1, a3, a2, a2) moving the empty cell from start state s0 to goal state s6.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1060" height="224" fill="#ffffff"/>
+  <text x="30" y="34" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#0f172a">2×2+1 sliding-block plan: P = (a₁, a₄, a₁, a₃, a₂, a₂)</text>
+  <text x="30" y="54" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Arrows move the empty slot: a₁ left (←) · a₂ right (→) · a₃ up (↑) · a₄ down (↓)</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- s0: [B R _] / [R B] -->
+    <g transform="translate(30, 82)">
+      <rect x="0" y="0" width="28" height="28" rx="4" fill="#2563eb"/>
+      <rect x="30" y="0" width="28" height="28" rx="4" fill="#dc2626"/>
+      <rect x="60" y="0" width="28" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <rect x="0" y="30" width="28" height="28" rx="4" fill="#dc2626"/>
+      <rect x="30" y="30" width="28" height="28" rx="4" fill="#2563eb"/>
+      <text x="44" y="78" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1e3a8a">s₀ (START)</text>
+    </g>
+
+    <!-- arrow 1: a1 left -->
+    <line x1="126" y1="111" x2="170" y2="111" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+    <text x="148" y="102" text-anchor="middle" font-size="11" font-weight="bold" fill="#334155">a₁ ←</text>
+
+    <!-- s1: [B _ R] / [R B] -->
+    <g transform="translate(178, 82)">
+      <rect x="0" y="0" width="28" height="28" rx="4" fill="#2563eb"/>
+      <rect x="30" y="0" width="28" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <rect x="60" y="0" width="28" height="28" rx="4" fill="#dc2626"/>
+      <rect x="0" y="30" width="28" height="28" rx="4" fill="#dc2626"/>
+      <rect x="30" y="30" width="28" height="28" rx="4" fill="#2563eb"/>
+      <text x="44" y="78" text-anchor="middle" font-size="11.5" fill="#475569">s₁</text>
+    </g>
+
+    <!-- arrow 2: a4 down -->
+    <line x1="274" y1="111" x2="318" y2="111" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+    <text x="296" y="102" text-anchor="middle" font-size="11" font-weight="bold" fill="#334155">a₄ ↓</text>
+
+    <!-- s2: [B B R] / [R _] -->
+    <g transform="translate(326, 82)">
+      <rect x="0" y="0" width="28" height="28" rx="4" fill="#2563eb"/>
+      <rect x="30" y="0" width="28" height="28" rx="4" fill="#2563eb"/>
+      <rect x="60" y="0" width="28" height="28" rx="4" fill="#dc2626"/>
+      <rect x="0" y="30" width="28" height="28" rx="4" fill="#dc2626"/>
+      <rect x="30" y="30" width="28" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <text x="44" y="78" text-anchor="middle" font-size="11.5" fill="#475569">s₂</text>
+    </g>
+
+    <!-- arrow 3: a1 left -->
+    <line x1="422" y1="111" x2="466" y2="111" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+    <text x="444" y="102" text-anchor="middle" font-size="11" font-weight="bold" fill="#334155">a₁ ←</text>
+
+    <!-- s3: [B B R] / [_ R] -->
+    <g transform="translate(474, 82)">
+      <rect x="0" y="0" width="28" height="28" rx="4" fill="#2563eb"/>
+      <rect x="30" y="0" width="28" height="28" rx="4" fill="#2563eb"/>
+      <rect x="60" y="0" width="28" height="28" rx="4" fill="#dc2626"/>
+      <rect x="0" y="30" width="28" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <rect x="30" y="30" width="28" height="28" rx="4" fill="#dc2626"/>
+      <text x="44" y="78" text-anchor="middle" font-size="11.5" fill="#475569">s₃</text>
+    </g>
+
+    <!-- arrow 4: a3 up -->
+    <line x1="570" y1="111" x2="614" y2="111" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+    <text x="592" y="102" text-anchor="middle" font-size="11" font-weight="bold" fill="#334155">a₃ ↑</text>
+
+    <!-- s4: [_ B R] / [B R] -->
+    <g transform="translate(622, 82)">
+      <rect x="0" y="0" width="28" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <rect x="30" y="0" width="28" height="28" rx="4" fill="#2563eb"/>
+      <rect x="60" y="0" width="28" height="28" rx="4" fill="#dc2626"/>
+      <rect x="0" y="30" width="28" height="28" rx="4" fill="#2563eb"/>
+      <rect x="30" y="30" width="28" height="28" rx="4" fill="#dc2626"/>
+      <text x="44" y="78" text-anchor="middle" font-size="11.5" fill="#475569">s₄</text>
+    </g>
+
+    <!-- arrow 5: a2 right -->
+    <line x1="718" y1="111" x2="762" y2="111" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+    <text x="740" y="102" text-anchor="middle" font-size="11" font-weight="bold" fill="#334155">a₂ →</text>
+
+    <!-- s5: [B _ R] / [B R] -->
+    <g transform="translate(770, 82)">
+      <rect x="0" y="0" width="28" height="28" rx="4" fill="#2563eb"/>
+      <rect x="30" y="0" width="28" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <rect x="60" y="0" width="28" height="28" rx="4" fill="#dc2626"/>
+      <rect x="0" y="30" width="28" height="28" rx="4" fill="#2563eb"/>
+      <rect x="30" y="30" width="28" height="28" rx="4" fill="#dc2626"/>
+      <text x="44" y="78" text-anchor="middle" font-size="11.5" fill="#475569">s₅</text>
+    </g>
+
+    <!-- arrow 6: a2 right -->
+    <line x1="866" y1="111" x2="910" y2="111" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+    <text x="888" y="102" text-anchor="middle" font-size="11" font-weight="bold" fill="#334155">a₂ →</text>
+
+    <!-- s6 GOAL: [B R _] / [B R] -->
+    <g transform="translate(918, 82)">
+      <rect x="-6" y="-6" width="100" height="70" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+      <rect x="0" y="0" width="28" height="28" rx="4" fill="#2563eb"/>
+      <rect x="30" y="0" width="28" height="28" rx="4" fill="#dc2626"/>
+      <rect x="60" y="0" width="28" height="28" rx="4" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <rect x="0" y="30" width="28" height="28" rx="4" fill="#2563eb"/>
+      <rect x="30" y="30" width="28" height="28" rx="4" fill="#dc2626"/>
+      <text x="44" y="78" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#0f766e">s₆ (GOAL)</text>
+    </g>
+  </g>
+
+  <!-- Simple Legend -->
+  <rect x="30" y="184" width="1000" height="26" rx="6" fill="#f8fafc"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#334155">
+    <rect x="260" y="191" width="12" height="12" rx="2" fill="#2563eb"/>
+    <text x="278" y="201">Blue block</text>
+    <rect x="380" y="191" width="12" height="12" rx="2" fill="#dc2626"/>
+    <text x="398" y="201">Red block</text>
+    <rect x="498" y="191" width="12" height="12" rx="2" fill="#ffffff" stroke="#94a3b8" stroke-dasharray="2,2"/>
+    <text x="516" y="201">Empty slot (moved by a₁–a₄)</text>
+    <text x="710" y="201" fill="#64748b">·  Source: Lecture 4, pp. 14 &amp; 21</text>
+  </g>
+</svg>

@@ -58,6 +58,9 @@ Each diagram is a simple visual summary. SVGs are in `img/`; matching source fil
 | 04 — Environment properties comparison | [environment-properties.svg](img/environment-properties.svg) |
 | 04 — Agent–environment loop | [agent-environment-loop.svg](img/agent-environment-loop.svg) |
 | 04 — Problem formulation (TSP) | [problem-formulation.svg](img/problem-formulation.svg) |
+| 05 — Transition systems in 3 steps | [transition-system.svg](img/transition-system.svg) |
+| 05 — Reachable state space (graph view) | [reachable-state-space.svg](img/reachable-state-space.svg) |
+| 05 — 2×2+1 sliding-block plan | [sliding-block-plan.svg](img/sliding-block-plan.svg) |
 | 05 — Uninformed search comparison | [uninformed-search-comparison.svg](img/uninformed-search-comparison.svg) |
 | 06 — A* evaluation function | [astar-heuristic.svg](img/astar-heuristic.svg) |
 | 07 — BDI reasoning cycle | [bdi-reasoning-cycle.svg](img/bdi-reasoning-cycle.svg) |
