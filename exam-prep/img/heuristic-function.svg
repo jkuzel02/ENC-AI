@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="460" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Heuristic function intuition</title>
+  <desc id="desc">A heuristic h(v_i) estimates remaining cost from a state to the nearest goal. Admissibility means h never overestimates the true cost; consistency means h(v_i) is at most the step cost c plus h(v_j).</desc>
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+  <rect width="1100" height="460" fill="#ffffff"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="40" y="42" font-size="24" font-weight="bold" fill="#0f172a">What a heuristic function h(v_i) does</text>
+    <text x="40" y="70" font-size="15" fill="#475569">Estimates how much cost is left to reach the nearest goal — without searching all the way there</text>
+
+    <!-- Top band: State to Goal -->
+    <rect x="40" y="96" width="1020" height="122" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+    <rect x="90" y="128" width="170" height="58" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="175" y="153" text-anchor="middle" font-size="16" font-weight="bold" fill="#1d4ed8">Current state</text>
+    <text x="175" y="174" text-anchor="middle" font-size="14" fill="#334155">v_i</text>
+
+    <rect x="840" y="128" width="170" height="58" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+    <text x="925" y="153" text-anchor="middle" font-size="16" font-weight="bold" fill="#15803d">Goal state</text>
+    <text x="925" y="174" text-anchor="middle" font-size="14" fill="#334155">g   (h(g) = 0)</text>
+
+    <!-- Heuristic estimate arrow -->
+    <line x1="270" y1="145" x2="828" y2="145" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="8,6" marker-end="url(#arrow-blue)"/>
+    <rect x="385" y="114" width="330" height="24" rx="6" fill="#f8fafc"/>
+    <text x="550" y="131" text-anchor="middle" font-size="14" font-weight="bold" fill="#2563eb">h(v_i) = estimated remaining cost (guess)</text>
+
+    <!-- True optimal path -->
+    <path d="M 270 172 Q 550 218 828 172" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow-slate)"/>
+    <rect x="405" y="182" width="290" height="22" rx="6" fill="#f8fafc"/>
+    <text x="550" y="198" text-anchor="middle" font-size="13" fill="#475569">true shortest remaining cost  h*(v_i)</text>
+
+    <!-- Bottom Left card: Admissible -->
+    <rect x="40" y="242" width="495" height="190" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="70" y="276" font-size="18" font-weight="bold" fill="#0f172a">Admissible (tree search)</text>
+    <text x="70" y="300" font-size="14" fill="#475569">Optimistic lower bound — never overestimate</text>
+
+    <!-- Bar 1: true cost -->
+    <text x="70" y="338" font-size="13" fill="#334155">True cost h*(v_i)</text>
+    <rect x="200" y="323" width="290" height="22" rx="6" fill="#cbd5e1"/>
+    <text x="480" y="339" text-anchor="end" font-size="12" font-weight="bold" fill="#0f172a">26</text>
+
+    <!-- Bar 2: h_2 -->
+    <text x="70" y="370" font-size="13" fill="#15803d">h_2 (Manhattan)</text>
+    <rect x="200" y="355" width="201" height="22" rx="6" fill="#86efac" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="392" y="371" text-anchor="end" font-size="12" font-weight="bold" fill="#14532d">18</text>
+
+    <!-- Bar 3: h_1 -->
+    <text x="70" y="402" font-size="13" fill="#1d4ed8">h_1 (misplaced)</text>
+    <rect x="200" y="387" width="89" height="22" rx="6" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="281" y="403" text-anchor="end" font-size="12" font-weight="bold" fill="#1e3a8a">8</text>
+
+    <!-- Bottom Right card: Consistent -->
+    <rect x="565" y="242" width="495" height="190" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="595" y="276" font-size="18" font-weight="bold" fill="#0f172a">Consistent (graph search)</text>
+    <text x="595" y="300" font-size="14" fill="#475569">One step can't drop the guess by more than c</text>
+
+    <!-- Triangle diagram -->
+    <circle cx="645" cy="366" r="24" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="645" y="371" text-anchor="middle" font-size="14" font-weight="bold" fill="#1d4ed8">v_i</text>
+
+    <circle cx="795" cy="332" r="24" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="795" y="337" text-anchor="middle" font-size="14" font-weight="bold" fill="#c2410c">v_j</text>
+
+    <circle cx="965" cy="366" r="24" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+    <text x="965" y="371" text-anchor="middle" font-size="14" font-weight="bold" fill="#15803d">g</text>
+
+    <!-- Edge v_i -> v_j (cost c) -->
+    <line x1="669" y1="360" x2="769" y2="338" stroke="#ea580c" stroke-width="2.2" marker-end="url(#arrow-orange)"/>
+    <text x="712" y="337" text-anchor="middle" font-size="13" font-weight="bold" fill="#c2410c">c</text>
+
+    <!-- Edge v_j -> g (h(v_j)) -->
+    <line x1="819" y1="337" x2="939" y2="360" stroke="#16a34a" stroke-width="2.2" stroke-dasharray="6,5" marker-end="url(#arrow-green)"/>
+    <text x="884" y="336" text-anchor="middle" font-size="13" font-weight="bold" fill="#15803d">h(v_j)</text>
+
+    <!-- Edge v_i -> g (h(v_i)) -->
+    <line x1="670" y1="370" x2="938" y2="370" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="6,5" marker-end="url(#arrow-blue)"/>
+    <text x="805" y="391" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb">h(v_i)</text>
+
+    <!-- Formula pill -->
+    <rect x="655" y="401" width="315" height="23" rx="6" fill="#f1f5f9"/>
+    <text x="812" y="417" text-anchor="middle" font-size="13" font-weight="bold" fill="#334155">h(v_i) ≤ c(v_i, v_j, a_k) + h(v_j)</text>
+  </g>
+</svg>

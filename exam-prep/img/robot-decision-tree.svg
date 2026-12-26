@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
+  <title id="title">Mail-delivery robot decision tree and expected utilities</title>
+  <desc id="desc">Decision tree ordered armor decision, route decision, fall chance, and terminal utility. Armor plus short route wins with expected utility 83.00.</desc>
+  <rect width="1100" height="500" fill="#ffffff"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="40" y="38" font-size="22" font-weight="bold" fill="#0f172a">Mail-delivery robot: decision tree &amp; Expected Utility (EU)</text>
+
+    <!-- Legend -->
+    <g transform="translate(40,56)" font-size="13" fill="#334155">
+      <rect x="0" y="0" width="18" height="18" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+      <text x="26" y="14">Decision (you choose)</text>
+      <circle cx="205" cy="9" r="9" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+      <text x="222" y="14">Chance (luck)</text>
+      <polygon points="355,0 365,18 345,18" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+      <text x="373" y="14">Possible world ω (utility u)</text>
+      <rect x="580" y="2" width="16" height="14" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+      <text x="604" y="14" fill="#15803d" font-weight="bold">Best EU = 83.00 (winner)</text>
+    </g>
+
+    <!-- Edges from Armor (95, 290) to Routes (300, 175) and (300, 405) -->
+    <line x1="115" y1="290" x2="282" y2="175" stroke="#16a34a" stroke-width="3"/>
+    <text x="172" y="216" font-size="13" font-weight="bold" fill="#15803d">armor: YES</text>
+
+    <line x1="115" y1="290" x2="282" y2="405" stroke="#64748b" stroke-width="2"/>
+    <text x="172" y="370" font-size="13" fill="#475569">armor: NO</text>
+
+    <!-- Edges from Route YES (300,175) to Chance 1 (510,130) and Chance 2 (510,235) -->
+    <line x1="318" y1="175" x2="492" y2="130" stroke="#16a34a" stroke-width="3"/>
+    <text x="380" y="140" font-size="13" font-weight="bold" fill="#15803d">short</text>
+    <line x1="318" y1="175" x2="492" y2="235" stroke="#64748b" stroke-width="2"/>
+    <text x="380" y="220" font-size="13" fill="#475569">long</text>
+
+    <!-- Edges from Route NO (300,405) to Chance 3 (510,340) and Chance 4 (510,445) -->
+    <line x1="318" y1="405" x2="492" y2="340" stroke="#64748b" stroke-width="2"/>
+    <text x="380" y="362" font-size="13" fill="#475569">short</text>
+    <line x1="318" y1="405" x2="492" y2="445" stroke="#64748b" stroke-width="2"/>
+    <text x="380" y="440" font-size="13" fill="#475569">long</text>
+
+    <!-- Branches from Chance nodes to Terminal triangles -->
+    <!-- C1: armor+short (EU=83.00) -->
+    <line x1="528" y1="130" x2="732" y2="108" stroke="#16a34a" stroke-width="2"/>
+    <text x="615" y="111" text-anchor="middle" font-size="12" fill="#15803d">fall (0.20)</text>
+    <line x1="528" y1="130" x2="732" y2="152" stroke="#16a34a" stroke-width="2"/>
+    <text x="615" y="156" text-anchor="middle" font-size="12" fill="#15803d">no fall (0.80)</text>
+
+    <!-- C2: armor+long (EU=74.55) -->
+    <line x1="528" y1="235" x2="732" y2="213" stroke="#94a3b8" stroke-width="1.6"/>
+    <text x="615" y="216" text-anchor="middle" font-size="12" fill="#475569">fall (0.01)</text>
+    <line x1="528" y1="235" x2="732" y2="257" stroke="#94a3b8" stroke-width="1.6"/>
+    <text x="615" y="261" text-anchor="middle" font-size="12" fill="#475569">no fall (0.99)</text>
+
+    <!-- C3: no+short (EU=80.60) -->
+    <line x1="528" y1="340" x2="732" y2="318" stroke="#94a3b8" stroke-width="1.6"/>
+    <text x="615" y="321" text-anchor="middle" font-size="12" fill="#475569">fall (0.20)</text>
+    <line x1="528" y1="340" x2="732" y2="362" stroke="#94a3b8" stroke-width="1.6"/>
+    <text x="615" y="366" text-anchor="middle" font-size="12" fill="#475569">no fall (0.80)</text>
+
+    <!-- C4: no+long (EU=79.20) -->
+    <line x1="528" y1="445" x2="732" y2="423" stroke="#94a3b8" stroke-width="1.6"/>
+    <text x="615" y="426" text-anchor="middle" font-size="12" fill="#475569">fall (0.01)</text>
+    <line x1="528" y1="445" x2="732" y2="467" stroke="#94a3b8" stroke-width="1.6"/>
+    <text x="615" y="471" text-anchor="middle" font-size="12" fill="#475569">no fall (0.99)</text>
+
+    <!-- Decision nodes (Squares) -->
+    <rect x="75" y="270" width="40" height="40" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+    <text x="95" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#1d4ed8">Armor?</text>
+
+    <rect x="282" y="157" width="36" height="36" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="300" y="146" text-anchor="middle" font-size="12" font-weight="bold" fill="#1d4ed8">Route?</text>
+
+    <rect x="282" y="387" width="36" height="36" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="300" y="376" text-anchor="middle" font-size="12" font-weight="bold" fill="#1d4ed8">Route?</text>
+
+    <!-- Chance nodes (Circles) -->
+    <circle cx="510" cy="130" r="18" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+    <text x="510" y="135" text-anchor="middle" font-size="11" font-weight="bold" fill="#14532d">Fall?</text>
+
+    <circle cx="510" cy="235" r="18" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="510" y="240" text-anchor="middle" font-size="11" font-weight="bold" fill="#9a3412">Fall?</text>
+
+    <circle cx="510" cy="340" r="18" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="510" y="345" text-anchor="middle" font-size="11" font-weight="bold" fill="#9a3412">Fall?</text>
+
+    <circle cx="510" cy="445" r="18" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="510" y="450" text-anchor="middle" font-size="11" font-weight="bold" fill="#9a3412">Fall?</text>
+
+    <!-- Terminal triangles + utilities -->
+    <g font-size="13" fill="#0f172a">
+      <polygon points="742,97 752,115 732,115" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/><text x="762" y="112">u = <tspan font-weight="bold">35</tspan></text>
+      <polygon points="742,141 752,159 732,159" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/><text x="762" y="156">u = <tspan font-weight="bold">95</tspan></text>
+
+      <polygon points="742,202 752,220 732,220" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/><text x="762" y="217">u = <tspan font-weight="bold">30</tspan></text>
+      <polygon points="742,246 752,264 732,264" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/><text x="762" y="261">u = <tspan font-weight="bold">75</tspan></text>
+
+      <polygon points="742,307 752,325 732,325" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/><text x="762" y="322">u = <tspan font-weight="bold">3</tspan></text>
+      <polygon points="742,351 752,369 732,369" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/><text x="762" y="366">u = <tspan font-weight="bold">100</tspan> (best world)</text>
+
+      <polygon points="742,412 752,430 732,430" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/><text x="762" y="427">u = <tspan font-weight="bold">0</tspan> (worst world)</text>
+      <polygon points="742,456 752,474 732,474" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/><text x="762" y="471">u = <tspan font-weight="bold">80</tspan></text>
+    </g>
+
+    <!-- EU summary badges on the right -->
+    <g font-size="13">
+      <rect x="885" y="106" width="180" height="48" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+      <text x="975" y="127" text-anchor="middle" font-weight="bold" fill="#14532d">EU = 83.00 ★</text>
+      <text x="975" y="144" text-anchor="middle" font-size="11" fill="#15803d">0.2×35 + 0.8×95</text>
+
+      <rect x="885" y="211" width="180" height="48" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="975" y="232" text-anchor="middle" font-weight="bold" fill="#334155">EU = 74.55</text>
+      <text x="975" y="249" text-anchor="middle" font-size="11" fill="#64748b">0.01×30 + 0.99×75</text>
+
+      <rect x="885" y="316" width="180" height="48" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="975" y="337" text-anchor="middle" font-weight="bold" fill="#334155">EU = 80.60</text>
+      <text x="975" y="354" text-anchor="middle" font-size="11" fill="#64748b">0.2×3 + 0.8×100</text>
+
+      <rect x="885" y="421" width="180" height="48" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="975" y="442" text-anchor="middle" font-weight="bold" fill="#334155">EU = 79.20</text>
+      <text x="975" y="459" text-anchor="middle" font-size="11" fill="#64748b">0.01×0 + 0.99×80</text>
+    </g>
+  </g>
+</svg>

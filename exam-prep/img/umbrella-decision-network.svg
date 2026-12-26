@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="390" viewBox="0 0 1100 390" role="img" aria-labelledby="title desc">
+  <title id="title">Umbrella sequential decision network</title>
+  <desc id="desc">Decision network with Weather and Forecast ellipses, Umbrella decision rectangle, and Utility diamond showing the three arrow meanings.</desc>
+  <defs>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1100" height="390" fill="#ffffff"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="40" y="38" font-size="22" font-weight="bold" fill="#0f172a">Umbrella example: general decision network</text>
+    <text x="40" y="64" font-size="14" fill="#475569">Arrows have different meanings depending on the shape they point into</text>
+
+    <!-- Arrows -->
+    <!-- Weather -> Forecast (probabilistic) -->
+    <line x1="280" y1="145" x2="430" y2="145" stroke="#ea580c" stroke-width="2.5" marker-end="url(#arrow-orange)"/>
+    <text x="355" y="132" text-anchor="middle" font-size="12" font-weight="bold" fill="#c2410c">probabilistic</text>
+    <text x="355" y="165" text-anchor="middle" font-size="11" fill="#9a3412">(weather affects forecast)</text>
+
+    <!-- Forecast -> Umbrella (info available) -->
+    <line x1="628" y1="145" x2="778" y2="145" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+    <text x="703" y="132" text-anchor="middle" font-size="12" font-weight="bold" fill="#1d4ed8">info available</text>
+    <text x="703" y="165" text-anchor="middle" font-size="11" fill="#1e40af">(you read it before deciding)</text>
+
+    <!-- Weather -> Utility -->
+    <path d="M 185 188 Q 250 280 462 270" fill="none" stroke="#475569" stroke-width="2.2" marker-end="url(#arrow-slate)"/>
+    <text x="295" y="274" text-anchor="middle" font-size="12" fill="#475569">affects score</text>
+
+    <!-- Umbrella -> Utility -->
+    <path d="M 870 182 Q 800 280 638 270" fill="none" stroke="#475569" stroke-width="2.2" marker-end="url(#arrow-slate)"/>
+    <text x="795" y="274" text-anchor="middle" font-size="12" fill="#475569">affects score</text>
+
+    <!-- Node: Weather (Ellipse) -->
+    <ellipse cx="185" cy="145" rx="95" ry="44" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
+    <text x="185" y="141" text-anchor="middle" font-size="17" font-weight="bold" fill="#c2410c">Weather</text>
+    <text x="185" y="162" text-anchor="middle" font-size="12" fill="#9a3412">no rain 0.7 · rain 0.3</text>
+
+    <!-- Node: Forecast (Ellipse) -->
+    <ellipse cx="530" cy="145" rx="98" ry="44" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
+    <text x="530" y="141" text-anchor="middle" font-size="17" font-weight="bold" fill="#c2410c">Forecast</text>
+    <text x="530" y="162" text-anchor="middle" font-size="12" fill="#9a3412">Sunny · Cloudy · Rainy</text>
+
+    <!-- Node: Umbrella (Rectangle) -->
+    <rect x="782" y="108" width="180" height="74" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+    <text x="872" y="141" text-anchor="middle" font-size="17" font-weight="bold" fill="#1d4ed8">Umbrella?</text>
+    <text x="872" y="163" text-anchor="middle" font-size="12" fill="#334155">yes / no  (decision)</text>
+
+    <!-- Node: Utility (Diamond) -->
+    <polygon points="550,218 640,270 550,322 460,270" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.5"/>
+    <text x="550" y="267" text-anchor="middle" font-size="16" font-weight="bold" fill="#15803d">Utility</text>
+    <text x="550" y="286" text-anchor="middle" font-size="11" fill="#14532d">u(weather, umbrella)</text>
+  </g>
+</svg>

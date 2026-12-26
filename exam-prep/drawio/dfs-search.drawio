@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="dfs-search" name="DFS search tree">
+    <mxGraphModel dx="760" dy="336" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="336" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" value="Start" style="rounded=1;arcSize=50;fillColor=#17233b;strokeColor=#17233b;strokeWidth=2;fontSize=16;fontColor=#ffffff;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="334" y="16" width="92" height="40" />
+        </mxCell>
+        <mxCell id="a" value="A" style="ellipse;aspect=fixed;fillColor=#f5f3ff;strokeColor=#6d28d9;strokeWidth=2;fontSize=18;fontColor=#6d28d9;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="214" y="90" width="40" height="40" />
+        </mxCell>
+        <mxCell id="b" value="B" style="ellipse;aspect=fixed;fillColor=#f5f3ff;strokeColor=#6d28d9;strokeWidth=2;fontSize=18;fontColor=#6d28d9;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="270" y="160" width="40" height="40" />
+        </mxCell>
+        <mxCell id="c" value="C" style="ellipse;aspect=fixed;fillColor=#f8fafc;strokeColor=#94a3b8;strokeWidth=2;fontSize=18;fontColor=#64748b;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="506" y="90" width="40" height="40" />
+        </mxCell>
+        <mxCell id="leftGoal" value="Goal" style="rounded=1;arcSize=50;fillColor=#6d28d9;strokeColor=#6d28d9;strokeWidth=2;fontSize=16;fontColor=#ffffff;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="244" y="230" width="92" height="40" />
+        </mxCell>
+        <mxCell id="rightGoal" value="Goal" style="rounded=1;arcSize=50;fillColor=#f8fafc;strokeColor=#94a3b8;strokeWidth=2;fontSize=16;fontColor=#17233b;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="480" y="160" width="92" height="40" />
+        </mxCell>
+        <mxCell id="start-a" style="endArrow=block;endFill=1;strokeColor=#6d28d9;strokeWidth=2.5;html=1;" edge="1" parent="1" source="start" target="a">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="a-b" style="endArrow=block;endFill=1;strokeColor=#6d28d9;strokeWidth=2.5;html=1;" edge="1" parent="1" source="a" target="b">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="b-leftGoal" style="endArrow=block;endFill=1;strokeColor=#6d28d9;strokeWidth=2.5;html=1;" edge="1" parent="1" source="b" target="leftGoal">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="start-c" style="endArrow=block;endFill=1;strokeColor=#64748b;strokeWidth=2;html=1;" edge="1" parent="1" source="start" target="c">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c-rightGoal" style="endArrow=block;endFill=1;strokeColor=#64748b;strokeWidth=2;html=1;" edge="1" parent="1" source="c" target="rightGoal">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="first" value="First goal found" style="text;strokeColor=none;fillColor=none;fontSize=16;fontColor=#6d28d9;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="195" y="279" width="190" height="24" />
+        </mxCell>
+        <mxCell id="length" value="3 moves" style="text;strokeColor=none;fillColor=none;fontSize=15;fontColor=#6d28d9;html=1;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="220" y="298" width="140" height="24" />
+        </mxCell>
+        <mxCell id="shorter" value="Shorter route" style="text;strokeColor=none;fillColor=none;fontSize=16;fontColor=#17233b;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="431" y="209" width="190" height="24" />
+        </mxCell>
+        <mxCell id="short" value="2 moves" style="text;strokeColor=none;fillColor=none;fontSize=15;fontColor=#64748b;html=1;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="456" y="228" width="140" height="24" />
+        </mxCell>
+        <mxCell id="order" value="Try this branch first" style="text;strokeColor=none;fillColor=none;fontSize=16;fontColor=#6d28d9;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="88" y="36" width="180" height="24" />
+        </mxCell>
+        <mxCell id="dead" value="Dead end" style="rounded=1;arcSize=50;strokeColor=#d97706;fillColor=#fffbeb;fontColor=#92400e;strokeWidth=2;html=1;fontFamily=Arial;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52" y="160" width="108" height="40" />
+        </mxCell>
+        <mxCell id="returnLabel" value="Backtrack" style="text;strokeColor=none;fillColor=none;fontColor=#92400e;html=1;fontFamily=Arial;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="83" width="115" height="24" />
+        </mxCell>
+        <mxCell id="a-dead" style="endArrow=block;endFill=1;strokeColor=#6d28d9;strokeWidth=2.5;html=1;" edge="1" parent="1" source="a" target="dead">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="backtrack" style="curved=1;dashed=1;dashPattern=5 4;endArrow=block;endFill=1;strokeColor=#b45309;strokeWidth=2;html=1;exitX=0.5;exitY=0;entryX=0;entryY=0.5;" edge="1" parent="1" source="dead" target="a">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="106" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

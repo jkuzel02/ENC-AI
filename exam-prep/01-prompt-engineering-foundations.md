@@ -1,4 +1,4 @@
-# 02 — Prompt-engineering foundations
+# 01 — Prompt-engineering foundations
 
 ## From chatting to engineering
 
@@ -190,6 +190,37 @@ Mitigations are partial, not guarantees:
 - Prompt caching for repeated large contexts, such as an entire book, is named for Anthropic and DeepSeek, with claimed savings up to 90% cost and 80% latency (not universal guarantees).
 
 ![Token economics, context, latency, and caching](img/token-economics.svg)
+
+## Test-me Questions
+
+### Designing a prompt
+
+1. Why is a prompt like a function call? What can you control when the model’s output is nondeterministic?
+2. Turn “Review this code” into a prompt using all six components. What does each component contribute?
+3. How would you make “Improve this text” specific enough to check the result? What should the model preserve?
+
+### Tokens, attention and API roles
+
+4. Why can a word contain several tokens? How could tokenization lead a model to compare `9.11` and `9.9` incorrectly?
+5. What do the query, key and value vectors do? How does the model get them from token embeddings?
+6. In `softmax(Q Kᵀ / √dₖ) V`, what does each step do? What do the rows and columns of the `n × n` score matrix represent?
+7. Why does attention cost `O(n²)`? What does causal masking block? How does a Transformer handle common words like “the” compared with a bag-of-words model?
+8. What belongs in System, User and Assistant messages? How does a stateless API carry a conversation forward, and what is a prefill?
+9. Why separate instructions from data with tags? What risk remains when the data contains instructions?
+
+### Reasoning and reliability
+
+10. When would you use zero-shot or few-shot prompting? What can happen if you give too many examples?
+11. How do you prompt for Chain-of-Thought with and without examples? Why might intermediate steps help with the ball-counting problem?
+12. How does Tree-of-Thought evaluate branches and backtrack? When would that help?
+13. For a fact-checked summary, which part is decomposition and which part is chaining?
+14. What is a hallucination? What raises the risk, and how can grounding, temperature, a second check and citations help?
+
+### Cost and context
+
+15. Which tokens usually cost more? How would you reduce the bill for a long input and a verbose answer?
+16. Where would you put key data and instructions in a long prompt to reduce the “Lost in the Middle” effect?
+17. How does time to first token differ from total generation time? When can caching reduce cost and latency?
 
 ---
 

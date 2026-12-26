@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="heuristic-function" name="Heuristic function intuition">
+    <mxGraphModel dx="1100" dy="460" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="460" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="What a heuristic function h(v_i) does" style="text;html=1;fontSize=22;fontStyle=1;fontColor=#0f172a;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="520" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="subtitle" value="Estimates how much cost is left to reach the nearest goal — without searching all the way there" style="text;html=1;fontSize=14;fontColor=#475569;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="50" width="760" height="24" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="band" value="" style="rounded=1;fillColor=#f8fafc;strokeColor=#e2e8f0;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="96" width="1020" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="vi" value="Current state&lt;br&gt;v_i" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=2;fontColor=#1d4ed8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="128" width="170" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="goal" value="Goal state&lt;br&gt;g  (h(g) = 0)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#16a34a;strokeWidth=2;fontColor=#15803d;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="840" y="128" width="170" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="est-edge" value="h(v_i) = estimated remaining cost (guess)" style="endArrow=block;dashed=1;strokeColor=#2563eb;strokeWidth=2.5;fontColor=#2563eb;fontStyle=1;" edge="1" parent="1" source="vi" target="goal">
+          <mxGeometry relative="1" y="-18" as="geometry"/>
+        </mxCell>
+        <mxCell id="true-label" value="true shortest remaining cost  h*(v_i)" style="text;html=1;fontSize=12;fontColor=#475569;align=center;" vertex="1" parent="1">
+          <mxGeometry x="405" y="182" width="290" height="22" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="adm-card" value="" style="rounded=1;fillColor=#ffffff;strokeColor=#e2e8f0;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="242" width="495" height="190" as="geometry"/>
+        </mxCell>
+        <mxCell id="adm-title" value="Admissible (tree search)" style="text;html=1;fontSize=17;fontStyle=1;fontColor=#0f172a;align=left;" vertex="1" parent="1">
+          <mxGeometry x="70" y="256" width="320" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="adm-sub" value="Optimistic lower bound — never overestimate" style="text;html=1;fontSize=13;fontColor=#475569;align=left;" vertex="1" parent="1">
+          <mxGeometry x="70" y="282" width="360" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="bar-true" value="True cost h*(v_i) = 26" style="rounded=1;fillColor=#cbd5e1;strokeColor=none;fontColor=#0f172a;align=right;" vertex="1" parent="1">
+          <mxGeometry x="200" y="323" width="290" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="bar-h2" value="h_2 (Manhattan) = 18" style="rounded=1;fillColor=#86efac;strokeColor=#16a34a;fontColor=#14532d;align=right;" vertex="1" parent="1">
+          <mxGeometry x="200" y="355" width="201" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="bar-h1" value="h_1 = 8" style="rounded=1;fillColor=#bfdbfe;strokeColor=#2563eb;fontColor=#1e3a8a;align=right;" vertex="1" parent="1">
+          <mxGeometry x="200" y="387" width="89" height="22" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="con-card" value="" style="rounded=1;fillColor=#ffffff;strokeColor=#e2e8f0;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="565" y="242" width="495" height="190" as="geometry"/>
+        </mxCell>
+        <mxCell id="con-title" value="Consistent (graph search)" style="text;html=1;fontSize=17;fontStyle=1;fontColor=#0f172a;align=left;" vertex="1" parent="1">
+          <mxGeometry x="595" y="256" width="320" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="con-sub" value="One step can't drop the guess by more than c" style="text;html=1;fontSize=13;fontColor=#475569;align=left;" vertex="1" parent="1">
+          <mxGeometry x="595" y="282" width="380" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="c-vi" value="v_i" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=2;fontColor=#1d4ed8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="621" y="342" width="48" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="c-vj" value="v_j" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;strokeWidth=2;fontColor=#c2410c;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="771" y="308" width="48" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="c-g" value="g" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#16a34a;strokeWidth=2;fontColor=#15803d;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="941" y="342" width="48" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="e-step" value="c" style="endArrow=block;strokeColor=#ea580c;strokeWidth=2;fontColor=#c2410c;fontStyle=1;" edge="1" parent="1" source="c-vi" target="c-vj">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e-hj" value="h(v_j)" style="endArrow=block;dashed=1;strokeColor=#16a34a;strokeWidth=2;fontColor=#15803d;fontStyle=1;" edge="1" parent="1" source="c-vj" target="c-g">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e-hi" value="h(v_i)" style="endArrow=block;dashed=1;strokeColor=#2563eb;strokeWidth=2;fontColor=#2563eb;fontStyle=1;" edge="1" parent="1" source="c-vi" target="c-g">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="con-formula" value="h(v_i) ≤ c(v_i, v_j, a_k) + h(v_j)" style="rounded=1;fillColor=#f1f5f9;strokeColor=none;fontColor=#334155;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="655" y="401" width="315" height="23" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

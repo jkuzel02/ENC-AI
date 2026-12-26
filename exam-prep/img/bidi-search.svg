@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="208" viewBox="0 0 760 208" role="img" aria-labelledby="title desc">
+  <title id="title">BIDI example graph</title>
+  <desc id="desc">Search forward from S through A and backward from G through B. Both searches reach M. The full route is S, A, M, B, G.</desc>
+  <defs>
+    <marker id="arrow0" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#2563eb" />
+    </marker>
+    <marker id="arrow1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0f766e" />
+    </marker>
+  </defs>
+  <rect width="760" height="208" fill="#ffffff" />
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text text-anchor="middle" font-size="17" x="205" y="37.95" fill="#2563eb" font-weight="bold">Search forward</text>
+    <text text-anchor="middle" font-size="17" x="555" y="37.95" fill="#0f766e" font-weight="bold">Search backward</text>
+    <rect stroke-width="2" x="60" y="70" width="40" height="40" rx="20" fill="#2563eb" stroke="#2563eb" />
+    <text text-anchor="middle" font-size="18" x="80" y="96.3" fill="#ffffff" font-weight="bold">S</text>
+    <rect stroke-width="2" x="210" y="70" width="40" height="40" rx="20" fill="#eff6ff" stroke="#2563eb" />
+    <text text-anchor="middle" font-size="18" x="230" y="96.3" fill="#2563eb" font-weight="bold">A</text>
+    <rect stroke-width="2" x="360" y="70" width="40" height="40" rx="20" fill="#17233b" stroke="#17233b" />
+    <text text-anchor="middle" font-size="18" x="380" y="96.3" fill="#ffffff" font-weight="bold">M</text>
+    <rect stroke-width="2" x="510" y="70" width="40" height="40" rx="20" fill="#f0fdfa" stroke="#0f766e" />
+    <text text-anchor="middle" font-size="18" x="530" y="96.3" fill="#0f766e" font-weight="bold">B</text>
+    <rect stroke-width="2" x="660" y="70" width="40" height="40" rx="20" fill="#0f766e" stroke="#0f766e" />
+    <text text-anchor="middle" font-size="18" x="680" y="96.3" fill="#ffffff" font-weight="bold">G</text>
+    <line stroke-width="2.5" marker-end="url(#arrow0)" x1="101.0" y1="90.0" x2="209.0" y2="90.0" stroke="#2563eb" />
+    <line stroke-width="2.5" marker-end="url(#arrow0)" x1="251.0" y1="90.0" x2="359.0" y2="90.0" stroke="#2563eb" />
+    <line stroke-width="2.5" marker-end="url(#arrow1)" x1="659.0" y1="90.0" x2="551.0" y2="90.0" stroke="#0f766e" />
+    <line stroke-width="2.5" marker-end="url(#arrow1)" x1="509.0" y1="90.0" x2="401.0" y2="90.0" stroke="#0f766e" />
+    <text text-anchor="middle" font-size="15" x="80" y="137.25" fill="#2563eb" font-weight="bold">Start</text>
+    <text text-anchor="middle" font-size="15" x="380" y="137.25" fill="#17233b" font-weight="bold">Meeting point</text>
+    <text text-anchor="middle" font-size="15" x="680" y="137.25" fill="#0f766e" font-weight="bold">Goal</text>
+    <text text-anchor="middle" font-size="17" x="380" y="185.95" fill="#17233b" font-weight="bold">Full route   S → A → M → B → G</text>
+  </g>
+</svg>

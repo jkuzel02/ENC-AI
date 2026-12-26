@@ -1,4 +1,4 @@
-# 04 — Agents, environments, simulation, and problem formulation
+# 03 — Agents, environments, simulation, and problem formulation
 
 ## Agent types
 
@@ -140,7 +140,7 @@ A **well-defined problem** clearly specifies all key elements. Sudoku has a part
 | Problem type | Knowledge/implication | Example and listed algorithms |
 |---|---|---|
 | Single-state | Complete state/environment knowledge and exact action effects; any action sequence's resulting state can be computed. | Welding robot with sensors/protective cage; Dijkstra, A*. |
-| Multi-state | Unknown current state due to partial observability/uncertainty; agent may occupy several possible states. | Diagnosis from fever/cough: influenza, pneumonia, COVID; Minmax, POMDP (Partially Observable Markov Decision Process). |
+| Multi-state | Unknown current state due to partial observability/uncertainty; agent may occupy several possible states. | Diagnosis from fever/cough: influenza, pneumonia, COVID; Minimax, POMDP (Partially Observable Markov Decision Process). |
 | Stochastic | One action has multiple probabilistic outcomes; choose to minimize risk or maximize expected benefit. | Crop selection under uncertain weather/yield; MDP (Markov Decision Process), Q-learning, Monte Carlo tree search. |
 | Exploratory | Environment and action effects initially unknown; active exploration and learning required. | Exploration robot; Random Walk, Thompson Sampling, Upper Confidence Bound. |
 
@@ -154,15 +154,72 @@ Problem:
     Path-Cost-Function
 ```
 
-A `Problem` instance is input to a search algorithm; the output is a solution. Search algorithms and their evaluation are covered in [05-uninformed-search.md](05-uninformed-search.md) and [06-informed-search.md](06-informed-search.md). The vacuum-world PEAS (Performance, Environment, Actuators, Sensors) specification is in [11-vacuum-world-and-agent-architectures.md](11-vacuum-world-and-agent-architectures.md).
+A `Problem` instance is input to a search algorithm; the output is a solution. Search algorithms and their evaluation are covered in [04-uninformed-search.md](04-uninformed-search.md) and [05-informed-search.md](05-informed-search.md).
 
 ## Additional agent and simulation details
 
 - **Environment dynamics:** static example: Sudoku, where the environment does not change by itself, only through the player's actions. In the semi-dynamic inventory example, stock decreases only when the agent/customer places an order; time matters because the agent must decide when to order.
 - **Decision-making and planning:** decision-making is the choice of a concrete action at a given moment. Random agents choose completely at random; reflex agents use the current state, possibly the past, without a plan; goal-/utility-oriented agents use a plan. Creating a plan requires a problem model and a planning algorithm. Discrete-environment models include a transition system, MDP, and POMDP.
 
+## Vacuum World, PEAS, and agent architectures (theory)
+
+In the **3×3 Vacuum World** (Russell & Norvig):
+- **Performance:** `+10` clean dirty cell, `-1` move or clean clean cell, `-5` extra for hitting a wall (`-6` total).
+- **Environment:** `3×3` grid; each cell is clean (`0`) or dirty (`1`); position `(r, c)`.
+- **Actuators:** `UP`, `DOWN`, `LEFT`, `RIGHT`, `CLEAN`, `NOOP`.
+- **Sensors:** **local percept only** — `(r, c, is_dirty)`.
+
+State-space vs percept-space size:
+- **3×3 full states:** `9 × 2^9 = 4,608` (vs only `3×3×2 = 18` local percepts).
+- **4×4 full states:** `16 × 2^16 = 1,048,576`.
+
+![Vacuum World and patrol route](img/vacuum-world.svg)
+
+| Agent | Internal state? | How it picks actions | Strength / weakness |
+|---|---|---|---|
+| **Random** | No | Uniform random action, ignores percept | Weakest baseline |
+| **Simple Reflex** | No | Dirty → `CLEAN`; else random move | Reacts locally, but wanders, revisits cells, hits walls |
+| **Model-Based** | Yes (`target_index`, `memory_grid`) | Follows fixed snake patrol, cleans dirty cells | Systematic coverage, higher score |
+
+- **Static vs dynamic dirt:** if dirt can reappear dynamically (e.g., `p_spawn = 0.05` per step), a fixed route assuming cleaned cells stay clean forever fails — the agent must **revise beliefs** and keep revisiting cells.
+
+## Test-me Questions
+
+### Agents and environments
+
+1. How do sensors and actuators connect an agent to its environment? What five elements does the agent need to act?
+2. How do random, simple reflex and model-based reflex agents choose an action? Which could handle a temporary loss of position data, and why?
+3. Two routes reach the same destination. How would a goal-based agent and a utility-based agent choose between them? How could a learning agent improve over time?
+4. What is the difference between choosing an action now and planning ahead? What does an agent need to create a plan?
+5. Explain the five environment properties using examples from the classification table. How does adding a clock change chess?
+6. Why is poker partially observable while backgammon is fully observable? Can both be stochastic?
+7. How do static, semi-dynamic and dynamic environments differ? Use Sudoku, inventory and taxi control.
+
+### Simplification and simulation
+
+8. Classify the delivery drone’s environment along all five properties. What do yaw, pitch and roll control? How else can the drone move?
+9. How can you simplify the environment itself or the problem model? What do you gain and lose by using larger grid cells or ignoring wind and obstacles?
+10. Why simulate before deployment? How do repeated runs help agents learn and make comparisons fair?
+11. What inputs does `Run-Environment` need? Why collect every percept before choosing actions? When does the state update and when does the loop stop?
+12. What does `Run-Eval-Environment` add? How are scores initialized, updated and returned?
+
+### Problem formulation
+
+13. Define the initial state, actions, transition function, goal, success criterion and constraints for Sudoku or the traveling-salesperson problem.
+14. Why is “Find the best business idea” ill-defined? What would you need to specify to compare two ideas?
+15. How do single-state, multi-state, stochastic and exploratory problems differ in what the agent knows? Give an example and an algorithm for each.
+16. What are the four fields of a `Problem` instance? What does the search algorithm return?
+
+### Vacuum World and PEAS
+
+17. Define **PEAS** for the 3×3 Vacuum World.
+18. How big is the full state space for 3×3 vs 4×4 grids?
+19. Why does **Simple Reflex** usually score lower than **Model-Based** even though both clean dirty cells immediately?
+20. What breaks when **dirt spawns dynamically**?
+
 ---
 
 ## Sources
 
 - `class/Lekce_03-Uvod_do_agentu_a_Vlastnosti_prostredi.pdf`; repeated agent/environment material in Lecture 4 is consolidated with the fuller Lecture 3 definitions.
+- `class/2026_ENC_AI_Seminar_05_Lab_Worksheet.ipynb.zip` and `_Ex` variant (Vacuum World PEAS and theory extracted).

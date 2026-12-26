@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="exam-prep" version="1.0">
+  <diagram id="ucs-search" name="UCS example graph">
+    <mxGraphModel dx="760" dy="242" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="242" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s" value="S" style="ellipse;aspect=fixed;fillColor=#17233b;strokeColor=#17233b;strokeWidth=2;fontSize=18;fontColor=#ffffff;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="100" y="96" width="40" height="40" />
+        </mxCell>
+        <mxCell id="a" value="A" style="ellipse;aspect=fixed;fillColor=#f0fdfa;strokeColor=#0f766e;strokeWidth=2;fontSize=18;fontColor=#0f766e;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="360" y="24" width="40" height="40" />
+        </mxCell>
+        <mxCell id="g" value="G" style="ellipse;aspect=fixed;fillColor=#0f766e;strokeColor=#0f766e;strokeWidth=2;fontSize=18;fontColor=#ffffff;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="620" y="96" width="40" height="40" />
+        </mxCell>
+        <mxCell id="s-a" style="endArrow=block;endFill=1;strokeColor=#0f766e;strokeWidth=2.5;html=1;" edge="1" parent="1" source="s" target="a">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="a-g" style="endArrow=block;endFill=1;strokeColor=#0f766e;strokeWidth=2.5;html=1;" edge="1" parent="1" source="a" target="g">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="s-g" style="endArrow=block;endFill=1;strokeColor=#64748b;strokeWidth=2;html=1;" edge="1" parent="1" source="s" target="g">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="first" value="Cost 1" style="text;strokeColor=none;fillColor=none;fontSize=16;fontColor=#0f766e;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="45" width="104" height="24" />
+        </mxCell>
+        <mxCell id="second" value="Cost 2" style="text;strokeColor=none;fillColor=none;fontSize=16;fontColor=#0f766e;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="466" y="45" width="104" height="24" />
+        </mxCell>
+        <mxCell id="direct" value="Direct move costs 6" style="text;strokeColor=none;fillColor=none;fontSize=15;fontColor=#64748b;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="265" y="128" width="230" height="24" />
+        </mxCell>
+        <mxCell id="start" value="Start" style="text;strokeColor=none;fillColor=none;fontSize=15;fontColor=#17233b;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="70" y="141" width="100" height="24" />
+        </mxCell>
+        <mxCell id="goal" value="Goal" style="text;strokeColor=none;fillColor=none;fontSize=15;fontColor=#0f766e;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="590" y="141" width="100" height="24" />
+        </mxCell>
+        <mxCell id="total" value="Cheapest route   1 + 2 = 3" style="text;strokeColor=none;fillColor=none;fontSize=18;fontColor=#0f766e;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="180" y="195" width="400" height="24" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

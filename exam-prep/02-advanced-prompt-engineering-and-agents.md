@@ -1,4 +1,4 @@
-# 03 — Advanced prompt engineering and agentic patterns
+# 02 — Advanced prompt engineering and agentic patterns
 
 ## Alignment and diversity
 
@@ -128,7 +128,7 @@ A four-stage research pipeline is given:
 
 ![Model routing and multi-model pipeline](img/model-routing-pipeline.svg)
 
-Time-sensitive provider and market notes are collected in [17-ai-news-and-industry-context.md](17-ai-news-and-industry-context.md).
+*(Time-sensitive provider and market notes were removed per user request.)*
 
 ## Prompt chain versus agent
 
@@ -200,7 +200,7 @@ Organize by system role, domain, and version; use Markdown with separate XML inp
 
 Further-study references named in the lecture include *Attention Is All You Need* (2017), *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models* (2022), OpenAI Cookbook, Anthropic Prompt Engineering Guide/resources/tutorial, `Skills.google`, Antonio Gulli's *Agentic Design Patterns*, and LangChain/LangSmith for tracing.
 
-The ReAct/handoff laboratory and its analytical questions are in [09-multi-agent-systems.md](09-multi-agent-systems.md); foundational prompt components are in [02-prompt-engineering-foundations.md](02-prompt-engineering-foundations.md).
+Multi-agent systems are covered in [08-multi-agent-systems.md](08-multi-agent-systems.md); foundational prompt components are in [01-prompt-engineering-foundations.md](01-prompt-engineering-foundations.md).
 
 ## Prompt-library template
 
@@ -218,6 +218,37 @@ Review code inside: <code>{{INPUT}}</code>
 
 - Stanford: mode collapse leaves rich, diverse **pretrained knowledge intact**, which verbalized sampling accesses.
 - The high-resolution-objective example includes a **“guaranteed result”**; Reviewer #2 helps improve argumentation before publication.
+
+## Test-me Questions
+
+### Getting better answers
+
+1. How can typicality bias during RLHF lead to mode collapse? What happens to the model’s creative knowledge?
+2. How would you use Verbalized Sampling to get more varied jokes? What gains does the lecture report?
+3. Which of the five advanced strategies fits each problem below? Give a one-line prompt for each.
+   - The answer is generic, even though the task is clear.
+   - The explanation is vague and needs a critical rewrite.
+   - The analysis considers only one viewpoint.
+   - The task needs a plan before implementation.
+   - The model keeps guessing the audience and deliverables.
+4. What should a refactorer preserve and return? Why generate tests before implementation in a test-first workflow?
+5. How do a fuzzer and an edge case detector differ? What would Reviewer #2 look for in a paper?
+
+### Models and agents
+
+6. How would a router handle a greeting and a request to build an app? How does routing differ from the four-stage research pipeline?
+7. What does each model do in that pipeline, from finding papers to interpreting charts?
+8. When can an agent change its next step? How does a fixed prompt chain handle the same task?
+9. Walk through one ReAct loop using a calculator. How does the observation affect the next decision?
+10. What do profile, short-term and long-term memory, tools and planning each contribute to an agent?
+11. How do CrewAI, LangGraph and MetaGPT organize work? In the software team, who handles a failed code review?
+12. How can an agent get stuck or invent a tool call? Which actions should require human approval?
+
+### Maintaining a prompt library
+
+13. How would you structure a reusable reviewer prompt? Where do the rules, task, input data and output format belong?
+14. How would you adjust temperature for factual work and brainstorming? When would you use a negative constraint or split a prompt into smaller steps?
+15. How would you organize and version a prompt library? How can a Golden Dataset and automated evaluations show whether a change improved accuracy?
 
 ---
 

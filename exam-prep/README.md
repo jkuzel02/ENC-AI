@@ -4,7 +4,7 @@ This directory contains a concise, non-redundant set of notes based on the mater
 
 ## How to use these notes
 
-Start with **01** for course administration and then follow the numbered notes in order. Each note has a specific job, so repeated lecture material is not copied from file to file. Use the cross-links when moving between related topics.
+Start with **01** and follow the numbered notes in order. Each note has a specific job, so repeated lecture material is not copied from file to file. Use the cross-links when moving between related topics.
 
 Formulas use plain Unicode/text or fenced blocks so they remain readable without a LaTeX renderer.
 
@@ -14,23 +14,19 @@ The notes are intended to support an oral exam: they emphasize definitions, comp
 
 | Order | Note | Main contents | Primary sources |
 |---:|---|---|---|
-| 01 | [Course, assessment, and project administration](01-course-and-project-administration.md) | Brief grading overview, completed project milestones, course context | Lectures 1–8 opening/admin sections |
-| 02 | [Prompt-engineering foundations](02-prompt-engineering-foundations.md) | Prompt components, tokenization/attention, reasoning strategies, hallucinations, token economics | Lecture 1 |
-| 03 | [Advanced prompt engineering and agentic patterns](03-advanced-prompt-engineering-and-agents.md) | Advanced prompting, role patterns, routing, ReAct, agent risks, prompt libraries | Lecture 2 |
-| 04 | [Agents, environments, simulation, and problem formulation](04-agents-environments-and-simulation.md) | Agent types, environment properties, simulation, problem formulation | Lecture 3, with Lecture 4 foundations |
-| 05 | [Uninformed search and deterministic planning](05-uninformed-search.md) | Transition systems, BFS, DFS, DLS, IDS, BIDI, UCS | Lectures 4–6 |
-| 06 | [Informed search and heuristics](06-informed-search.md) | Heuristics, greedy search, A*, branching factor, relaxation, meta-rules | Lecture 6 |
-| 07 | [BDI, Procedural Reasoning Systems, and Jason](07-bdi-prs-and-jason.md) | BDI/PRS, AgentSpeak, Jason, cleaning robots, BDI implementation | Lectures 5–6, Seminars 7–8 |
-| 08 | [Stochastic decision-making](08-stochastic-decision-making.md) | Expected utility, decision networks, variable elimination, MDPs | Lecture 7 |
-| 09 | [Multi-agent systems and structured handoffs](09-multi-agent-systems.md) | MAS interaction, communication, protocols, ReAct and handoffs | Lecture 8, Seminar 4 |
-| 10 | [Prompt sampling and structured-reasoning laboratory](10-prompt-sampling-lab.md) | Softmax/temperature/Top-p, prompt experiments, few-shot calibration, CoT | Seminar 3 |
-| 11 | [Vacuum World and agent architectures](11-vacuum-world-and-agent-architectures.md) | PEAS, simulator, reflex/model-based agents, Monte Carlo evaluation | Seminar 5 and Ex variant |
-| 12 | [Game theory and evolutionary strategies](12-game-theory-and-evolution.md) | Iterated Prisoner's Dilemma, strategies, tournaments, evolution | Seminar 6 |
-| 13 | [Gold Miners II and BDI team extensions](13-gold-miners-bdi.md) | Gold Miners environment, fatigue, local maps, coordination | Seminar 8 variants |
-| 14 | [Multiagent reinforcement learning](14-multiagent-reinforcement-learning.md) | Q-learning, JAL, shared policies, Level-Based Foraging | Seminar 9 |
-| 15 | [AI evaluation and benchmark design](15-ai-evaluation-and-benchmarking.md) | Benchmark methodology, metrics, judging, reproducibility, worksheet A–O | Assignment and student worksheet |
-| 16 | [Linear algebra, NumPy, and AI tutoring](16-linear-algebra-and-ai-tutoring.md) | NumPy, matrix complexity, einsum, interactive tutoring | AI Powered seminar |
-| 17 | [AI news and industry context](17-ai-news-and-industry-context.md) | Time-sensitive news and market claims | Lectures 2, 3, 6, 7, 8 |
+| 01 | [Prompt-engineering foundations](01-prompt-engineering-foundations.md) | Prompt components, tokenization/attention, reasoning strategies, hallucinations, token economics | Lecture 1 |
+| 02 | [Advanced prompt engineering and agentic patterns](02-advanced-prompt-engineering-and-agents.md) | Advanced prompting, role patterns, routing, ReAct, agent risks, prompt libraries | Lecture 2 |
+| 03 | [Agents, environments, simulation, and problem formulation](03-agents-environments-and-simulation.md) | Agent types, environment properties, simulation, problem formulation, Vacuum World/PEAS | Lecture 3, Lecture 4, Seminar 5 |
+| 04 | [Uninformed search and deterministic planning](04-uninformed-search.md) | Transition systems, BFS, DFS, DLS, IDS, BIDI, UCS | Lectures 4–6 |
+| 05 | [Informed search and heuristics](05-informed-search.md) | Heuristics, greedy search, A*, branching factor, relaxation, meta-rules | Lecture 6 |
+| 06 | [BDI, Procedural Reasoning Systems, and Jason](06-bdi-prs-and-jason.md) | BDI/PRS, AgentSpeak, Jason, cleaning robots, Gold Miners II coordination | Lectures 5–6, Seminars 7–8 |
+| 07 | [Stochastic decision-making](07-stochastic-decision-making.md) | Expected utility, decision networks, variable elimination, MDPs | Lecture 7 |
+| 08 | [Multi-agent systems](08-multi-agent-systems.md) | MAS interaction, communication, protocols, languages (theory only) | Lecture 8 |
+| 09 | [Game theory and evolutionary strategies (theory)](09-game-theory-and-evolution.md) | Prisoner's Dilemma, strategies, Axelrod's tournaments, evolution, Minimax overview | Seminar 6 (+ Lecture 3 p. 39, outside `class/`) |
+| 10 | [Multiagent reinforcement learning (theory)](10-multiagent-reinforcement-learning.md) | Q-learning, JAL vs shared policy, credit assignment, optimality | Seminar 9 (theory only) |
+| z | [Oral-exam overview questions (CZ)](z-overview.md) | 140 conceptual practice questions across notes `01`–`10` + cross-topic links | Consolidated from `01`–`10` |
+
+*(Course admin, linear algebra/NumPy seminar, and AI news notes were removed per user request as outside exam focus.)*
 
 ## Diagrams
 
@@ -38,43 +34,58 @@ Each diagram is a simple visual summary. SVGs are in `img/`; matching source fil
 
 | Topic | Diagram |
 |---|---|
-| 02 — Prompt components | [prompt-anatomy.svg](img/prompt-anatomy.svg) |
-| 02 — Self-attention step by step | [tokenization-attention.svg](img/tokenization-attention.svg) |
-| 02 — API message roles | [api-roles.svg](img/api-roles.svg) |
-| 02 — Zero-shot vs Few-shot | [zero-vs-few-shot.svg](img/zero-vs-few-shot.svg) |
-| 02 — Chain-of-Thought vs Tree-of-Thought | [cot-vs-tot.svg](img/cot-vs-tot.svg) |
-| 02 — Prompt decomposition / chaining | [prompt-decomposition.svg](img/prompt-decomposition.svg) |
-| 02 — Hallucination vs grounded answer | [hallucinations.svg](img/hallucinations.svg) |
-| 02 — Token economics, context, latency & caching | [token-economics.svg](img/token-economics.svg) |
-| 03 — Mode collapse vs Verbalized Sampling | [mode-collapse-vs-vs.svg](img/mode-collapse-vs-vs.svg) |
-| 03 — Verbalized Sampling variants | [vs-variants.svg](img/vs-variants.svg) |
-| 03 — Five advanced prompt strategies | [five-prompt-strategies.svg](img/five-prompt-strategies.svg) |
-| 03 — Role-based prompting patterns | [role-based-patterns.svg](img/role-based-patterns.svg) |
-| 03 — Model routing & multi-model pipeline | [model-routing-pipeline.svg](img/model-routing-pipeline.svg) |
-| 03 — Prompt chain vs Agent | [prompt-chain-vs-agent.svg](img/prompt-chain-vs-agent.svg) |
-| 03 — ReAct agent loop | [react-loop.svg](img/react-loop.svg) |
-| 03 — Multi-agent software team & HITL | [multi-agent-team.svg](img/multi-agent-team.svg) |
-| 04 — Agent types | [agent-types.svg](img/agent-types.svg) |
-| 04 — Environment properties comparison | [environment-properties.svg](img/environment-properties.svg) |
-| 04 — Agent–environment loop | [agent-environment-loop.svg](img/agent-environment-loop.svg) |
-| 04 — Problem formulation (TSP) | [problem-formulation.svg](img/problem-formulation.svg) |
-| 05 — Transition systems in 3 steps | [transition-system.svg](img/transition-system.svg) |
-| 05 — Reachable state space (graph view) | [reachable-state-space.svg](img/reachable-state-space.svg) |
-| 05 — 2×2+1 sliding-block plan | [sliding-block-plan.svg](img/sliding-block-plan.svg) |
-| 05 — Uninformed search comparison | [uninformed-search-comparison.svg](img/uninformed-search-comparison.svg) |
-| 06 — A* evaluation function | [astar-heuristic.svg](img/astar-heuristic.svg) |
-| 07 — BDI reasoning cycle | [bdi-reasoning-cycle.svg](img/bdi-reasoning-cycle.svg) |
-| 07 — AgentSpeak plan anatomy | [agentspeak-plan.svg](img/agentspeak-plan.svg) |
-| 08 — Decision-network elements | [decision-network-elements.svg](img/decision-network-elements.svg) |
-| 09 — MAS interaction channels | [mas-interaction-channels.svg](img/mas-interaction-channels.svg) |
-| 09 — Contract Net Protocol | [contract-net-protocol.svg](img/contract-net-protocol.svg) |
-| 10 — Temperature and sampling | [temperature-sampling.svg](img/temperature-sampling.svg) |
-| 11 — Vacuum World and patrol route | [vacuum-world.svg](img/vacuum-world.svg) |
-| 12 — Prisoner’s Dilemma payoffs | [ipd-payoff-matrix.svg](img/ipd-payoff-matrix.svg) |
-| 13 — Gold Miners collection cycle | [gold-miners-environment.svg](img/gold-miners-environment.svg) |
-| 14 — MARL scaling | [marl-scaling.svg](img/marl-scaling.svg) |
-| 15 — Reproducible benchmark flow | [benchmark-pipeline.svg](img/benchmark-pipeline.svg) |
-| 16 — Matrix multiplication | [matrix-multiplication.svg](img/matrix-multiplication.svg) |
+| 01 — Prompt components | [prompt-anatomy.svg](img/prompt-anatomy.svg) |
+| 01 — Self-attention step by step | [tokenization-attention.svg](img/tokenization-attention.svg) |
+| 01 — API message roles | [api-roles.svg](img/api-roles.svg) |
+| 01 — Zero-shot vs Few-shot | [zero-vs-few-shot.svg](img/zero-vs-few-shot.svg) |
+| 01 — Chain-of-Thought vs Tree-of-Thought | [cot-vs-tot.svg](img/cot-vs-tot.svg) |
+| 01 — Prompt decomposition / chaining | [prompt-decomposition.svg](img/prompt-decomposition.svg) |
+| 01 — Hallucination vs grounded answer | [hallucinations.svg](img/hallucinations.svg) |
+| 01 — Token economics, context, latency & caching | [token-economics.svg](img/token-economics.svg) |
+| 02 — Mode collapse vs Verbalized Sampling | [mode-collapse-vs-vs.svg](img/mode-collapse-vs-vs.svg) |
+| 02 — Verbalized Sampling variants | [vs-variants.svg](img/vs-variants.svg) |
+| 02 — Five advanced prompt strategies | [five-prompt-strategies.svg](img/five-prompt-strategies.svg) |
+| 02 — Role-based prompting patterns | [role-based-patterns.svg](img/role-based-patterns.svg) |
+| 02 — Model routing & multi-model pipeline | [model-routing-pipeline.svg](img/model-routing-pipeline.svg) |
+| 02 — Prompt chain vs Agent | [prompt-chain-vs-agent.svg](img/prompt-chain-vs-agent.svg) |
+| 02 — ReAct agent loop | [react-loop.svg](img/react-loop.svg) |
+| 02 — Multi-agent software team & HITL | [multi-agent-team.svg](img/multi-agent-team.svg) |
+| 03 — Agent types | [agent-types.svg](img/agent-types.svg) |
+| 03 — Environment properties comparison | [environment-properties.svg](img/environment-properties.svg) |
+| 03 — Agent–environment loop | [agent-environment-loop.svg](img/agent-environment-loop.svg) |
+| 03 — Problem formulation (TSP) | [problem-formulation.svg](img/problem-formulation.svg) |
+| 03 — Vacuum World and patrol route | [vacuum-world.svg](img/vacuum-world.svg) |
+| 04 — Transition systems in 3 steps | [transition-system.svg](img/transition-system.svg) |
+| 04 — Reachable state space (graph view) | [reachable-state-space.svg](img/reachable-state-space.svg) |
+| 04 — 2×2+1 sliding-block plan | [sliding-block-plan.svg](img/sliding-block-plan.svg) |
+| 04 — Uninformed vs informed search | [uninformed-vs-informed.svg](img/uninformed-vs-informed.svg) |
+| 04 — Tree vs graph search | [tree-vs-graph-search.svg](img/tree-vs-graph-search.svg) |
+| 04 — BFS example graph | [bfs-search.svg](img/bfs-search.svg) |
+| 04 — DFS example graph | [dfs-search.svg](img/dfs-search.svg) |
+| 04 — DLS example graph | [dls-search.svg](img/dls-search.svg) |
+| 04 — IDS example graph | [ids-search.svg](img/ids-search.svg) |
+| 04 — BIDI example graph | [bidi-search.svg](img/bidi-search.svg) |
+| 04 — UCS example graph | [ucs-search.svg](img/ucs-search.svg) |
+| 05 — Water-jug example | [water-jugs.svg](img/water-jugs.svg) |
+| 05 — Heuristic function intuition | [heuristic-function.svg](img/heuristic-function.svg) |
+| 05 — 8-puzzle heuristics (`h_1` vs `h_2`) | [eight-puzzle-heuristics.svg](img/eight-puzzle-heuristics.svg) |
+| 05 — A* evaluation function | [astar-heuristic.svg](img/astar-heuristic.svg) |
+| 05 — Five-cell puzzle rules & goals | [five-cell-puzzle.svg](img/five-cell-puzzle.svg) |
+| 05 — Greedy vs A* (illustrative) | [greedy-vs-astar.svg](img/greedy-vs-astar.svg) |
+| 05 — Relaxation & combining heuristics | [heuristic-relaxation.svg](img/heuristic-relaxation.svg) |
+| 06 — BDI reasoning cycle | [bdi-reasoning-cycle.svg](img/bdi-reasoning-cycle.svg) |
+| 06 — AgentSpeak plan anatomy | [agentspeak-plan.svg](img/agentspeak-plan.svg) |
+| 06 — Gold Miners collection cycle | [gold-miners-environment.svg](img/gold-miners-environment.svg) |
+| 07 — Decision-network elements | [decision-network-elements.svg](img/decision-network-elements.svg) |
+| 07 — Robot decision tree & EU | [robot-decision-tree.svg](img/robot-decision-tree.svg) |
+| 07 — Robot single-stage decision network | [robot-decision-network.svg](img/robot-decision-network.svg) |
+| 07 — Value elimination in 3 steps | [value-elimination-steps.svg](img/value-elimination-steps.svg) |
+| 07 — Umbrella decision network | [umbrella-decision-network.svg](img/umbrella-decision-network.svg) |
+| 07 — MDP icy floor example | [mdp-example.svg](img/mdp-example.svg) |
+| 08 — MAS interaction channels | [mas-interaction-channels.svg](img/mas-interaction-channels.svg) |
+| 08 — Contract Net Protocol | [contract-net-protocol.svg](img/contract-net-protocol.svg) |
+| 09 — Prisoner’s Dilemma payoffs | [ipd-payoff-matrix.svg](img/ipd-payoff-matrix.svg) |
+| 10 — MARL scaling | [marl-scaling.svg](img/marl-scaling.svg) |
 
 ## Source inventory and coverage map
 
