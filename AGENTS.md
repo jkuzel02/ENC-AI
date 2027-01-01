@@ -2,7 +2,7 @@
 
 ## Goal
 
-Help the user prepare for an oral exam by walking through all 140 practice questions in `exam-prep/` in full detail, using the course materials supplied in `class/`. Every question should be explained thoroughly from first principles so the user understands every detail and can speak confidently in the exam.
+Help the user prepare for an oral exam by walking through all practice questions in `exam-prep/` in full detail, using the course materials supplied in `class/`. Every question should be explained thoroughly from first principles so the user understands every detail and can speak confidently in the exam.
 
 ## Language
 
