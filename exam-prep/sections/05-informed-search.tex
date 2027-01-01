@@ -1,0 +1,20 @@
+\section{Informované prohledávání a heuristiky}
+
+\begin{questions}
+\item Jak lze znalostí o úloze zmenšit prohledávaný prostor \textit{ještě před} zavedením heuristické funkce (např.\ pravidla u nádob s vodou)?
+\item Jednou větou: co vyjadřuje \textbf{heuristická funkce $h(v_i)$} a proč používáme hrubý odhad místo přesné zbývající ceny?
+\item Jaká jsou \textbf{čtyři pravidla} pro správnou heuristickou funkci ($h(v) \ge 0$, $h(g) = 0$, \textbf{přípustná / admissible}, \textbf{konzistentní / consistent})?
+\item Jak spolu souvisí \textbf{konzistence} a \textbf{přípustnost}? Která vlastnost automaticky implikuje druhou?
+\item Vysvětli \textbf{podmínku konzistence} ($h(v_i) \le c(v_i, v_j, a_k) + h(v_j)$) vlastními slovy.
+\item V 8-hlavolamu porovnej \textbf{$h_1$ (počet chybně umístěných kostek)} a \textbf{$h_2$ (Manhattanská vzdálenost)}. Proč je $h_2$ informativnější (přičemž obě jsou $\le h^*$)?
+\item Co je \textbf{uspořádané prohledávání (best-first search)} --- prioritní fronta řazená podle hodnotící funkce \textbf{$f$}?
+\item Porovnej \textbf{hladové heuristické hledání (Greedy best-first search)} ($f = h$) a \textbf{A*} ($f = g + h$). Proč se může Greedy nechat napálit a vybrat dražší cestu?
+\item Porovnej úplnost a optimálnost \textbf{stromového Greedy}, \textbf{grafového Greedy} a \textbf{grafového A*}. Jaká podmínka zaručuje optimálnost grafového A*?
+\item Co je hlavní praktické úzké hrdlo \textbf{A*} u složitých úloh? Vyjmenuj \textbf{čtyři paměťově úsporné varianty} A* (\texttt{IDA*}, \texttt{Bidirectional A*}, \texttt{MA*}, \texttt{SMA*}).
+\item Co měří \textbf{efektivní faktor větvení $b^*$}? Je lepší nižší nebo vyšší hodnota a jaká je ideální?
+\item Pokud platí $h_1 \ge h_2$ v každém stavu (obě přípustné), jak se porovnají $b^*(h_1)$ a $b^*(h_2)$? Proč je nutné heuristiky porovnávat statisticky na mnoha úlohách?
+\item Co je \textbf{relaxace problému} a proč je přesná optimální cena relaxované úlohy zaručeně \textbf{přípustná}?
+\item Přiřaď $h_1$ a $h_2$ z 8-hlavolamu k uvolněným pravidlům pohybu, ze kterých vznikají.
+\item Jak zkombinuješ více přípustných heuristik do jedné ($\max$)? Jaký je matematický háček u tvrzení z přednášky ohledně \textbf{konzistence}?
+\item Jak mohou \textbf{metapravidla} (řídicí znalosti) usměrňovat prohledávání jinak než heuristická funkce?
+\end{questions}

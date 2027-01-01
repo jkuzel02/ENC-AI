@@ -2,31 +2,34 @@
 
 ## Goal
 
-Help the user prepare for an oral exam using the course materials supplied in `class/`. The user is creating their own study materials in `exam-prep/`.
+Help the user prepare for an oral exam by walking through all 140 practice questions in `exam-prep/` in full detail, using the course materials supplied in `class/`. Every question should be explained thoroughly from first principles so the user understands every detail and can speak confidently in the exam.
+
+## Language
+
+- Keep this `AGENTS.md` in **English** (to save tokens).
+- Write all study documentation inside `exam-prep/` completely in **Czech**.
+- Anglicisms and standard English technical terms (e.g., *prompt engineering*, *self-attention*, *mode collapse*, *reward*, *policy*, *credit assignment*) are welcome alongside Czech explanations — the lecturer likes them, while the course itself is in Czech, so the user must be able to express concepts clearly in Czech.
 
 ## Source materials and scope
 
 - Treat `class/` as the primary and, for now, only course source. It does not necessarily contain the whole course.
 - The teacher has not provided a clear official exam scope. Do not invent a checklist of expected exam topics or claim to know what the teacher will ask.
 - The oral exam may cover anything in the supplied materials, including topics that were not covered in enough depth. Be prepared to discuss ideas broadly, make connections, and explain uncertainties.
-- Do not use external sources or add missing course content unless the user explicitly asks. If supplementary context is requested, clearly label it as outside `class/`.
+- Do not use external sources or add missing course content unless the user explicitly asks. If supplementary context is requested, clearly label it as outside `class/` (e.g., Minimax / alpha-beta).
 
 ## Exam-prep structure and files
 
 - Treat `class/` as read-only source material unless the user explicitly requests changes.
 - Create and edit the user's own materials only in `exam-prep/`, and only when the user explicitly requests that work.
-- Start with `exam-prep/README.md`: explain the contents, provide a logical reading order, and link to or map the lecture/topic notes. Include a source inventory so every supplied item in `class/` is accounted for.
-- Organize the notes by lecture and topic in a clear, logical sequence. Make it easy to find each topic and to follow connections between related topics.
-- Name each topic file `NN-<topic>.md`, where `NN` is a zero-padded two-digit order number, such as `01-<topic>.md` and `02-<topic>.md`.
-- Write mathematical notation as plain Unicode/text or fenced text blocks. Do not use LaTeX math delimiters or commands; the user's Markdown viewer does not render them.
-- When a diagram clarifies a process, architecture, or comparison, keep it a simple chart. Add inline SVG icons only when they make the relationship easier to understand; avoid decorative complexity. Rework an existing diagram when the user requests changes rather than creating a duplicate.
-- Review topic notes for diagram-worthy concepts; do not add a diagram merely to reach a per-note quota. Administrative and time-sensitive material may remain text-only.
-- Keep the diagram source at `exam-prep/drawio/<topic>.drawio` and its SVG rendering at `exam-prep/img/<topic>.svg`, using the same base filename for both. Embed the SVG in the relevant topic note and list it in `exam-prep/README.md`. Keep the source and rendering consistent with the notes and validate both XML and SVG.
-- Cover 100% of the information in the supplied materials, including lectures, seminars, worksheets, and notebooks. Do not silently omit source material.
-- Avoid redundant information. When the source repeats an idea, state it once in the most logical place and use cross-references instead of repeating the explanation.
+- Format: **LaTeX (`.tex`)** compiled to PDF via `latexmk -pdf main.tex` (or `pdflatex`).
+  - `exam-prep/main.tex`: master document (preamble, macros, title, table of contents, `\input{sections/...}`).
+  - `exam-prep/sections/NN-<topic>.tex`: topic files using zero-padded two-digit numbering (`01`--`10` for course topics, `11-cross-topic.tex` for cross-topic synthesis questions).
+- Math notation: use proper LaTeX math mode (`$...$`, `\[...\]`).
+- Diagrams: use **TikZ** so diagrams match the LaTeX document natively. Keep diagrams simple and purposeful — add them only when they genuinely clarify a concept, process, architecture, or comparison, never to hit a quota. Put larger reusable diagrams in `exam-prep/tikz/<topic>.tex` and `\input` them, or inline small diagrams directly in the section file. Rework an existing diagram when requested rather than duplicating it.
+- Keep `exam-prep/` free of build clutter when possible, or verify clean compilation after edits (no errors, proper Czech diacritics).
+- Avoid redundant information. When a concept repeats across questions or topics, explain it once in the most logical place and cross-reference it (`\ref`/`\pageref` or explicit section/question number).
 - Before editing an existing file, read it and preserve unrelated or user-authored content.
-- Cite the source file, including the section or page when practical, for claims drawn from the course materials. Separate course-source facts from your own summaries, inferences, and supplementary explanations.
-- Practical examples are not required by default. Only if they are clearly useful, create very simple practice material in `exam-prep/practice/<topic>/`, using a separate subdirectory for each topic. Practice must not replace coverage of the source material.
+- Cite the source file (and page/section when practical) for claims drawn from `class/`. Clearly separate course-source facts from summaries, inferences, and supplementary explanations.
 
 ## Protected directories
 
@@ -35,8 +38,8 @@ Help the user prepare for an oral exam using the course materials supplied in `c
 
 ## Oral exam preparation
 
-- Support conversation and understanding rather than only producing static summaries.
-- When useful, include key concepts, comparisons, connections between topics, and possible follow-up questions.
+- Walk through questions systematically and deeply, explaining every detail, nuance, trade-off, and intuition.
+- Support conversation and understanding: include comparisons, connections between topics, concrete examples from `class/`, and possible follow-up questions when helpful.
 - Do not treat any generated study material as an official statement of exam expectations.
 
 ## Agent-specific linker files

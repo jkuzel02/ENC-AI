@@ -1,0 +1,12 @@
+\babel@toc {czech}{}\relax 
+\contentsline {section}{\numberline {1}Základy prompt engineeringu}{2}{section.1}%
+\contentsline {section}{\numberline {2}Pokročilé techniky promptingu a agentní vzory}{2}{section.2}%
+\contentsline {section}{\numberline {3}Agenti, prostředí, simulace a formulace problému}{2}{section.3}%
+\contentsline {section}{\numberline {4}Neinformované prohledávání a deterministické plánování}{3}{section.4}%
+\contentsline {section}{\numberline {5}Informované prohledávání a heuristiky}{4}{section.5}%
+\contentsline {section}{\numberline {6}BDI, Procedural Reasoning Systems (PRS) a Jason}{5}{section.6}%
+\contentsline {section}{\numberline {7}Rozhodování ve stochastickém prostředí}{6}{section.7}%
+\contentsline {section}{\numberline {8}Multiagentní systémy (MAS)}{6}{section.8}%
+\contentsline {section}{\numberline {9}Teorie her, evoluce a Minimax}{7}{section.9}%
+\contentsline {section}{\numberline {10}Multiagentní posilované učení (MARL)}{8}{section.10}%
+\contentsline {section}{\numberline {11}Propojovací otázky napříč tématy (nadstavba k ústní zkoušce)}{8}{section.11}%

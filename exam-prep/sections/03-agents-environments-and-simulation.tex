@@ -1,0 +1,27 @@
+\section{Agenti, prostředí, simulace a formulace problému}
+
+\begin{questions}
+\item Jak \textbf{senzory} a \textbf{aktuátory} propojují agenta s prostředím?
+\item Porovnej hlavní \textbf{architektury agentů}: \textbf{náhodný}, \textbf{jednoduchý reflexní}, \textbf{reflexní s modelem}, \textbf{cílově orientovaný}, \textbf{užitkově orientovaný} a \textbf{učící se} agent.
+\item Který typ agenta zvládne \textbf{dočasnou ztrátu dat ze senzorů} (částečnou pozorovatelnost) a proč?
+\item Dvě platné trasy vedou do stejného cíle. Jak mezi nimi rozhodne \textbf{cílově orientovaný} a jak \textbf{užitkově orientovaný} agent?
+\item Jaký je rozdíl mezi \textbf{rozhodováním} (výběr jedné akce teď) a \textbf{plánováním} (návrh posloupnosti akcí dopředu)?
+\item Vysvětli \textbf{pět klasických vlastností prostředí} (ke každé dej příklad na obě strany):
+  \begin{itemize}[leftmargin=1.5em,itemsep=0.15em,topsep=0.2em]
+    \item plně vs.\ částečně pozorovatelné
+    \item deterministické vs.\ stochastické
+    \item epizodické vs.\ sekvenční
+    \item statické vs.\ semidynamické vs.\ dynamické
+    \item diskrétní vs.\ spojité
+  \end{itemize}
+\item Jak přidání \textbf{šachových hodin} změní klasifikaci prostředí šachů?
+\item Proč je \textbf{poker} částečně pozorovatelný, zatímco \textbf{vrhcáby (backgammon)} plně pozorovatelné? Mohou být obě hry stochastické?
+\item Vysvětli \textbf{PEAS} (\textit{Performance, Environment, Actuators, Sensors}) na příkladu \textbf{Vacuum World} (nebo jiném příkladu).
+\item Proč může \textbf{stavový prostor} růst exponenciálně ($9 \times 2^9 = 4\,608$ pro $3\times 3$ vs.\ $16 \times 2^{16} = 1\,048\,576$ pro $4\times 4$)?
+\item Proč \textbf{dynamické} prostředí rozbije pevnou trasu, která předpokládá, že už uklizené buňky zůstanou čisté?
+\item Proč reálná prostředí a modely před řešením \textbf{zjednodušujeme} a jaký je v tom kompromis?
+\item Proč agenty před nasazením \textbf{simulujeme}? Čím se liší \texttt{Run-Eval-Environment} od \texttt{Run-Environment}?
+\item Co tvoří \textbf{dobře definovaný problém} (počáteční stav, akce, přechodová funkce, test cíle, cena cesty / kritérium úspěchu, omezení)? Proč je zadání \textit{\uv{Najdi nejlepší podnikatelský nápad}} špatně definované?
+\item Porovnej \textbf{jednostavové}, \textbf{vícestavové}, \textbf{stochastické} a \textbf{explorační} problémy. Uveď vždy jeden příklad algoritmu.
+\item Jaká čtyři pole má datová struktura \textbf{\texttt{Problem}} pro vyhledávací algoritmy?
+\end{questions}

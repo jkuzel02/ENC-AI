@@ -1,0 +1,56 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[czech]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,calc}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{muted}{HTML}{595959}
+
+% Helper environment for questions using continuous numbering
+\newcounter{qnum}
+\newenvironment{questions}{%
+  \begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2.4em,itemsep=0.45em,topsep=0.4em]%
+  \setcounter{enumi}{\value{qnum}}%
+}{%
+  \setcounter{qnum}{\value{enumi}}%
+  \end{enumerate}%
+}
+
+\title{\textbf{ENC-AI --- Přehled otázek k ústní zkoušce}}
+\author{}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\noindent\textbf{Co tohle je:} Kompletní banka procvičovacích otázek zaměřená na hlavní \textbf{koncepty, srovnání a kompromisy} ze zdrojů v \texttt{class/} (řazená podle témat \texttt{01}--\texttt{10} plus propojovací otázky). Organizační věci ze seminářů, nastavení notebooků a specifická pravidla cvičných her (jako Gold Miners) jsou záměrně vynechány.
+
+\medskip
+\noindent\textcolor{muted}{\textit{Upozornění:} Vyučující nezveřejnil oficiální seznam zkouškových okruhů. Tento seznam \textbf{není} předpovědí přesných otázek --- slouží jen k tomu, abys si nanečisto ověřil, jestli dokážeš každý klíčový pojem vysvětlit nahlas vlastními slovy.}
+
+\tableofcontents
+\clearpage
+
+\input{sections/01-prompt-engineering-foundations}
+\input{sections/02-advanced-prompt-engineering-and-agents}
+\input{sections/03-agents-environments-and-simulation}
+\input{sections/04-uninformed-search}
+\input{sections/05-informed-search}
+\input{sections/06-bdi-prs-and-jason}
+\input{sections/07-stochastic-decision-making}
+\input{sections/08-multi-agent-systems}
+\input{sections/09-game-theory-and-evolution}
+\input{sections/10-multiagent-reinforcement-learning}
+\input{sections/11-cross-topic}
+
+\end{document}

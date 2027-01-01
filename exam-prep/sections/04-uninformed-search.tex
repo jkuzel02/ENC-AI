@@ -1,0 +1,17 @@
+\section{Neinformované prohledávání a deterministické plánování}
+
+\begin{questions}
+\item Co je \textbf{přechodový systém} a co znamenají $S$, $A$, $\gamma$, $I$ a $G$? Co dělá problém \textbf{deterministickým}?
+\item Jaký je rozdíl mezi \textbf{neinformovaným (slepým)} a \textbf{informovaným (heuristickým)} prohledáváním?
+\item Jaký je rozdíl mezi \textbf{stromovou} a \textbf{grafovou} verzí prohledávání? Jak může cyklus chytit stromovou verzi do smyčky a jak to řeší grafová?
+\item Co uchovávají množiny \textbf{\texttt{fringe} (hranice)} a \textbf{\texttt{explored} (prozkoumané)}?
+\item Co znamená, že je algoritmus \textbf{úplný (complete)} vs.\ \textbf{optimální (optimal)}? Může být úplný, ale ne optimální?
+\item Co znamenají symboly složitosti \textbf{$b$}, \textbf{$d$}, \textbf{$m$}, \textbf{$l$}, \textbf{$C^*$} a \textbf{$\varepsilon$}?
+\item Vysvětli \textbf{BFS} (\textit{Breadth-First Search}): datová struktura (FIFO), úplnost, optimálnost a proč je jeho hlavní slabinou \textbf{paměť}.
+\item Vysvětli \textbf{DFS} (\textit{Depth-First Search}): datová struktura (LIFO), úplnost, optimálnost a proč má mnohem nižší paměťové nároky než BFS.
+\item Vysvětli \textbf{DLS} (\textit{Depth-Limited Search}): co se stane pro $l < d$, $l = d$ a $l > d$?
+\item Vysvětli \textbf{IDS} (\textit{Iterative Deepening Search}): proč má stejnou asymptotickou časovou složitost jako BFS, i když práci opakuje, a proč šetří paměť?
+\item Vysvětli \textbf{BIDI} (\textit{Bidirectional Search}): co musíš znát pro zpětné hledání, co zaručuje optimálnost a proč je v mezích složitosti $d/2$?
+\item Vysvětli \textbf{UCS} (\textit{Uniform-Cost Search}): jak řadí prioritní frontu ($g$), proč čeká na vybrání cíle z fronty a co pokazí \textbf{cykly s nulovou cenou}?
+\item Kdy se UCS chová stejně jako BFS? Když přímý tah stojí $6$ a dvoutahová cesta $3$, kterou vybere BFS a kterou UCS?
+\end{questions}
